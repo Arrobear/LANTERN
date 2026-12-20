@@ -1,0 +1,1 @@
+diff --git a/spacy/cli/converters/conllu2json.py b/spacy/cli/converters/conllu2json.py

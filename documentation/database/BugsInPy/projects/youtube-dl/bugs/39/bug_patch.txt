@@ -1,0 +1,2 @@
+diff --git a/youtube_dl/extractor/facebook.py b/youtube_dl/extractor/facebook.py
+diff --git a/youtube_dl/utils.py b/youtube_dl/utils.py

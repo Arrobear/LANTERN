@@ -1,0 +1,300 @@
+bug_id: 1
+python_version: 3.8.3
+buggy: c57512fa669e6f6b1b766a7639206a380f0d10ce
+fixed: 9d9dea0d69709ef0f7aef67ddba1bd7bda25d273
+bug_api:
+    scrapy.spidermiddlewares.offsite.OffsiteMiddleware.get_host_regex(self, spider):
+--------
+bug_id: 2
+python_version: 3.8.3
+buggy: f02c3d1dcf3e4880388d19e961e7911be5dc54ff
+fixed: 439a3e59b8e858441f8d97dbc32f398db392330d
+bug_api:
+    scrapy.utils.datatypes.LocalCache.__init__(self, limit=None):
+--------
+bug_id: 3
+python_version: 3.8.3
+buggy: be2e910dd06ba4904e7b10eb5a7e3251e8dab099
+fixed: 66cbceeb0a9104fc0fa238898e38d0d9ce9cbcf6
+bug_api:
+    scrapy.downloadermiddlewares.redirect.RedirectMiddleware.process_response(self, request, response, spider):
+--------
+bug_id: 4
+python_version: 3.8.3
+buggy: c8f3d07e86dd41074971b5423fb932c2eda6db1e
+fixed: 16dad81715d3970149c0cf7a318e73a0d84be1ff
+bug_api:
+    scrapy.contracts.__init__.ContractsManager._clean_req(self, request, method, results):
+--------
+bug_id: 5
+python_version: 3.8.3
+buggy: 426da0ed07637e7efbcfb0fe49546e187d5d7f67
+fixed: acd2b8d43b5ebec7ffd364b6f335427041a0b98d
+bug_api:
+    scrapy.http.response.__init__.Response.follow(self, url, callback=None, method='GET', headers=None, body=None, cookies=None, meta=None, encoding='utf-8', priority=0, dont_filter=False, errback=None):
+--------
+bug_id: 6
+python_version: 3.8.3
+buggy: 8aa2e4f9976d31bbe3a0014b4f1f96ace1b87043
+fixed: 25f609e2a3c27ca7d7d98dbfddb2c049735935bb
+bug_api:
+    scrapy.pipelines.images.ImagesPipeline.convert_image(self, image, size=None):
+--------
+bug_id: 7
+python_version: 3.8.3
+buggy: e1ceaf3b5fa29326f032c4ed3f50943384b9e63d
+fixed: 074caf434e255bc96f106e57e3e288028f372485
+bug_api:
+    scrapy.http.request.form._get_form_url(form, url):
+--------
+bug_id: 8
+python_version: 3.8.3
+buggy: f2f9350c47db73bdfb60773601b59b0633e1595a
+fixed: 4e765acaed7a914630ee5320fa6f6523890a2b9d
+bug_api:
+    scrapy.item.ItemMeta(ABCMeta):
+    scrapy.item.ItemMeta.__new__(mcs, class_name, bases, attrs):
+--------
+bug_id: 9
+python_version: 3.8.3
+buggy: a9c69458ff1667cc4d20ba25bb6a0dd9a5a08ce6
+fixed: ff3aec661355a82a6f77355a95e1f391fa586c2b
+bug_api:
+    scrapy.mail.MailSender.send(self, to, subject, body, cc=None, attachs=(), mimetype='text/plain', charset=None, _callback=None):
+--------
+bug_id: 10
+python_version: 3.8.3
+buggy: 6cc83c041eac36e7688dbd9c4c55487a43b622e0
+fixed: db408528928b2d15043593032913fe40d6eb6783
+bug_api:
+    scrapy.downloadermiddlewares.redirect.RedirectMiddleware.process_response(self, request, response, spider):
+--------
+bug_id: 11
+python_version: 3.8.3
+buggy: 241bd00e76df142a24699819f8496bdec8f5c83a
+fixed: 9de6f1ca757b7f200d15e94840c9d431cf202276
+bug_api:
+    scrapy.utils.gz.gunzip(data):
+--------
+bug_id: 12
+python_version: 3.8.3
+buggy: 34e7dadf38ba1796094c0c76e92ea8d9837681cc
+fixed: 2c9a38d1f54a12c33d7c9a19e021c840c4a32dee
+bug_api:
+    scrapy.selector.unified.Selector(_ParselSelector, object_ref):
+--------
+bug_id: 13
+python_version: 3.8.3
+buggy: fa78849e335994a1617ed63221a70940c21cca20
+fixed: 414857a593ad5b82fa21d6344928f43f93dc9f14
+bug_api:
+    scrapy.pipelines.images.ImagesPipeline(FilesPipeline):
+--------
+bug_id: 14
+python_version: 3.8.3
+buggy: b7553d921afe356ec858bb1d2e5b1702df05ea24
+fixed: d43a35735a062a4260b002cfbcd3236c77ef9399
+bug_api:
+    scrapy.utils.gz.gunzip(data):
+--------
+bug_id: 15
+python_version: 3.8.3
+buggy: b7925e42202d79d2ba9d00b6aded3a451c92fe81
+fixed: 1aec5200bc81493623f2a4e077b4e80e104e47d5
+bug_api:
+    scrapy.utils.url._safe_ParseResult(parts, encoding='utf8', path_encoding='utf8'):
+--------
+bug_id: 16
+python_version: 3.8.3
+buggy: 73a5571c6044d5aea47b4f973e325c2f3d4e25dc
+fixed: 68dedf54cb27847f6d035099b61aa06226549fad
+bug_api:
+    scrapy.utils.url.parse_url(url, encoding=None):
+    scrapy.utils.url.url_has_any_extension(url, extensions):
+--------
+bug_id: 17
+python_version: 3.8.3
+buggy: ebef6d7c6dd8922210db8a4a44f48fe27ee0cd16
+fixed: 65c7c05060fd2d1fc161d4904243d5e0b31e202b
+bug_api:
+    scrapy.utils.response.response_status_message(status):
+--------
+bug_id: 18
+python_version: 3.8.3
+buggy: 41588397c04356f2b0c393b61ed68271a08d6ccd
+fixed: cabed6f183cfb2ab778c57be8c75802fec5e54d4
+bug_api:
+    scrapy.responsetypes.ResponseTypes(object):
+--------
+bug_id: 19
+python_version: 3.8.3
+buggy: e328a9b9dfa4fbc79c59ed4f45f757e998301c31
+fixed: 1f743996ff00a7b728d59b93d0967e1eb50072f0
+bug_api:
+    scrapy.http.cookies.WrappedRequest.is_unverifiable(self):
+--------
+bug_id: 20
+python_version: 3.8.3
+buggy: e328a9b9dfa4fbc79c59ed4f45f757e998301c31
+fixed: 25c56159b86288311630cc0cf6db9d755aeeff1e
+bug_api:
+    scrapy.spiders.sitemap.SitemapSpider(Spider):
+--------
+bug_id: 21
+python_version: 3.8.3
+buggy: 43a53aca1207a82b663fe7a90c375546ce340a8e
+fixed: a8a6f050e71fbb7881076a8d6e2867e868d26016
+bug_api:
+    scrapy.downloadermiddlewares.robotstxt.RobotsTxtMiddleware._parse_robots(self, response, netloc):
+--------
+bug_id: 22
+python_version: 3.8.3
+buggy: a35aec71e96b0c0288c370afa425e8e700dca8b3
+fixed: bb2cf7c0d7199fffe0aa100e5c8a51c6b4b82fc2
+bug_api:
+    scrapy.exporters.XmlItemExporter._export_xml_field(self, name, serialized_value):
+--------
+bug_id: 23
+python_version: 3.8.3
+buggy: c9e046d11dc63fbdc40effce4e6d15bcecd44593
+fixed: f042ad0f39594d59a1a2032e6294ff1890638138
+bug_api:
+    scrapy.downloadermiddlewares.httpproxy.HttpProxyMiddleware._get_proxy(self, url, orig_type):
+    scrapy.downloadermiddlewares.httpproxy.HttpProxyMiddleware._set_proxy(self, request, scheme):
+    tests.test_downloadermiddleware_retry.RetryTest(unittest.TestCase):
+--------
+bug_id: 24
+python_version: 3.8.3
+buggy: 98c060d0b2cc76934e16abc03a033f21850fd565
+fixed: 0f527849f2e8eddaf5d756b061699f2eca522a18
+bug_api:
+    scrapy.core.downloader.handlers.http11.TunnelingTCP4ClientEndpoint(TCP4ClientEndpoint):
+--------
+bug_id: 25
+python_version: 3.8.3
+buggy: 57f87b95d4d705f8afdd8fb9f7551033a7d88ee2
+fixed: 9548691fdd47077a53f85daace091ef4af599cb9
+bug_api:
+    scrapy.http.request.form._get_form(response, formname, formid, formnumber, formxpath):
+    scrapy.http.request.form._get_form_url(form, url):
+--------
+bug_id: 26
+python_version: 3.8.3
+buggy: f249b309ab779b5ab518f54f309d7a4ac6661ec7
+fixed: 03f1720afb4a437314659a306286f440df664a0b
+bug_api:
+    scrapy.settings.__init__.BaseSettings._getcomposite(self, name):
+    scrapy.settings.__init__.BaseSettings.getbool(self, name, default=False):
+--------
+bug_id: 27
+python_version: 3.8.3
+buggy: 280eab241680c93a763a3ef3a9ccd0c257259ca0
+fixed: d164398a27736f75286cc435eca69b06ff7c1c06
+bug_api:
+    scrapy.downloadermiddlewares.redirect.RedirectMiddleware(BaseRedirectMiddleware):
+--------
+bug_id: 28
+python_version: 3.8.3
+buggy: e2f31f3018c0037f65982209c22f93b80a5d6e7b
+fixed: 457b97c13ccf9a84f3dc7800c180cf059822c09a
+bug_api:
+    scrapy.dupefilters.RFPDupeFilter.__init__(self, path=None, debug=False):
+--------
+bug_id: 29
+python_version: 3.8.3
+buggy: 5c4666a3d489bd3efa2e188de58721a125a5bfad
+fixed: 8d45b3c4810cb5304ba1193b45697a0df1157326
+bug_api:
+    scrapy.utils.request.request_httprepr(request):
+--------
+bug_id: 30
+python_version: 3.8.3
+buggy: 4d41cc0dc4821da07d467b368528c61ce48a0df2
+fixed: 3e6d6c43ac0763adf2cd92efdb4a1dc2ba165440
+bug_api:
+    scrapy.cmdline._iter_command_classes(module_name):
+    scrapy.utils.testproc.TestProcessProtocol(protocol.ProcessProtocol):
+    tests.test_cmdline.__init__.CmdlineTest.setUp(self):
+--------
+bug_id: 31
+python_version: 3.8.3
+buggy: 5f02ef82e8560242eb34b336f385addfdef3211d
+fixed: dba7e39f61cbe2c22d3c9064f32f6e36d74f14b2
+bug_api:
+    scrapy.http.cookies.WrappedRequest.has_header(self, name):
+    scrapy.http.cookies.WrappedResponse(object):
+--------
+bug_id: 32
+python_version: 3.8.3
+buggy: 342cb622f1ea93268477da557099010bbd72529a
+fixed: aa6a72707daabfb6217f52e4774f2ff038f83dcc
+bug_api:
+    scrapy.crawler.CrawlerProcess.__init__(self, settings):
+--------
+bug_id: 33
+python_version: 3.8.3
+buggy: 2d216771976cd7aedfb88ae97418c2d4dcc84917
+fixed: 6dccb3a9b320a8d0808764ac8e6e88e663e2d52c
+bug_api:
+    scrapy.core.engine.ExecutionEngine._handle_downloader_output(self, response, request, spider):
+    scrapy.core.engine.ExecutionEngine._next_request_from_scheduler(self, spider):
+    scrapy.core.engine.ExecutionEngine.close_spider(self, spider, reason='cancelled'):
+    scrapy.core.scraper.Scraper._itemproc_finished(self, output, item, response, spider):
+    scrapy.core.scraper.Scraper._log_download_errors(self, spider_failure, download_failure, request, spider):
+    scrapy.core.scraper.Scraper.enqueue_scrape(self, response, request, spider):
+    scrapy.core.scraper.Scraper.handle_spider_error(self, _failure, request, response, spider):
+    scrapy.downloadermiddlewares.robotstxt.RobotsTxtMiddleware._logerror(self, failure, request, spider):
+    scrapy.extensions.feedexport.FeedExporter.close_spider(self, spider):
+    scrapy.pipelines.files.FilesPipeline.media_to_download(self, request, info):
+    scrapy.pipelines.media.MediaPipeline._process_request(self, request, info):
+    scrapy.pipelines.media.MediaPipeline.item_completed(self, results, item, info):
+    scrapy.utils.signal.send_catch_log_deferred.logerror(failure, recv):
+--------
+bug_id: 34
+python_version: 3.8.3
+buggy: e521740b3951bacc80d3c9c1db8652ed5e914b89
+fixed: 773ea5a5ef76426dd91a8669542d2602082a5746
+bug_api:
+    scrapy.item.ItemMeta.__new__(mcs, class_name, bases, attrs):
+--------
+bug_id: 35
+python_version: 3.8.3
+buggy: 0a5bbbaed3e182d2151b6b34357667901ece353f
+fixed: c3d3a9491412d2a91b0927a05908593dcd329e4a
+bug_api:
+    scrapy.crawler._get_spider_loader(settings):
+--------
+bug_id: 36
+python_version: 3.8.3
+buggy: cb8140a42a27ede87b0880372024f2f1804618b8
+fixed: cf9be5344a89dd8e14f8241ec69de9c984ec1e05
+bug_api:
+    scrapy.utils.misc.create_instance(objcls, settings, crawler, *args, **kwargs):
+--------
+bug_id: 37
+python_version: 3.8.3
+buggy: 1d5c270ce8caf954ce83c8db262e2a35707e0c5e
+fixed: f701f5b0db10faef08e4ed9a21b98fd72f9cfc9a
+bug_api:
+    scrapy.http.request.__init__.Request._set_url(self, url):
+--------
+bug_id: 38
+python_version: 3.8.3
+buggy: 6cc6bbb5fc5c102271829a554772effb0444023c
+fixed: 6c3970e6722191b642fd99c6c1bfed0d93010cab
+bug_api:
+    scrapy.http.request.form._get_clickable(clickdata, form):
+--------
+bug_id: 39
+python_version: 3.8.3
+buggy: 692975acb40c6394424dfb728b1ffa46b3b3c55d
+fixed: a1e8a8525d2312842c7e1cca8ba6e4e1a83084b7
+bug_api:
+    scrapy.spiders.__init__.Spider._set_crawler(self, crawler):
+--------
+bug_id: 40
+python_version: 3.8.3
+buggy: 7d24df37380cd5a5b7394cd2534e240bd2eff0ca
+fixed: f1d971a5c0cdfe0f4fe5619146cd6818324fc98e
+bug_api:
+    scrapy.exporters.PythonItemExporter._serialize_value(self, value):

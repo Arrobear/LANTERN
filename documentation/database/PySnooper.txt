@@ -1,0 +1,29 @@
+bug_id: 1
+python_version: 3.8.1
+buggy: e21a31162f4c54be693d8ca8260e42393b39abd3
+fixed: 56f22f8ffe1c6b2be4d2cf3ad1987fdb66113da2
+bug_api:
+    pysnooper.tracer.FileWriter.__init__(self, path, overwrite):
+    pysnooper.tracer.get_source_from_frame(frame):
+    tests.utils.assert_output(output, expected_entries, prefix=None):
+    tests.utils.assert_sample_output(module):
+--------
+bug_id: 2
+python_version: 3.8.1
+buggy: e21a31162f4c54be693d8ca8260e42393b39abd3
+fixed: 814abc34a098c1b98cb327105ac396f985d2413e
+bug_api:
+    pysnooper.tracer.FileWriter.__init__(self, path, overwrite):
+    pysnooper.tracer.Tracer.__init__( self, output=None, watch=(), watch_explode=(), depth=1, prefix='', overwrite=False, thread_info=False, ):
+    pysnooper.tracer.Tracer.set_thread_info_padding(self, thread_info):
+    pysnooper.tracer.Tracer.trace(self, frame, event, arg):
+    pysnooper.tracer.Tracer.write(self, s):
+    pysnooper.tracer.Tracer:
+    pysnooper.tracer.get_source_from_frame(frame):
+--------
+bug_id: 3
+python_version: 3.8.1
+buggy: 6e3d797be3fa0a746fb5b1b7c7fea78eb926c208
+fixed: 15555ed760000b049aff8fecc79d29339c1224c3
+bug_api:
+    pysnooper.pysnooper.get_write_function.write(s):

@@ -1,0 +1,1 @@
+diff --git a/pandas/core/series.py b/pandas/core/series.py

@@ -1,0 +1,8 @@
+.env
+.venv/
+work/
+.lantern_runtime/
+__pycache__/
+*.pyc
+rq1/third_party/
+recomputed.json

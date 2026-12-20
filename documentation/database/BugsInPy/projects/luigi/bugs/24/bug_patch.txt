@@ -1,0 +1,1 @@
+diff --git a/luigi/contrib/spark.py b/luigi/contrib/spark.py

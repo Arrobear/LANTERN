@@ -1,0 +1,32 @@
+bug_id: 1
+python_version: 3.6.9
+buggy: c15633745df6abdb24e02746b82aadb20b8cdf8c
+fixed: 7f6804c4953a18386809f11faf4d86898570debc
+bug_api:
+    cookiecutter.generate.generate_context( context_file='cookiecutter.json', default_context=None, extra_context=None ):
+--------
+bug_id: 2
+python_version: 3.6.9
+buggy: d7e7b28811e474e14d1bed747115e47dcdd15ba3
+fixed: 90434ff4ea4477941444f1e83313beb414838535
+bug_api:
+    cookiecutter.hooks.find_hook(hook_name, hooks_dir='hooks'):
+    cookiecutter.hooks.run_hook(hook_name, project_dir, context):
+--------
+bug_id: 3
+python_version: 3.6.9
+buggy: 5c282f020a8db7e5e7c4e7b51b010556ca31fb7f
+fixed: 7129d474206761a6156925db78eee4b62a0e3944
+bug_api:
+    cookiecutter.prompt.read_user_choice(var_name, options):
+--------
+bug_id: 4
+python_version: 3.6.9
+buggy: 9568ab6ecd2d6836646006c59473c4a4ac0dee04
+fixed: 457a1a4e862aab4102b644ff1d2b2e2b5a766b3c
+bug_api:
+    cookiecutter.exceptions.InvalidModeException(CookiecutterException):
+    cookiecutter.generate.generate_files(repo_dir, context=None, output_dir='.', overwrite_if_exists=False):
+    cookiecutter.hooks.run_hook(hook_name, project_dir, context):
+    cookiecutter.hooks.run_script(script_path, cwd='.'):
+    cookiecutter.hooks.run_script_with_context(script_path, cwd, context):

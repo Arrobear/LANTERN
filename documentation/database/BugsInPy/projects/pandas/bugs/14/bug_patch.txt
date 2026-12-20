@@ -1,0 +1,2 @@
+diff --git a/pandas/core/ops/dispatch.py b/pandas/core/ops/dispatch.py
+diff --git a/pandas/tests/arithmetic/conftest.py b/pandas/tests/arithmetic/conftest.py

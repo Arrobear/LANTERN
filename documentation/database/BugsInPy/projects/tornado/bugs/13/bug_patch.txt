@@ -1,0 +1,2 @@
+diff --git a/tornado/http1connection.py b/tornado/http1connection.py
+diff --git a/tornado/test/runtests.py b/tornado/test/runtests.py

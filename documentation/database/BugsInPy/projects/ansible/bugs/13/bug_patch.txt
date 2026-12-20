@@ -1,0 +1,2 @@
+diff --git a/lib/ansible/cli/galaxy.py b/lib/ansible/cli/galaxy.py
+diff --git a/lib/ansible/galaxy/collection.py b/lib/ansible/galaxy/collection.py

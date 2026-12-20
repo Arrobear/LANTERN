@@ -1,0 +1,1302 @@
+bug_id: 1
+python_version: 3.8.3
+buggy: 3fd150c
+fixed: e41ee47a90bb1d8a1fa28fcefcd45ed8ef5cb946
+bug_api:
+    pandas.core.dtypes.common.is_string_dtype.is_excluded_dtype(dtype) -> bool
+--------
+bug_id: 2
+python_version: 3.8.3
+buggy: 2740fb4
+fixed: 55e8891f6d33be14e0db73ac06513129503f995c
+bug_api:
+    pandas.core.indexing._AtIndexer._convert_key(self, key, is_setter: bool = False):
+    pandas.core.indexing._ScalarAccessIndexer.__setitem__(self, key, value):
+--------
+bug_id: 3
+python_version: 3.8.3
+buggy: 45fee32
+fixed: d3a6a3a58e1a6eb68b8b8399ff252b8f4501950e
+bug_api:
+    pandas.core.series.Series.to_period(self, freq=None, copy=True) -> "Series"
+    pandas.core.series.Series.to_timestamp(self, freq=None, how="start", copy=True) -> "Series"
+--------
+bug_id: 4
+python_version: 3.8.3
+buggy: cca710b
+fixed: 2250ddfaff92abaff20a5bcd78315f5d4bd44981
+bug_api:
+    pandas.core.indexes.base.Index._join_multi(self, other, how, return_indexers=True):
+--------
+bug_id: 5
+python_version: 3.8.3
+buggy: 4f4282f8a7c1033fc3efe9f4eab5368a70ae5041
+fixed: 0babe10f1f3f19bb6183b6fb4cc958583c6860c8
+bug_api:
+    pandas.core.indexes.base.Index._join_multi(self, other, how, return_indexers=True):
+--------
+bug_id: 6
+python_version: 3.8.3
+buggy: 21a10d1
+fixed: 8cd8ed3657e52ad9f67e17b7f5c20f7340ab6a2c
+bug_api:
+    pandas.core.groupby.grouper.get_grouper.is_in_obj(gpr) -> bool
+--------
+bug_id: 7
+python_version: 3.8.3
+buggy: 27f365d
+fixed: 64336ff8414f8977ff94adb9a5bc000a3a4ef454
+bug_api:
+    pandas.core.indexes.base.Index._get_nearest_indexer(self, target: "Index", limit, tolerance) -> np.ndarray
+--------
+bug_id: 8
+python_version: 3.8.3
+buggy: ddbeca6
+fixed: d09f20e29bdfa82f5efc071986e2633001d552f6
+bug_api:
+    pandas.core.internals.blocks.Block.replace( self, to_replace, value, inplace: bool = False, regex: bool = False, convert: bool = True, ):
+--------
+bug_id: 9
+python_version: 3.8.3
+buggy: c557ab5
+fixed: ebb727e5cd8865a7f5d6cfb4b22d3278b6bf5e6b
+bug_api:
+    pandas.core.arrays.categorical.Categorical.__contains__(self, key) -> bool
+    pandas.core.indexes.category.CategoricalIndex(ExtensionIndex, accessor.PandasDelegate):
+--------
+bug_id: 10
+python_version: 3.8.3
+buggy: de8ca78
+fixed: e1ee2b0679e5999c993a787606d30e75faaba7a2
+bug_api:
+    pandas.core.internals.blocks.ExtensionBlock.putmask( self, mask, new, inplace: bool = False, axis: int = 0, transpose: bool = False, ) -> List["Block"]
+--------
+bug_id: 11
+python_version: 3.8.3
+buggy: 1c88e6a
+fixed: b7f061c3d24df943e16918ad3932e767f5639a38
+bug_api:
+    pandas.core.reshape.concat._make_concat_multiindex(indexes, keys, levels=None, names=None) -> MultiIndex
+--------
+bug_id: 12
+python_version: 3.8.3
+buggy: 9bd296c
+fixed: 8aa707298428801199280b2b994632080591700a
+bug_api:
+    pandas.core.frame.DataFrame.corr(self, method="pearson", min_periods=1) -> "DataFrame"
+    pandas.core.frame.DataFrame.cov(self, min_periods=None) -> "DataFrame"
+--------
+bug_id: 13
+python_version: 3.8.3
+buggy: 08f9bd2
+fixed: 91150d976ac41bd93a0e6516b2090c534f91aff2
+bug_api:
+    pandas.core.dtypes.missing._isna_new(obj):
+    pandas.core.dtypes.missing._isna_old(obj):
+    pandas.core.dtypes.missing._use_inf_as_na(key):
+--------
+bug_id: 14
+python_version: 3.8.3
+buggy: e7b23d4
+fixed: dd71064327721c1ec7366000f357b0c08bcec4d2
+bug_api:
+    pandas.core.ops.dispatch.should_series_dispatch(left, right, op):
+    pandas.tests.arithmetic.conftest.id_func(x):
+--------
+bug_id: 15
+python_version: 3.8.3
+buggy: f3fdab3
+fixed: 71d610596ed128055614eb660f13c88168bfe22f
+bug_api:
+    pandas.core.arrays.datetimelike.DatetimeLikeArrayMixin.freqstr(self):
+    pandas.tests.indexes.timedeltas.test_timedelta.TestTimedeltaIndex.test_pickle_compat_construction(self):
+--------
+bug_id: 16
+python_version: 3.8.3
+buggy: f159734
+fixed: 74e8607cb163b76ccf272ac72ae6b7848fe930c8
+bug_api:
+    pandas.core.indexes.datetimelike.DatetimeIndexOpsMixin(ExtensionIndex):
+    pandas.core.indexes.datetimelike._make_wrapped_arith_op_with_freq.wrapped(self, other):
+--------
+bug_id: 17
+python_version: 3.8.3
+buggy: 1e5ff23
+fixed: afb04645b5b3361814f7d00ef68ce8d68e19ddb8
+bug_api:
+    pandas.core.arrays.datetimelike.DatetimeLikeArrayMixin.freqstr(self):
+    pandas.tests.indexing.test_coercion.TestInsertIndexCoercion.test_insert_index_datetimes(self, fill_val, exp_dtype):
+    pandas.tests.indexing.test_coercion.TestInsertIndexCoercion.test_insert_index_timedelta64(self):
+    pandas.tests.indexing.test_partial.TestPartialSetting.test_partial_set_invalid(self):
+--------
+bug_id: 18
+python_version: 3.8.3
+buggy: e008a0a
+fixed: cb71376385c33270fa1922aec9eb6c49de4336f4
+bug_api:
+    pandas.core.window.common.validate_baseindexer_support(func_name: Optional[str]) -> None
+    pandas.core.window.rolling._Window._apply( self, func: Callable, center: bool, require_min_periods: int = 0, floor: int = 1, is_weighted: bool = False, name: Optional[str] = None, use_numba_cache: bool = False, **kwargs, ):
+--------
+bug_id: 19
+python_version: 3.8.3
+buggy: 17dc6b0
+fixed: c6a1638bcd99df677a8f76f036c0b30027eb243c
+bug_api:
+    pandas.core.indexing._LocIndexer._getitem_axis(self, key, axis: int):
+--------
+bug_id: 20
+python_version: 3.8.3
+buggy: ea09d50
+fixed: 92afd5c2c08216e4e9c80eb6b92b1660f91846e0
+bug_api:
+    pandas.tseries.offsets.MonthOffset(SingleConstructorOffset):
+    pandas.tseries.offsets.QuarterOffset.apply_index(self, dtindex):
+    pandas.tseries.offsets.YearOffset.apply_index(self, dtindex):
+--------
+bug_id: 21
+python_version: 3.8.3
+buggy: 4071c3b
+fixed: 56d0934092b8296c90f940c56fce3b731e0de81b
+bug_api:
+    pandas.core.series.Series._get_with(self, key):
+--------
+bug_id: 22
+python_version: 3.8.3
+buggy: 38b669a
+fixed: 299e27da8a75d02d84870c1ca5971f4dd0f046e6
+bug_api:
+    pandas.core.window.common.validate_baseindexer_support(func_name: Optional[str]) -> None
+    pandas.core.window.rolling.Rolling.count(self):
+    pandas.core.window.rolling._Rolling_and_Expanding(_Rolling):
+--------
+bug_id: 23
+python_version: 3.8.3
+buggy: ab9f3c9
+fixed: 38b669a206b151e0a2bb985200d4a493c4ac078f
+bug_api:
+    pandas.core.indexes.datetimelike.DatetimeTimedeltaMixin.intersection(self, other, sort=False):
+    pandas.tests.indexes.datetimes.test_indexing.TestGetItem.test_dti_business_getitem(self):
+    pandas.tests.indexes.datetimes.test_indexing.TestGetItem.test_dti_custom_getitem(self):
+--------
+bug_id: 24
+python_version: 3.8.3
+buggy: 91dcc3a
+fixed: 6367bd23b935a85f1bcd2ae762c7f08433d0efbd
+bug_api:
+    pandas.core.arrays.datetimes.DatetimeArray.tz_localize(self, tz, ambiguous="raise", nonexistent="raise"):
+    pandas.tests.series.test_arithmetic.TestSeriesComparison.test_ser_cmp_result_names(self, names, op):
+--------
+bug_id: 25
+python_version: 3.8.3
+buggy: ecc3b2e
+fixed: 73d614403759831814ef7ab83ef1e4aaa645b33a
+bug_api:
+    pandas.core.arrays.datetimes.DatetimeArray.isocalendar(self):
+--------
+bug_id: 26
+python_version: 3.8.3
+buggy: 13dc13f
+fixed: 70ca24680d3e51fa4b957366e8093b3cc755462d
+bug_api:
+    pandas.core.arrays.categorical.Categorical.max(self, skipna=True):
+    pandas.core.arrays.categorical.Categorical.min(self, skipna=True):
+--------
+bug_id: 27
+python_version: 3.8.3
+buggy: 6658d89
+fixed: 13dc13f12c0fca943979cde065b7484bb0e40d66
+bug_api:
+    pandas.core.arrays.datetimes.DatetimeArray.to_period(self, freq=None):
+--------
+bug_id: 28
+python_version: 3.8.3
+buggy: 40fd73a
+fixed: ef9b9387c88cf12b20dd8656dfedfc236e0f3352
+bug_api:
+    pandas.core.strings.StringMethods._get_series_list(self, others):
+--------
+bug_id: 29
+python_version: 3.8.3
+buggy: 6e3537d
+fixed: 4334482c348c3adc69683c8332295e22092c1b57
+bug_api:
+    pandas.core.arrays.interval.IntervalArray.__setitem__(self, key, value):
+--------
+bug_id: 30
+python_version: 3.8.3
+buggy: 60d6f28
+fixed: d857cd12b3ae11be788ba96015383a5b7464ecc9
+bug_api:
+    pandas.io.json._json.Parser._try_convert_to_date(self, data):
+--------
+bug_id: 31
+python_version: 3.8.3
+buggy: 45c13a9
+fixed: 8267427bfe567eec9a098aa8c071dddcc1d289f9
+bug_api:
+    pandas.core.groupby.groupby.GroupBy.quantile.pre_processor(vals: np.ndarray) -> Tuple[np.ndarray, Optional[Type]]
+--------
+bug_id: 32
+python_version: 3.8.3
+buggy: 467e1c2
+fixed: c82cb179affed1c1136431ce39e4c66f4f3a65c0
+bug_api:
+    pandas.io.sas.sas_xport.XportReader.__init__( self, filepath_or_buffer, index=None, encoding="ISO-8859-1", chunksize=None ):
+--------
+bug_id: 33
+python_version: 3.8.3
+buggy: 03dacc1
+fixed: 89d8aba76a2bb930e520590d145e3d67b2046e39
+bug_api:
+    pandas.core.arrays.integer.IntegerArray._values_for_argsort(self) -> np.ndarray
+--------
+bug_id: 34
+python_version: 3.8.3
+buggy: 02a134b
+fixed: cf9ec7854ecb80709804178e769425f02ddf8c64
+bug_api:
+    pandas.core.resample.TimeGrouper._get_time_bins(self, ax):
+--------
+bug_id: 35
+python_version: 3.8.3
+buggy: a7dd3ea
+fixed: f10ec595eccaf86a9f52fe9683e1181a51ba675b
+bug_api:
+    pandas.core.indexes.period.PeriodIndex(DatetimeIndexOpsMixin, Int64Index):
+--------
+bug_id: 36
+python_version: 3.8.3
+buggy: cb41651
+fixed: 51f114b9882a5cf819efddb8be74524814f437e1
+bug_api:
+    pandas.core.dtypes.missing._isna_ndarraylike(obj):
+    pandas.core.dtypes.missing._isna_ndarraylike_old(obj):
+    pandas.core.dtypes.missing._isna_new(obj):
+    pandas.core.dtypes.missing._isna_old(obj):
+    pandas.core.dtypes.missing.na_value_for_dtype(dtype, compat: bool = True):
+--------
+bug_id: 37
+python_version: 3.8.3
+buggy: c69f7d8
+fixed: 845c50c9e2ce611c773422ae9db7097fc3e5fba5
+bug_api:
+    pandas.core.arrays.string_.StringArray.astype(self, dtype, copy=True):
+--------
+bug_id: 38
+python_version: 3.8.3
+buggy: c81d90f
+fixed: e7ee418fa7a519225203fef23481c5fa35834dc3
+bug_api:
+    pandas.core.reshape.reshape._unstack_multiple(data, clocs, fill_value=None):
+--------
+bug_id: 39
+python_version: 3.8.3
+buggy: 8a5f291
+fixed: a3097b5bd172e76dd3524eb5dbe18b6b4c22df50
+bug_api:
+    pandas.core.ops.methods.add_special_arithmetic_methods._wrap_inplace_method(method):
+--------
+bug_id: 40
+python_version: 3.8.3
+buggy: 218cc30
+fixed: 8a5f2917e163e09e08af880819fdf44144b1a5fe
+bug_api:
+    pandas.core.reshape.merge._factorize_keys(lk, rk, sort=True):
+    pandas.core.reshape.merge._get_join_indexers( left_keys, right_keys, sort: bool = False, how: str = "inner", **kwargs ):
+    pandas.core.reshape.merge._right_outer_join(x, y, max_groups):
+--------
+bug_id: 41
+python_version: 3.8.3
+buggy: 1b49f69
+fixed: d4273353bc512e3b4e79c361b879633f33ec7289
+bug_api:
+    pandas.core.internals.blocks.Block(PandasObject):
+    pandas.core.internals.blocks.BoolBlock._can_hold_element(self, element: Any) -> bool
+    pandas.core.internals.blocks.CategoricalBlock._holder(self):
+    pandas.core.internals.blocks.ComplexBlock._can_hold_element(self, element: Any) -> bool
+    pandas.core.internals.blocks.DatetimeBlock.to_native_types( self, slicer=None, na_rep=None, date_format=None, quoting=None, **kwargs ):
+    pandas.core.internals.blocks.DatetimeLikeBlockMixin._holder(self):
+    pandas.core.internals.blocks.DatetimeTZBlock(ExtensionBlock, DatetimeBlock):
+    pandas.core.internals.blocks.ExtensionBlock(Block):
+    pandas.core.internals.blocks.ExtensionBlock.iget(self, col):
+    pandas.core.internals.blocks.FloatBlock.to_native_types( self, slicer=None, na_rep="", float_format=None, decimal=".", quoting=None, **kwargs, ):
+    pandas.core.internals.blocks.IntBlock._can_hold_element(self, element: Any) -> bool
+    pandas.core.internals.blocks.ObjectBlock._can_hold_element(self, element: Any) -> bool
+    pandas.core.internals.blocks.TimeDeltaBlock.fillna(self, value, **kwargs):
+--------
+bug_id: 42
+python_version: 3.8.3
+buggy: b3a0fe4
+fixed: 05780a760400e42ce1b00200dd8204ae4f94044a
+bug_api:
+    pandas._testing.assert_series_equal( left, right, check_dtype=True, check_index_type="equiv", check_series_type=True, check_less_precise=False, check_names=True, check_exact=False, check_datetimelike_compat=False, check_categorical=True, check_category_order=True, obj="Series", ):
+--------
+bug_id: 43
+python_version: 3.8.3
+buggy: 81149fb
+fixed: be7bfe6ab7ae2cba056f61dea6c3b0226bf80082
+bug_api:
+    pandas.core.ops.__init__._arith_method_FRAME(cls, op, special):
+    pandas.core.ops.__init__._should_reindex_frame_op( left: "DataFrame", right, axis, default_axis: int, fill_value, level ) -> bool
+--------
+bug_id: 44
+python_version: 3.8.3
+buggy: 96d22d4
+fixed: 50817487ce5b1a2c4896495509e2b53e22fa3212
+bug_api:
+    pandas.core.indexes.base.Index._shallow_copy_with_infer(self, values, **kwargs):
+    pandas.core.indexes.base.Index.get_indexer_non_unique(self, target):
+    pandas.core.indexes.datetimelike.DatetimeIndexOpsMixin._partial_date_slice( self, reso: str, parsed: datetime, use_lhs: bool = True, use_rhs: bool = True ):
+    pandas.core.indexes.datetimelike.DatetimeIndexOpsMixin.is_all_dates(self) -> bool
+    pandas.core.indexes.datetimes.DatetimeIndex._convert_for_op(self, value):
+    pandas.core.indexes.period.PeriodIndex._maybe_convert_timedelta(self, other):
+    pandas.core.indexes.period.PeriodIndex.get_indexer_non_unique(self, target):
+    pandas.core.indexes.timedeltas.TimedeltaIndex._maybe_promote(self, other):
+--------
+bug_id: 45
+python_version: 3.8.3
+buggy: 74c5306
+fixed: 74f6579941fbe71cf7c033f53977047ac872e469
+bug_api:
+    pandas.core.construction.sanitize_array( data, index, dtype=None, copy: bool = False, raise_cast_failure: bool = False ):
+--------
+bug_id: 46
+python_version: 3.8.3
+buggy: e734449
+fixed: 0ed6d538c38010bcbd540cd6413ae8e4b749d9e6
+bug_api:
+    pandas.core.indexes.multi.MultiIndex.from_product(cls, iterables, sortorder=None, names=lib.no_default):
+    pandas.core.reshape.util.cartesian_product(X):
+    pandas.tests.reshape.test_util.TestCartesianProduct.test_datetimeindex(self):
+--------
+bug_id: 47
+python_version: 3.8.3
+buggy: 1a5b11d
+fixed: 810a4e5b19616efb503767b4518083c9a59c11e6
+bug_api:
+    pandas.core.frame.DataFrame._setitem_array(self, key, value):
+    pandas.core.indexing._LocationIndexer._get_setitem_indexer(self, key):
+--------
+bug_id: 48
+python_version: 3.8.3
+buggy: 9bc3ee0
+fixed: 9e7cb7c102655d0ba92d2561c178da9254d5cef5
+bug_api:
+    pandas.core.groupby.generic.DataFrameGroupBy._cython_agg_blocks( self, how: str, alt=None, numeric_only: bool = True, min_count: int = -1 ) -> "Tuple[List[Block], Index]"
+--------
+bug_id: 49
+python_version: 3.8.3
+buggy: 113c255
+fixed: 37659d47a685ecc5f5117aa56526ece0106c6d0f
+bug_api:
+    pandas.core.strings.str_repeat(arr, repeats):
+--------
+bug_id: 50
+python_version: 3.8.3
+buggy: ebf9668
+fixed: 821aa25c9039e72da9a7b236cf2f9e7d549cbb7b
+bug_api:
+    pandas.core.arrays.categorical._cat_compare_op.func(self, other):
+--------
+bug_id: 51
+python_version: 3.8.3
+buggy: 4800ab4
+fixed: ea1d8fadb95fbc7cafe036274006228400817fd4
+bug_api:
+    pandas.core.indexes.category.CategoricalIndex._delegate_method(self, name: str, *args, **kwargs):
+--------
+bug_id: 52
+python_version: 3.8.3
+buggy: 20a84a5
+fixed: 7017599821e02ba95282848c12f7d3b5f2ce670a
+bug_api:
+    pandas.core.groupby.generic.SeriesGroupBy.nunique(self, dropna: bool = True) -> Series
+--------
+bug_id: 53
+python_version: 3.8.3
+buggy: f9b49c8
+fixed: 020dcce17e3bd0983fca5b02556bd431140ab371
+bug_api:
+    pandas.core.indexes.base.Index._convert_scalar_indexer(self, key, kind: str_t):
+    pandas.core.series.Series._get_value(self, label, takeable: bool = False):
+    pandas.tests.indexing.test_scalar.TestScalar2.test_frame_raises_type_error(self):
+    pandas.tests.indexing.test_scalar.TestScalar2.test_series_at_raises_type_error(self):
+--------
+bug_id: 54
+python_version: 3.8.3
+buggy: 25443f0
+fixed: 00e8e4ab0c5e4c7bfb3e356e660d9f088d4a82a4
+bug_api:
+    pandas.core.dtypes.dtypes.CategoricalDtype._from_values_or_dtype( cls, values=None, categories=None, ordered: Optional[bool] = None, dtype: Optional["CategoricalDtype"] = None, ) -> "CategoricalDtype"
+    pandas.tests.indexes.common.Base.test_equals(self, indices):
+--------
+bug_id: 55
+python_version: 3.8.3
+buggy: 6ab00bc
+fixed: 628dfba239865adc09c94108b288bcb60c619950
+bug_api:
+    pandas.core.generic.NDFrame._get_item_cache(self, item):
+    pandas.core.indexing._iLocIndexer._is_scalar_access(self, key: Tuple) -> bool
+--------
+bug_id: 56
+python_version: 3.8.3
+buggy: 9e69040
+fixed: dafec63f2e138d0451dae5b37edea2e83f9adc8a
+bug_api:
+    pandas.core.frame.DataFrame._get_value(self, index, col, takeable: bool = False):
+--------
+bug_id: 57
+python_version: 3.8.3
+buggy: 267d2d8
+fixed: 84444538a88721c5ee74de8836b716d3c1adc4b8
+bug_api:
+    pandas._testing.assert_series_equal( left, right, check_dtype=True, check_index_type="equiv", check_series_type=True, check_less_precise=False, check_names=True, check_exact=False, check_datetimelike_compat=False, check_categorical=True, obj="Series", ):
+    pandas.core.arrays.categorical.Categorical.replace(self, to_replace, value, inplace: bool = False):
+--------
+bug_id: 58
+python_version: 3.8.3
+buggy: 634a41f
+fixed: 16684f2affaf901b42a12e50f9c29e7c034ad7ea
+bug_api:
+    pandas.core.arrays.categorical.Categorical.from_codes(cls, codes, categories=None, ordered=None, dtype=None):
+--------
+bug_id: 59
+python_version: 3.8.3
+buggy: 292a993
+fixed: 8dd9fabd2ad9104e747084437b9ad436d5be087a
+bug_api:
+    pandas.core.window.rolling._Rolling_and_Expanding.corr(self, other=None, pairwise=None, **kwargs):
+--------
+bug_id: 60
+python_version: 3.8.3
+buggy: 6bc2dca
+fixed: fcf7258c19b0a6a712f33fb0bcefdae426be7e7f
+bug_api:
+    pandas.core.window.rolling._Rolling_and_Expanding.apply( self, func, raw: bool = False, engine: str = "cython", engine_kwargs: Optional[Dict] = None, args: Optional[Tuple] = None, kwargs: Optional[Dict] = None, ):
+--------
+bug_id: 61
+python_version: 3.8.3
+buggy: 74dad82
+fixed: f7e2b74f1bcc1d1cbebbc42481e33f0abb2843dc
+bug_api:
+    pandas.core.series.Series._get_with(self, key):
+--------
+bug_id: 62
+python_version: 3.8.3
+buggy: 46a77f6
+fixed: 74dad82827e9b13552df2d6d3fbbeb901821b53f
+bug_api:
+    pandas.core.internals.blocks.Block.setitem(self, indexer, value):
+    pandas.io.stata.StataReader._do_convert_missing(self, data: DataFrame, convert_missing: bool) -> DataFrame
+--------
+bug_id: 63
+python_version: 3.8.3
+buggy: e5c65bf
+fixed: e1ca66bae38b8026079dfcbe0edad5f278546608
+bug_api:
+    pandas.core.indexing._AtIndexer._convert_key(self, key, is_setter: bool = False):
+--------
+bug_id: 64
+python_version: 3.8.3
+buggy: 31c1856
+fixed: d0c84ce57d23a409169daf7232ec7681e42363fe
+bug_api:
+    pandas.io.formats.excel.ExcelFormatter.__init__( self, df, na_rep: str = "", float_format: Optional[str] = None, cols: Optional[Sequence[Label]] = None, header: Union[Sequence[Label], bool] = True, index: bool = True, index_label: Optional[Union[Label, Sequence[Label]]] = None, merge_cells: bool = False, inf_rep: str = "inf", style_converter: Optional[Callable] = None, ):
+--------
+bug_id: 65
+python_version: 3.8.3
+buggy: 2f70e41
+fixed: 2f9a44635bd8d468cf008f2855ce2dcfb9e90586
+bug_api:
+    pandas.io.common.get_handle( path_or_buf, mode: str, encoding=None, compression: Optional[Union[str, Mapping[str, Any]]] = None, memory_map: bool = False, is_text: bool = True, ):
+    pandas.io.parsers.CParserWrapper.__init__(self, src, **kwds):
+--------
+bug_id: 66
+python_version: 3.8.3
+buggy: f5409cb
+fixed: d84f9eb32aea33a8f790e8e365cf226eddd5c7a7
+bug_api:
+    pandas.core.generic.NDFrame.xs(self, key, axis=0, level=None, drop_level: bool_t = True):
+    pandas.core.internals.managers.SingleBlockManager.fast_xs(self, loc):
+--------
+bug_id: 67
+python_version: 3.8.3
+buggy: c3e32d7
+fixed: 1996b17599731b889895b0e1edf758588c068fbb
+bug_api:
+    pandas.core.internals.blocks.DatetimeLikeBlockMixin.internal_values(self):
+--------
+bug_id: 68
+python_version: 3.8.3
+buggy: 01582c4
+fixed: d28db65bdba16e9400a16469ba2707f94ae63483
+bug_api:
+    pandas.core.arrays.interval.IntervalArray.size(self) -> int
+    pandas.tests.extension.base.methods.BaseMethodsTests.test_shift_empty_array(self, data, periods):
+--------
+bug_id: 69
+python_version: 3.8.3
+buggy: 426d445
+fixed: 948f95756c79543bb089a94a85e73011a3730b2d
+bug_api:
+    pandas.core.indexing._AtIndexer._convert_key(self, key, is_setter: bool = False):
+--------
+bug_id: 70
+python_version: 3.8.3
+buggy: a05e6c9
+fixed: 06ef193a5c1957c0a76e3e88bc7b834b38972c39
+bug_api:
+    pandas.core.groupby.groupby._GroupBy._try_cast(self, result, obj, numeric_only: bool = False):
+    pandas.core.groupby.ops.BaseGrouper._cython_operation( self, kind: str, values, how: str, axis, min_count: int = -1, **kwargs ) -> Tuple[np.ndarray, Optional[List[str]]]
+    pandas.tests.groupby.aggregate.test_aggregate.test_aggregate_mixed_types():
+    pandas.tests.resample.test_datetime_index.test_resample_integerarray():
+    pandas.tests.resample.test_timedelta.test_resample_categorical_data_with_timedeltaindex():
+--------
+bug_id: 71
+python_version: 3.8.3
+buggy: 74a5edc
+fixed: a5daff22e6e37af4946c614f85b110905e063be3
+bug_api:
+    pandas.core.reshape.tile.cut( x, bins, right: bool = True, labels=None, retbins: bool = False, precision: int = 3, include_lowest: bool = False, duplicates: str = "raise", ):
+--------
+bug_id: 72
+python_version: 3.8.3
+buggy: a9b61a9
+fixed: 0c50950f2a7e32887eff6be5979f09772091e1de
+bug_api:
+    pandas.core.internals.blocks.Block.setitem(self, indexer, value):
+--------
+bug_id: 73
+python_version: 3.8.3
+buggy: f1d7ac6
+fixed: 6f93898d32c0f1fdb382d1e9dee434c158998374
+bug_api:
+    pandas.core.frame.DataFrame(NDFrame):
+    pandas.core.frame.DataFrame._combine_frame(self, other, func, fill_value=None, level=None):
+    pandas.core.frame.DataFrame._combine_match_index(self, other, func):
+    pandas.core.ops.missing.mask_zero_div_zero(x, y, result):
+--------
+bug_id: 74
+python_version: 3.8.3
+buggy: 9a211aa
+fixed: 839e7f1416148caff518a5b75327a2480a2bbbb4
+bug_api:
+    pandas.core.indexes.timedeltas.TimedeltaIndex.__new__( cls, data=None, unit=None, freq=None, closed=None, dtype=_TD_DTYPE, copy=False, name=None, ):
+--------
+bug_id: 75
+python_version: 3.8.3
+buggy: 2038d7a
+fixed: 9a211aae9f710db23c9113aea0251e2758904755
+bug_api:
+    pandas.core.indexes.period.PeriodIndex.get_loc(self, key, method=None, tolerance=None):
+    pandas.core.indexes.period.PeriodIndex.get_value(self, series, key):
+--------
+bug_id: 76
+python_version: 3.8.3
+buggy: 4da554f
+fixed: 47922d3b00edfc264f73b1484589734bbd077c11
+bug_api:
+    pandas.io.json._json.Parser._try_convert_data(self, name, data, use_dtypes=True, convert_dates=True):
+--------
+bug_id: 77
+python_version: 3.8.3
+buggy: 667bb37
+fixed: daef69c1366e31c3c49aea6f2e55f577d0c832fd
+bug_api:
+    pandas.core.ops.array_ops.na_logical_op(x: np.ndarray, y, op):
+--------
+bug_id: 78
+python_version: 3.8.3
+buggy: f5aa542
+fixed: bd6b395a1e8fb7d099fa17a0e24f8fe3b628822c
+bug_api:
+    pandas.core.frame.DataFrame._reduce( self, op, name, axis=0, skipna=True, numeric_only=None, filter_type=None, **kwds ):
+--------
+bug_id: 79
+python_version: 3.8.3
+buggy: 38ea154
+fixed: 0b0cd08524e4472eb15835c2b91621dc0a6eeeb0
+bug_api:
+    pandas.core.groupby.grouper.get_grouper.is_in_axis(key) -> bool
+    pandas.core.indexes.datetimes.DatetimeIndex.get_loc(self, key, method=None, tolerance=None):
+    pandas.core.indexes.datetimes.DatetimeIndex.get_value(self, series, key):
+    pandas.core.indexes.multi.MultiIndex.get_loc_level(self, key, level=0, drop_level: bool = True):
+    pandas.core.series.Series.__setitem__(self, key, value):
+--------
+bug_id: 80
+python_version: 3.8.3
+buggy: d0d93db
+fixed: 351760c0655b6c383e449cf857b9a718e3545229
+bug_api:
+    pandas.core.arrays.masked.BaseMaskedArray.__len__(self) -> int
+    pandas.core.generic.NDFrame.__invert__(self):
+    pandas.core.indexing.check_bool_indexer(index: Index, key) -> np.ndarray
+    pandas.tests.arrays.test_boolean.data(dtype):
+    pandas.tests.extension.base.ops.BaseComparisonOpsTests.test_direct_arith_with_series_returns_not_implemented(self, data):
+    pandas.tests.frame.test_operators.TestDataFrameUnaryOperators.test_invert(self, float_frame):
+--------
+bug_id: 81
+python_version: 3.8.3
+buggy: b529857
+fixed: 339edcdb7ecc6edc6fde1b7d1413dbb746d2bcca
+bug_api:
+    pandas.core.arrays.integer.IntegerArray.astype(self, dtype, copy=True):
+--------
+bug_id: 82
+python_version: 3.8.3
+buggy: 6f395ad
+fixed: e83a6bddac8c89b144dfe0783594dd332c5b3030
+bug_api:
+    pandas.core.internals.concat._get_empty_dtype_and_na(join_units):
+--------
+bug_id: 83
+python_version: 3.8.3
+buggy: 964400d
+fixed: 7ffcf9d6753e7de2c5318e8e0ecdc63586d502f3
+bug_api:
+    pandas.core.indexes.api._get_combined_index( indexes: List[Index], intersect: bool = False, sort: bool = False ) -> Index
+    pandas.core.indexes.api.get_objs_combined_axis( objs, intersect: bool = False, axis=0, sort: bool = True ) -> Index
+    pandas.core.reshape.concat._Concatenator._get_comb_axis(self, i: int) -> Index
+--------
+bug_id: 84
+python_version: 3.8.3
+buggy: 469b4b7
+fixed: 24d7c06130f9c2aeebedc26971b244ce076f7d0a
+bug_api:
+    pandas.core.reshape.reshape._unstack_multiple(data, clocs, fill_value=None):
+    pandas.tests.series.test_analytics.TestSeriesAnalytics.test_is_monotonic(self):
+--------
+bug_id: 85
+python_version: 3.8.3
+buggy: f1aaf62
+fixed: 29edd119d31a9ee7d4f89e8c1dc8af96f0c19dce
+bug_api:
+    pandas.core.indexes.multi.MultiIndex._get_grouper_for_level(self, mapper, level):
+--------
+bug_id: 86
+python_version: 3.8.3
+buggy: 55cfabb
+fixed: f792d8c50ee456aa8aa2ae406d8e6b8843f45614
+bug_api:
+    pandas.core.reshape.pivot.pivot(data: "DataFrame", index=None, columns=None, values=None) -> "DataFrame"
+--------
+bug_id: 87
+python_version: 3.8.3
+buggy: 641346c
+fixed: a890239b7020dec714d9819b718d83f786bfda34
+bug_api:
+    pandas.core.reshape.pivot.crosstab( index, columns, values=None, rownames=None, colnames=None, aggfunc=None, margins=False, margins_name: str = "All", dropna: bool = True, normalize=False, ) -> "DataFrame"
+--------
+bug_id: 88
+python_version: 3.8.3
+buggy: 698920f
+fixed: 586bcb16023ae870b0ad7769f6d9077903705486
+bug_api:
+    pandas.core.reshape.pivot.pivot_table( data, values=None, index=None, columns=None, aggfunc="mean", fill_value=None, margins=False, dropna=True, margins_name="All", observed=False, ) -> "DataFrame"
+--------
+bug_id: 89
+python_version: 3.8.3
+buggy: 0dc317f
+fixed: feaa5033b7810f7775fd4806c27b2f9f1e9b5051
+bug_api:
+    pandas.core.reshape.reshape._unstack_multiple(data, clocs, fill_value=None):
+--------
+bug_id: 90
+python_version: 3.8.3
+buggy: a474a01
+fixed: 1c3d64bae7c07b5ae1be337e0ebd751385b7ce27
+bug_api:
+    pandas._testing.round_trip_pickle(obj: FrameOrSeries, path: Optional[str] = None) -> FrameOrSeries
+    pandas.io.pickle.read_pickle(path, compression="infer"):
+    pandas.io.pickle.to_pickle(obj, path, compression="infer", protocol=pickle.HIGHEST_PROTOCOL):
+--------
+bug_id: 91
+python_version: 3.8.3
+buggy: 5c12d4f
+fixed: cb9a1c7d0319c34a97247973ca96af53ead8033a
+bug_api:
+    pandas.core.indexes.timedeltas.TimedeltaIndex( DatetimeTimedeltaMixin, dtl.TimelikeOps, TimedeltaDelegateMixin, ):
+--------
+bug_id: 92
+python_version: 3.8.3
+buggy: f2b213c
+fixed: 511a2847f4330c54d079d04b3cac4febe0fe9915
+bug_api:
+    pandas.core.generic.NDFrame.asof(self, where, subset=None):
+    pandas.core.indexes.period.PeriodIndex(DatetimeIndexOpsMixin, Int64Index, PeriodDelegateMixin):
+    pandas.core.indexes.period.PeriodIndex._get_string_slice(self, key):
+    pandas.core.resample.TimeGrouper._get_period_bins(self, ax):
+    pandas.tests.indexes.period.test_period.TestPeriodIndex.test_index_duplicate_periods(self):
+    pandas.tests.indexes.period.test_tools.TestPeriodIndex.test_searchsorted(self, freq):
+--------
+bug_id: 94
+python_version: 3.8.3
+buggy: 8803056
+fixed: 613df15047887957f5964d2a6ce59ea20b0c4c91
+bug_api:
+    pandas.core.indexes.datetimelike.DatetimeIndexOpsMixin(ExtensionIndex, ExtensionOpsMixin):
+    pandas.core.indexes.datetimelike.DatetimeIndexOpsMixin.take(self, indices, axis=0, allow_fill=True, fill_value=None, **kwargs):
+    pandas.core.indexes.datetimelike.DatetimeTimedeltaMixin._set_freq(self, freq):
+--------
+bug_id: 95
+python_version: 3.8.3
+buggy: 036dc88
+fixed: c99dfea33612f44e97c2365f78c0ca6d5754a1bc
+bug_api:
+    pandas.core.arrays.period._period_array_cmp(cls, op):
+    pandas.core.arrays.period._period_array_cmp.wrapper(self, other):
+--------
+bug_id: 96
+python_version: 3.8.3
+buggy: 5e488a0
+fixed: 6d67cf9f02dd22cc870fd407f569197512700203
+bug_api:
+    pandas.tseries.offsets.BusinessHourMixin.apply(self, other):
+--------
+bug_id: 97
+python_version: 3.8.3
+buggy: f9e524c
+fixed: 6f690b088190581552e04c53288819472fdb2dbe
+bug_api:
+    pandas.core.indexes.timedeltas.TimedeltaIndex._fast_union(self, other):
+    pandas.core.indexes.timedeltas.TimedeltaIndex._union(self, other: "TimedeltaIndex", sort):
+--------
+bug_id: 98
+python_version: 3.8.3
+buggy: 8105a7e
+fixed: 09e4b780f09c5aa72bb2a6ae2832612f81dc047f
+bug_api:
+    pandas.core.indexes.base.Index.__new__( cls, data=None, dtype=None, copy=False, name=None, tupleize_cols=True, **kwargs, ) -> "Index"
+--------
+bug_id: 99
+python_version: 3.8.3
+buggy: 2b1b3da
+fixed: b8043724c48890e86fda0265ad5b6ac3d31f1940
+bug_api:
+    pandas.core.tools.datetimes._convert_listlike_datetimes( arg, format, name=None, tz=None, unit=None, errors=None, infer_datetime_format=None, dayfirst=None, yearfirst=None, exact=None, ):
+--------
+bug_id: 100
+python_version: 3.8.3
+buggy: 8806ed7
+fixed: 2b1b3da4c68fdaf9637d12706c5ba3de1a9b20de
+bug_api:
+    pandas.core.generic.NDFrame.pct_change(self, periods=1, fill_method="pad", limit=None, freq=None, **kwargs):
+--------
+bug_id: 101
+python_version: 3.8.3
+buggy: 765d8db
+fixed: 27b713ba677869893552cbeff6bc98a5dd231950
+bug_api:
+    pandas.core.dtypes.cast.astype_nansafe(arr, dtype, copy: bool = True, skipna: bool = False):
+--------
+bug_id: 102
+python_version: 3.8.3
+buggy: efaadd5
+fixed: 765d8db7eef1befef33f4c99d3e206d26e8444c8
+bug_api:
+    pandas.core.internals.construction.init_ndarray(values, index, columns, dtype=None, copy=False):
+--------
+bug_id: 103
+python_version: 3.8.3
+buggy: d1f82f7
+fixed: 19578e364fb47ce10dd14174cffc3ecfea1a58cd
+bug_api:
+    pandas.core.groupby.generic.SeriesGroupBy.pct_change(self, periods=1, fill_method="pad", limit=None, freq=None):
+    pandas.core.groupby.groupby.GroupBy.pct_change(self, periods=1, fill_method="pad", limit=None, freq=None, axis=0):
+--------
+bug_id: 104
+python_version: 3.8.3
+buggy: f738581
+fixed: 8e9b3eee812b70197341c26c40200d8a1a77ed9c
+bug_api:
+    pandas.core.groupby.groupby.GroupBy.quantile(self, q=0.5, interpolation: str = "linear"):
+--------
+bug_id: 105
+python_version: 3.8.3
+buggy: 7e6125a
+fixed: cb5f9d1ff407f5ccef7c717e0c23bbd6ed96cf5f
+bug_api:
+    pandas.core.frame.DataFrame.memory_usage(self, index=True, deep=False):
+    pandas.core.frame.DataFrame.transpose(self, *args, **kwargs):
+    pandas.core.generic.NDFrame._set_axis(self, axis, labels):
+    pandas.tests.arithmetic.conftest.box_df_fail(request):
+    pandas.tests.extension.base.reshaping.BaseReshapingTests.test_ravel(self, data):
+    pandas.tests.extension.json.test_json.TestReshaping.test_unstack(self, data, index):
+    pandas.tests.extension.test_numpy.TestReshaping.test_merge_on_extension_array_duplicates(self, data):
+--------
+bug_id: 106
+python_version: 3.8.3
+buggy: 114d552
+fixed: e46026ff4669a30192b91e362ce8cdcbc9693870
+bug_api:
+    pandas.core.indexes.base.Index.get_indexer_non_unique(self, target):
+--------
+bug_id: 107
+python_version: 3.8.3
+buggy: 47ac4b3
+fixed: fa4949f27ccfbc255bb8dbcd5ec5464b8663f1d2
+bug_api:
+    pandas.core.frame.DataFrame.append(self, other, ignore_index=False, verify_integrity=False, sort=False):
+--------
+bug_id: 108
+python_version: 3.8.3
+buggy: 20e4c18
+fixed: 53a0dfd41a65a33dd7b0963734b24c749212e625
+bug_api:
+    pandas.core.dtypes.cast.infer_dtype_from_scalar(val, pandas_dtype: bool = False):
+--------
+bug_id: 109
+python_version: 3.8.3
+buggy: 8b39de1
+fixed: 68b3eb4f5a7fbc223accbbeddbf03ec8ea31af00
+bug_api:
+    pandas.core.arrays.categorical.Categorical.max(self, skipna=True):
+    pandas.core.arrays.categorical.Categorical.min(self, skipna=True):
+--------
+bug_id: 110
+python_version: 3.8.3
+buggy: cceef8e
+fixed: 96bb151fe1a5b812ecab400adcd297d14fd0e0e4
+bug_api:
+    pandas.core.indexes.base.Index._convert_slice_indexer(self, key: slice, kind=None):
+    pandas.core.indexes.category.CategoricalIndex(Index, accessor.PandasDelegate):
+--------
+bug_id: 111
+python_version: 3.8.3
+buggy: 28715a7
+fixed: 27836e93dc3c9d55c60282ccb15c88c42a340d87
+bug_api:
+    pandas.core.indexes.base.Index._convert_scalar_indexer(self, key, kind=None):
+    pandas.core.indexes.category.CategoricalIndex(Index, accessor.PandasDelegate):
+--------
+bug_id: 112
+python_version: 3.8.3
+buggy: ebbe2a2
+fixed: 8a354b7630f74739212725c38cbaa9b069191a88
+bug_api:
+    pandas.core.indexes.interval.IntervalIndex.get_indexer( self, target: AnyArrayLike, method: Optional[str] = None, limit: Optional[int] = None, tolerance: Optional[Any] = None, ) -> np.ndarray
+    pandas.tests.indexes.interval.test_indexing.TestGetIndexer.test_get_indexer_length_one_interval(self, size, closed):
+--------
+bug_id: 113
+python_version: 3.8.3
+buggy: b164624
+fixed: 8705aad961dd227d38ff93a39697547b98109c9d
+bug_api:
+    pandas.conftest.any_int_dtype(request):
+    pandas.core.arrays.integer.IntegerArray._create_comparison_method.cmp_method(self, other):
+--------
+bug_id: 114
+python_version: 3.8.3
+buggy: 8f0310a
+fixed: 9a222ea0300053ff46da984e3b3f68622ccba9c3
+bug_api:
+    pandas.core.indexes.base.Index.get_value(self, series, key):
+--------
+bug_id: 115
+python_version: 3.8.3
+buggy: ed20822
+fixed: 386494d0dc851be9e86b1576f30fa8705df4d47b
+bug_api:
+    pandas.core.missing.interpolate_1d( xvalues, yvalues, method="linear", limit=None, limit_direction="forward", limit_area=None, fill_value=None, bounds_error=False, order=None, **kwargs, ):
+--------
+bug_id: 116
+python_version: 3.8.3
+buggy: 9333e3d
+fixed: c4fa6a52f7737aecda08f6b0f2d6c27476298ae1
+bug_api:
+    pandas.core.reshape.merge._MergeOperation._get_merge_keys(self):
+--------
+bug_id: 117
+python_version: 3.8.3
+buggy: fc100fe
+fixed: f98d2b6587b74c9a640b062d94911b199d962119
+bug_api:
+    pandas.core.dtypes.missing._isna_old(obj):
+--------
+bug_id: 118
+python_version: 3.8.3
+buggy: 6f1accd
+fixed: 76e39ebcf584042fab4f224a6bd2c903bb0c8aff
+bug_api:
+    pandas.core.reshape.melt.melt( frame: DataFrame, id_vars=None, value_vars=None, var_name=None, value_name="value", col_level=None, ) -> DataFrame
+--------
+bug_id: 119
+python_version: 3.8.3
+buggy: 3f69d62
+fixed: e0bd4d5dd07cc481cb52de3cf3c7bf199cb2df07
+bug_api:
+    pandas.core.reshape.pivot._add_margins( table: Union["Series", "DataFrame"], data, values, rows, cols, aggfunc, observed=None, margins_name: str = "All", fill_value=None, ):
+--------
+bug_id: 120
+python_version: 3.8.3
+buggy: 2b0cac7
+fixed: c5a1f9e2c373ced9ef2f02ab64d11eaa7b4248f2
+bug_api:
+    pandas.core.groupby.generic.SeriesGroupBy.count(self) -> Series
+    pandas.core.groupby.generic.SeriesGroupBy.nunique(self, dropna: bool = True) -> Series
+    pandas.core.groupby.groupby.GroupBy._reindex_output(self, output):
+    pandas.core.groupby.groupby.GroupBy.nth(self, n: Union[int, List[int]], dropna: Optional[str] = None) -> DataFrame
+    pandas.core.groupby.groupby.GroupBy.size(self):
+    pandas.core.groupby.groupby.GroupBy.tail(self, n=5):
+--------
+bug_id: 121
+python_version: 3.8.3
+buggy: ad4c4d5
+fixed: 958756af5cb40658e975a70d29089b68aea93040
+bug_api:
+    pandas.core.internals.blocks.ObjectBlock._replace_coerce( self, to_replace, value, inplace=True, regex=False, convert=False, mask=None ):
+    pandas.core.internals.managers.BlockManager.replace_list(self, src_list, dest_list, inplace=False, regex=False):
+--------
+bug_id: 122
+python_version: 3.8.3
+buggy: 07e6b9d
+fixed: 30059081e946a2020d08d49bf4fa7b771d10089a
+bug_api:
+    pandas.core.internals.managers.BlockManager.equals(self, other):
+--------
+bug_id: 123
+python_version: 3.8.3
+buggy: b6d64d2
+fixed: 17fe9a467581ca39f44c89876ebd0d38b9ca77ea
+bug_api:
+    pandas.core.indexes.base.Index.__new__( cls, data=None, dtype=None, copy=False, name=None, fastpath=None, tupleize_cols=True, **kwargs, ) -> "Index"
+    pandas.core.indexes.numeric.NumericIndex(Index):
+    pandas.core.indexes.numeric.NumericIndex.__new__(cls, data=None, dtype=None, copy=False, name=None, fastpath=None):
+    pandas.core.indexes.range.RangeIndex(Int64Index):
+--------
+bug_id: 124
+python_version: 3.8.3
+buggy: deceebe
+fixed: 5a0f7e9e03976020ba52a7473f90cb1c8a4354c0
+bug_api:
+    pandas.core.strings.StringMethods(NoNewAttributesMixin):
+--------
+bug_id: 125
+python_version: 3.8.3
+buggy: e639af2
+fixed: fb08ceeeeba2ba62f92b47d424b3ae83c20ed9db
+bug_api:
+    pandas.core.arrays.categorical.Categorical.isin(self, values):
+    pandas.core.internals.blocks.CategoricalBlock.where( self, other, cond, align=True, errors="raise", try_cast: bool = False, axis: int = 0, ) -> List["Block"]
+--------
+bug_id: 126
+python_version: 3.8.3
+buggy: 29be383
+fixed: e639af2afd18b90ab9063df9c1927ae1f357a418
+bug_api:
+    pandas.core.frame.DataFrame.append(self, other, ignore_index=False, verify_integrity=False, sort=None):
+--------
+bug_id: 127
+python_version: 3.8.3
+buggy: f7d6b58
+fixed: 710d82c0d393c9031e469ec0371660d8187b7dc3
+bug_api:
+    pandas.core.generic.NDFrame.pct_change(self, periods=1, fill_method="pad", limit=None, freq=None, **kwargs):
+--------
+bug_id: 128
+python_version: 3.8.3
+buggy: 794a1c2
+fixed: 112e6b8d054f9adc1303138533ed6506975f94db
+bug_api:
+    pandas.io.json._json.read_json( path_or_buf=None, orient=None, typ="frame", dtype=None, convert_axes=None, convert_dates=True, keep_default_dates=True, numpy=False, precise_float=False, date_unit=None, encoding=None, lines=False, chunksize=None, compression="infer", ):
+--------
+bug_id: 129
+python_version: 3.8.3
+buggy: 5b580fb
+fixed: 82c9547ddcaf2fd70e00f1368731f14a03bbac88
+bug_api:
+    pandas.core.arrays.datetimelike.DatetimeLikeArrayMixin.__rsub__(self, other):
+--------
+bug_id: 130
+python_version: 3.8.3
+buggy: 7adc14a
+fixed: 8efc717e4652e1e4bfbc4455da1d40eb676eed91
+bug_api:
+    pandas.core.groupby.ops.BinGrouper.group_info(self):
+--------
+bug_id: 131
+python_version: 3.8.3
+buggy: 73745be
+fixed: bf5848f111c92fc5c6c11a93a3bc2480f138f1b1
+bug_api:
+    pandas.core.indexes.accessors.CombinedDatetimelikeProperties.__new__(cls, data):
+    pandas.core.indexes.accessors.Properties._delegate_property_get(self, name):
+--------
+bug_id: 132
+python_version: 3.8.3
+buggy: 221c8a7
+fixed: bd8f07fb29d2ac819f4c8e8e1b8e6d40f8b0f40c
+bug_api:
+    pandas.core.nanops.nanstd(values, axis=None, skipna=True, ddof=1, mask=None):
+    pandas.core.series.Series._reduce( self, op, name, axis=0, skipna=True, numeric_only=None, filter_type=None, **kwds ):
+--------
+bug_id: 133
+python_version: 3.8.3
+buggy: 343544d
+fixed: c983d52e3a3a8a191359814417f375b1dc8b04c1
+bug_api:
+    pandas.core.generic.NDFrame.interpolate( self, method="linear", axis=0, limit=None, inplace=False, limit_direction="forward", limit_area=None, downcast=None, **kwargs ):
+--------
+bug_id: 134
+python_version: 3.8.3
+buggy: da1401b
+fixed: b1eb97bdfe17f477600eef19e82d65480457bbf5
+bug_api:
+    pandas.tseries.holiday.AbstractHolidayCalendar(metaclass=HolidayCalendarMetaClass):
+--------
+bug_id: 135
+python_version: 3.8.3
+buggy: 0df22b6
+fixed: f41219179de69fed5c2a4b7df821394af1aa6559
+bug_api:
+    pandas.core.groupby.ops.BaseGrouper.agg_series(self, obj, func):
+--------
+bug_id: 136
+python_version: 3.8.3
+buggy: 3954fa7
+fixed: 6241b9d3b3b8fd688cf32e45539719f1b9ec25c1
+bug_api:
+    pandas.core.reshape.merge._AsOfMerge._get_merge_keys(self):
+--------
+bug_id: 137
+python_version: 3.8.3
+buggy: a1b2c4b
+fixed: 48f1a67469c91c38e78ebb2648061fe73dd79e6b
+bug_api:
+    pandas.core.arrays.categorical.Categorical.astype(self, dtype: Dtype, copy: bool = True) -> ArrayLike
+--------
+bug_id: 138
+python_version: 3.8.3
+buggy: 3dcbec5
+fixed: c59c2df94e5563819a824f49fa6f55636bdb4445
+bug_api:
+    pandas.core.reshape.tile._coerce_to_type(x):
+--------
+bug_id: 139
+python_version: 3.8.3
+buggy: 7705cd2
+fixed: 0ffdbe36f0df732f2700cda4a84be758084ff901
+bug_api:
+    pandas.core.groupby.grouper.Grouping.__init__( self, index, grouper=None, obj=None, name=None, level=None, sort=True, observed=False, in_axis=False, ):
+--------
+bug_id: 140
+python_version: 3.8.3
+buggy: 3b19e1d
+fixed: 4375daffeed16531bae3fdaf85324b590d1dcb59
+bug_api:
+    pandas.core.groupby.generic._recast_datetimelike_result(result: DataFrame) -> DataFrame
+--------
+bug_id: 141
+python_version: 3.8.3
+buggy: b298696
+fixed: 411dd249e755d7e281603fe3e0ab9e0e48383df9
+bug_api:
+    pandas.core.indexes.range.RangeIndex.get_indexer(self, target, method=None, limit=None, tolerance=None):
+--------
+bug_id: 142
+python_version: 3.8.3
+buggy: 7721f31
+fixed: 65815e6f33e25991e3d40a53c581ffb3c7daf70f
+bug_api:
+    pandas.core.algorithms.diff(arr, n: int, axis: int = 0):
+    pandas.tests.series.test_timeseries.TestTimeSeries.test_asfreq_datetimeindex_empty_series(self):
+--------
+bug_id: 143
+python_version: 3.8.3
+buggy: c13c13b
+fixed: df918becf698741861da0e9b7e810d477b0eb194
+bug_api:
+    pandas.core.indexes.range.RangeIndex(Int64Index):
+--------
+bug_id: 144
+python_version: 3.8.3
+buggy: b106108
+fixed: ffe6cfdbf82d663c3f77567bde11f1666de1df38
+bug_api:
+    pandas.plotting._matplotlib.core.BarPlot(MPLPlot):
+--------
+bug_id: 145
+python_version: 3.8.3
+buggy: 3bd222d
+fixed: f08a1e62e31fc11e7e5bd7bec72b7e6d86473423
+bug_api:
+    pandas.core.ops.__init__.dispatch_to_series(left, right, func, str_rep=None, axis=None):
+--------
+bug_id: 146
+python_version: 3.8.3
+buggy: 5ebb1e4
+fixed: 74cba561ece511e24abb5145225bf98a929ca6c9
+bug_api:
+    pandas.core.dtypes.missing.array_equivalent(left, right, strict_nan=False):
+    pandas.core.indexes.base.Index.equals(self, other):
+--------
+bug_id: 147
+python_version: 3.8.3
+buggy: 6acfc75
+fixed: 773f341c8cc5a481a5a222508718034457ed1ebc
+bug_api:
+    pandas.core.dtypes.dtypes.DatetimeTZDtype.__init__(self, unit="ns", tz=None):
+    pandas.core.dtypes.dtypes.DatetimeTZDtype.construct_from_string(cls, string):
+--------
+bug_id: 148
+python_version: 3.8.3
+buggy: 4ac7f9d
+fixed: 95edcf1cbee630e42daca0404c44d8128ea156fb
+bug_api:
+    pandas.core.apply.FrameApply.apply_empty_result(self):
+--------
+bug_id: 149
+python_version: 3.8.3
+buggy: 0d69d91
+fixed: fa1364d1299a53093bc704f9c34c595b602a568b
+bug_api:
+    pandas.io.parquet.FastParquetImpl.write( self, df, path, compression="snappy", index=None, partition_cols=None, **kwargs ):
+--------
+bug_id: 150
+python_version: 3.8.3
+buggy: 54e9b75
+fixed: d38627b5889db3f663cad339fe8f995af823b76b
+bug_api:
+    pandas.core.dtypes.missing.array_equivalent(left, right, strict_nan=False):
+--------
+bug_id: 151
+python_version: 3.8.3
+buggy: 6110608
+fixed: 5a227a410c520ceec2d94369a44e2ab774a40dc3
+bug_api:
+    pandas.core.arrays.numpy_.PandasArray.__setitem__(self, key, value):
+--------
+bug_id: 152
+python_version: 3.8.3
+buggy: eb8cce0
+fixed: f61deb962ac0853595a43ad024c482b018d1792b
+bug_api:
+    pandas.core.series.Series.append(self, to_append, ignore_index=False, verify_integrity=False):
+--------
+bug_id: 153
+python_version: 3.8.3
+buggy: ae22b80
+fixed: 0c0a0cfbadcf01864d499599712edc9022eea12e
+bug_api:
+    pandas.core.internals.blocks.Block.to_native_types(self, slicer=None, na_rep="nan", quoting=None, **kwargs):
+--------
+bug_id: 154
+python_version: 3.8.3
+buggy: 3f5b5c4
+fixed: e0c63b4cfaa821dfe310f4a8a1f84929ced5f5bd
+bug_api:
+    pandas.core.groupby.groupby.GroupBy._get_cythonized_result( self, how, grouper, aggregate=False, cython_dtype=None, needs_values=False, needs_mask=False, needs_ngroups=False, result_is_index=False, pre_processing=None, post_processing=None, **kwargs ):
+--------
+bug_id: 155
+python_version: 3.8.3
+buggy: 4252ab7
+fixed: 0bde7cedf46209a9fd4fa8c7f9fbce8b49aa78cd
+bug_api:
+    pandas.core.window.rolling.Rolling._on(self):
+--------
+bug_id: 156
+python_version: 3.8.3
+buggy: 42d6ee7
+fixed: 05cc95971e56b503d4df9911a44cd60a7b74cc79
+bug_api:
+    pandas.core.sparse.frame.SparseDataFrame._combine_match_columns(self, other, func, level=None):
+    pandas.core.sparse.frame.SparseDataFrame._combine_match_index(self, other, func, level=None):
+--------
+bug_id: 157
+python_version: 3.8.3
+buggy: b1c871c
+fixed: def01cf7bbb5ef8c9bf2e19737ea918e6a76a143
+bug_api:
+    pandas.core.reshape.merge._AsOfMerge._get_merge_keys(self):
+--------
+bug_id: 158
+python_version: 3.8.3
+buggy: a76df79
+fixed: b1c871ce4b5e76b3cffe1ebd4216d36379872352
+bug_api:
+    pandas.core.series.Series.rename(self, index=None, **kwargs):
+--------
+bug_id: 159
+python_version: 3.8.3
+buggy: e55b698
+fixed: 62ab439b168d972546e06d329916c6be7ddd1288
+bug_api:
+    pandas.core.frame.DataFrame._combine_frame(self, other, func, fill_value=None, level=None):
+--------
+bug_id: 160
+python_version: 3.8.3
+buggy: 489d1ff
+fixed: fb62fcf91c874e9c24fa83693c4e6e613f35f864
+bug_api:
+    pandas.core.computation.expressions._can_use_numexpr(op, op_str, a, b, dtype_check):
+--------
+bug_id: 161
+python_version: 3.8.3
+buggy: a818281
+fixed: ca5198a6daa7757e398112a17ccadc9e7d078d96
+bug_api:
+    pandas.core.arrays.categorical.Categorical.fillna(self, value=None, method=None, limit=None):
+--------
+bug_id: 162
+python_version: 3.8.3
+buggy: 341043d
+fixed: 640d9e1f5fe8ab64d1f6496b8216c28185e53225
+bug_api:
+    pandas.core.reshape.pivot._normalize(table, normalize, margins, margins_name="All"):
+--------
+bug_id: 163
+python_version: 3.8.3
+buggy: 61819ab
+fixed: f669f94a186ea444cc771985a915e90eecf218a9
+bug_api:
+    pandas.core.window._Window._prep_values(self, values: Optional[np.ndarray] = None) -> np.ndarray
+--------
+bug_id: 164
+python_version: 3.8.3
+buggy: ac69333
+fixed: 61819aba14dd7b3996336aaed84d07cd936d92b5
+bug_api:
+    pandas.core.tools.datetimes._convert_listlike_datetimes( arg, box, format, name=None, tz=None, unit=None, errors=None, infer_datetime_format=None, dayfirst=None, yearfirst=None, exact=None, ):
+--------
+bug_id: 165
+python_version: 3.8.3
+buggy: 9fe8a0f
+fixed: 9b1c005142fed227081dd454eab1a414168d458e
+bug_api:
+    pandas.core.arrays.datetimelike.DatetimeLikeArrayMixin(ExtensionOpsMixin, AttributesMixin, ExtensionArray):
+    pandas.core.arrays.datetimelike.DatetimeLikeArrayMixin.__sub__(self, other):
+    pandas.tests.arithmetic.test_period.TestPeriodIndexArithmetic.test_parr_add_sub_tdt64_nat_array(self, box_df_fail, other):
+    pandas.tests.arithmetic.test_timedelta64.TestTimedelta64ArithmeticUnsorted.test_timedelta(self, freq):
+--------
+bug_id: 166
+python_version: 3.8.3
+buggy: 4056ded
+fixed: d44fb07063e9a8bd8a209ddce35b40d8a56c8d02
+bug_api:
+    pandas.core.frame.DataFrame._join_compat( self, other, on=None, how="left", lsuffix="", rsuffix="", sort=False ):
+--------
+bug_id: 167
+python_version: 3.8.3
+buggy: 6af6d51
+fixed: 226398224d260d908a1f3d0f23c16fa9ffc8f9b0
+bug_api:
+    pandas.core.indexes.base.Index(IndexOpsMixin, PandasObject):
+    pandas.core.indexes.datetimes.DatetimeIndex(DatetimeIndexOpsMixin, Int64Index, DatetimeDelegateMixin):
+    pandas.core.indexes.period.PeriodIndex(DatetimeIndexOpsMixin, Int64Index, PeriodDelegateMixin):
+    pandas.core.indexing._LocIndexer._get_partial_string_timestamp_match_key(self, key, labels):
+    pandas.core.indexing._LocIndexer._is_scalar_access(self, key: Tuple):
+    pandas.core.indexing.convert_to_index_sliceable(obj, key):
+--------
+bug_id: 168
+python_version: 3.8.3
+buggy: 2de4fbb
+fixed: 1fa1ad91b29c5474cbb86cbcbcdcd50537cad0ae
+bug_api:
+    pandas.core.groupby.grouper._get_grouper( obj, key=None, axis=0, level=None, sort=True, observed=False, mutated=False, validate=True, ):
+--------
+bug_id: 169
+python_version: 3.8.3
+buggy: 4d9016e
+fixed: 01babb590cb15ef5c6e9ad890ea580a5112e6999
+bug_api:
+    pandas.core.frame.DataFrame.quantile(self, q=0.5, axis=0, numeric_only=True, interpolation="linear"):

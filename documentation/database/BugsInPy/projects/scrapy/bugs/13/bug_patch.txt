@@ -1,0 +1,1 @@
+diff --git a/scrapy/pipelines/images.py b/scrapy/pipelines/images.py

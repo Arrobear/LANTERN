@@ -1,0 +1,2 @@
+diff --git a/keras/backend/cntk_backend.py b/keras/backend/cntk_backend.py
+diff --git a/keras/layers/recurrent.py b/keras/layers/recurrent.py

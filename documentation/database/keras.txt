@@ -1,0 +1,381 @@
+bug_id: 1
+python_version: 3.7.3
+buggy: 331d5b0102ab0cc79cece1f03cc551d8105db3c9
+fixed: 8e23a3ec47a2ccbf6cdd222a80886c6b9f17264f
+bug_api:
+    keras.backend.tensorflow_backend.get_variable_shape(x):
+    keras.backend.tensorflow_backend.print_tensor(x, message=''):
+    keras.backend.tensorflow_backend.update(x, new_x):
+    keras.backend.tensorflow_backend.update_add(x, increment):
+    keras.backend.tensorflow_backend.update_sub(x, decrement):
+    keras.backend.theano_backend.print_tensor(x, message=''):
+    keras.initializers.Orthogonal.__call__(self, shape, dtype=None):
+    keras.initializers.RandomNormal.__init__(self, mean=0., stddev=0.05, seed=None):
+    keras.initializers.RandomUniform.__init__(self, minval=-0.05, maxval=0.05, seed=None):
+    keras.initializers.TruncatedNormal.__init__(self, mean=0., stddev=0.05, seed=None):
+    keras.initializers.VarianceScaling.__call__(self, shape, dtype=None):
+    tests.keras.backend.backend_test.TestBackend.test_clip_supports_tensor_arguments(self):
+    tests.keras.backend.backend_test.TestBackend.test_function_tf_feed_dict(self):
+    tests.keras.backend.backend_test.TestBackend.test_log(self):
+    tests.keras.backend.backend_test.TestBackend.test_separable_conv(self, op, input_shape, kernel_shape, depth_multiplier, padding, data_format):
+    tests.keras.backend.backend_test.TestBackend.test_value_manipulation(self, function_name):
+--------
+bug_id: 2
+python_version: 3.7.3
+buggy: 2f55055a9f053b35fa721d3eb75dd07ea5a5f1e3
+fixed: c24d16af155e20976bdf61e468ba760408e676ff
+bug_api:
+    keras.backend.numpy_backend.l2_normalize(x, axis=-1):
+--------
+bug_id: 3
+python_version: 3.7.3
+buggy: c0d1709cbae3d05efc6dd224230012bc120be8e5
+fixed: c13d2723d01212d09dfdda39b0ad439803ec9230
+bug_api:
+    keras.models._clone_functional_model(model, input_tensors=None):
+--------
+bug_id: 4
+python_version: 3.7.3
+buggy: b0bfd5201da2bfced84028bcc5bda05bdfd75af7
+fixed: 4185cbb50bfcae9cc30b0fc7b67e81d67a50a8ac
+bug_api:
+    keras.optimizers.TFOptimizer(Optimizer):
+--------
+bug_id: 5
+python_version: 3.7.3
+buggy: b847b4601d608050bab6eccd049fce28b7bf1b1f
+fixed: e11c48d9ce3ee47bb8a966549b14cbd5b10ee70d
+bug_api:
+    keras.utils.data_utils.get_file(fname, origin, untar=False, md5_hash=None, file_hash=None, cache_subdir='datasets', hash_algorithm='auto', extract=False, archive_format='auto', cache_dir=None):
+--------
+bug_id: 6
+python_version: 3.7.3
+buggy: 88af7d0c97497b5c3a198ee9416b2accfbc72c36
+fixed: 4b54657ab4806b0aaef8f8eeb973edb83c3d3483
+bug_api:
+    keras.engine.training_utils.weighted_masked_objective.weighted(y_true, y_pred, weights, mask=None):
+--------
+bug_id: 7
+python_version: 3.7.3
+buggy: 26b620fb37c885d60183f83abc744f43775ce75a
+fixed: c05ef1fd95a6024155ab59656fef8dac5a45c335
+bug_api:
+    keras.wrappers.scikit_learn.KerasRegressor.predict(self, x, **kwargs):
+--------
+bug_id: 8
+python_version: 3.7.3
+buggy: 87540a2a2f42e00c4a2ca7ca35d19f96e62e6cb0
+fixed: d78c982b326adeed6ac25200dc6892ff8f518ca6
+bug_api:
+    keras.engine.network.Network.from_config(cls, config, custom_objects=None):
+    keras.engine.network.Network.from_config.process_node(layer, node_data):
+--------
+bug_id: 9
+python_version: 3.7.3
+buggy: 0cd3b07eb5de1aaaad84d1ff7f7c2ed7dab4b23c
+fixed: 0505393746d56ddacc34bb1c016dba79429c9ac9
+bug_api:
+    docs.autogen.process_list_block(docstring, starting_point, section_end, leading_spaces, marker):
+--------
+bug_id: 10
+python_version: 3.7.3
+buggy: 8f41e41eda6e8ea96403cae5798a5a89c8bb5605
+fixed: c1c4afe60b1355a6c0e83577791a0423f37a3324
+bug_api:
+    keras.engine.training_utils.standardize_weights(y, sample_weight=None, class_weight=None, sample_weight_mode=None):
+--------
+bug_id: 11
+python_version: 3.7.3
+buggy: 36b9e4c055f32718a036cabaf767325b010c7485
+fixed: d6b5c5ebb410e3366c9d7aca41977a60134bfe10
+bug_api:
+    keras.engine.training_generator.evaluate_generator(model, generator, steps=None, max_queue_size=10, workers=1, use_multiprocessing=False, verbose=0):
+    keras.engine.training_generator.fit_generator(model, generator, steps_per_epoch=None, epochs=1, verbose=1, callbacks=None, validation_data=None, validation_steps=None, class_weight=None, max_queue_size=10, workers=1, use_multiprocessing=False, shuffle=True, initial_epoch=0):
+    keras.engine.training_generator.predict_generator(model, generator, steps=None, max_queue_size=10, workers=1, use_multiprocessing=False, verbose=0):
+    keras.engine.training_utils.iter_sequence_infinite(seq):
+    keras.utils.data_utils.Sequence(object):
+--------
+bug_id: 13
+python_version: 3.7.3
+buggy: 2bfd1f2c950df5fc3f40b903c1966f1b0a48bee4
+fixed: a07253d8269e1b750f0a64767cc9a07da8a3b7ea
+bug_api:
+    keras.engine.training_generator.fit_generator(model, generator, steps_per_epoch=None, epochs=1, verbose=1, callbacks=None, validation_data=None, validation_steps=None, class_weight=None, max_queue_size=10, workers=1, use_multiprocessing=False, shuffle=True, initial_epoch=0):
+--------
+bug_id: 14
+python_version: 3.7.3
+buggy: 98465b85d020f1326bcef7632f1261a9a7a84e92
+fixed: 02bc5010a04bb11c8e91835cc9775c8149dec754
+bug_api:
+    keras.metrics.sparse_top_k_categorical_accuracy(y_true, y_pred, k=5):
+--------
+bug_id: 15
+python_version: 3.7.3
+buggy: 5b6243485acc20cc36f2db4f258512c332d691ec
+fixed: f60313e29657b2afb6a02f28dba5936bc0dd09e6
+bug_api:
+    keras.callbacks.CSVLogger.__init__(self, filename, separator=',', append=False):
+    keras.callbacks.CSVLogger.on_epoch_end(self, epoch, logs=None):
+    keras.callbacks.CSVLogger.on_train_begin(self, logs=None):
+--------
+bug_id: 16
+python_version: 3.7.3
+buggy: 514aca20c6f076a86819d7180f36c3b2e8bcc33b
+fixed: fe38f9dfc8c732a77ac03507b63c79b1d2acfba2
+bug_api:
+    keras.engine.sequential.Sequential(Model):
+    keras.engine.sequential.Sequential.build(self, input_shape=None):
+    keras.engine.sequential.Sequential.predict_classes(self, x, batch_size=32, verbose=0):
+--------
+bug_id: 17
+python_version: 3.7.3
+buggy: c913b6da92f6ab9a3f4c897caa4085e782a14680
+fixed: 5a6af4bc6d44e9adbc2a21804bfcd18c4ce849ef
+bug_api:
+    keras.metrics.sparse_categorical_accuracy(y_true, y_pred):
+--------
+bug_id: 18
+python_version: 3.7.3
+buggy: 9400be98783135a1d42dd238f4e6c3aa048eceea
+fixed: 244546c2fe5165b6770eb456afd5fac8878473c5
+bug_api:
+    keras.backend.tensorflow_backend.Function.__call__(self, inputs):
+    keras.backend.tensorflow_backend.Function.__init__(self, inputs, outputs, updates=None, name=None, **session_kwargs):
+    keras.backend.tensorflow_backend.Function._call(self, inputs):
+    keras.backend.tensorflow_backend.Function._make_callable(self, feed_arrays, feed_symbols, symbol_vals, session):
+--------
+bug_id: 19
+python_version: 3.7.3
+buggy: f9210387088fe91b5bc8999cf0cb41a0fe9eacf6
+fixed: 66f8cc7ac4942f7f9fe0164a2a854a6264b87735
+bug_api:
+    keras.backend.cntk_backend.rnn._recurrence(x, states, m):
+    keras.layers.recurrent.GRUCell.__init__(self, units, activation='tanh', recurrent_activation='hard_sigmoid', use_bias=True, kernel_initializer='glorot_uniform', recurrent_initializer='orthogonal', bias_initializer='zeros', kernel_regularizer=None, recurrent_regularizer=None, bias_regularizer=None, kernel_constraint=None, recurrent_constraint=None, bias_constraint=None, dropout=0., recurrent_dropout=0., implementation=1, reset_after=False, **kwargs):
+    keras.layers.recurrent.LSTMCell.__init__(self, units, activation='tanh', recurrent_activation='hard_sigmoid', use_bias=True, kernel_initializer='glorot_uniform', recurrent_initializer='orthogonal', bias_initializer='zeros', unit_forget_bias=True, kernel_regularizer=None, recurrent_regularizer=None, bias_regularizer=None, kernel_constraint=None, recurrent_constraint=None, bias_constraint=None, dropout=0., recurrent_dropout=0., implementation=1, **kwargs):
+    keras.layers.recurrent.RNN(Layer):
+    keras.layers.recurrent.RNN.compute_output_shape(self, input_shape):
+    keras.layers.recurrent.SimpleRNNCell.__init__(self, units, activation='tanh', use_bias=True, kernel_initializer='glorot_uniform', recurrent_initializer='orthogonal', bias_initializer='zeros', kernel_regularizer=None, recurrent_regularizer=None, bias_regularizer=None, kernel_constraint=None, recurrent_constraint=None, bias_constraint=None, dropout=0., recurrent_dropout=0., **kwargs):
+    keras.layers.recurrent.StackedRNNCells.__init__(self, cells, **kwargs):
+    keras.layers.recurrent.StackedRNNCells.build(self, input_shape):
+    keras.layers.recurrent.StackedRNNCells.call(self, inputs, states, constants=None, **kwargs):
+--------
+bug_id: 20
+python_version: 3.7.3
+buggy: 76da5f0a21ca98e4bf6706e182fb825243e76204
+fixed: 6dd087ab73b09e449144ff17450cc14f981b9ac2
+bug_api:
+    keras.backend.cntk_backend.conv2d_transpose(x, kernel, output_shape, strides=(1, 1), padding='valid', data_format=None):
+    keras.backend.tensorflow_backend._preprocess_conv1d_input(x, data_format):
+    keras.backend.tensorflow_backend._preprocess_conv2d_input(x, data_format):
+    keras.backend.tensorflow_backend.conv2d_transpose(x, kernel, output_shape, strides=(1, 1), padding='valid', data_format=None):
+    keras.backend.theano_backend.conv2d_transpose(x, kernel, output_shape, strides=(1, 1), padding='valid', data_format=None):
+    keras.layers.convolutional.Conv2DTranspose.__init__(self, filters, kernel_size, strides=(1, 1), padding='valid', output_padding=None, data_format=None, activation=None, use_bias=True, kernel_initializer='glorot_uniform', bias_initializer='zeros', kernel_regularizer=None, bias_regularizer=None, activity_regularizer=None, kernel_constraint=None, bias_constraint=None, **kwargs):
+    keras.layers.convolutional.Conv2DTranspose.call(self, inputs):
+    keras.layers.convolutional.Conv2DTranspose.compute_output_shape(self, input_shape):
+    keras.utils.conv_utils.conv_input_length(output_length, filter_size, padding, stride):
+    keras.utils.conv_utils.deconv_length(dim_size, stride_size, kernel_size, padding, output_padding):
+--------
+bug_id: 21
+python_version: 3.7.3
+buggy: c7b7328cc99fd5d7c298e57c6020043451d89a61
+fixed: 1fc585adb57f20a2acf69f0cd08b731259b8d2f8
+bug_api:
+    keras.callbacks.EarlyStopping(Callback):
+    keras.callbacks.EarlyStopping.__init__(self, monitor='val_loss', min_delta=0, patience=0, verbose=0, mode='auto', baseline=None):
+    keras.callbacks.EarlyStopping.on_epoch_end(self, epoch, logs=None):
+--------
+bug_id: 22
+python_version: 3.7.3
+buggy: 54386efa549f850dff13f79fc3af67799a4e5d4f
+fixed: ee02d256611b17d11e37b86bd4f618d7f2a37d84
+bug_api:
+    keras.engine.input_layer.InputLayer.__init__(self, input_shape=None, batch_size=None, batch_input_shape=None, dtype=None, input_tensor=None, sparse=False, name=None):
+--------
+bug_id: 23
+python_version: 3.7.3
+buggy: 3dcd9c767ce6875fc8b69c74971ac8a552e23131
+fixed: 69c30a150f0b2caee7961ca1c0080960ef5ad6f6
+bug_api:
+    keras.engine.sequential.Sequential.add(self, layer):
+--------
+bug_id: 24
+python_version: 3.7.3
+buggy: d7884570b10951d156aa086ee29a4df9eab79cf3
+fixed: bcf0031b54d555179be81c088cc3df0a723d7907
+bug_api:
+    keras.callbacks.TensorBoard.set_model(self, model):
+--------
+bug_id: 25
+python_version: 3.7.3
+buggy: b470a595f7278acf5e7e47521edf25d3c4f479f1
+fixed: 84e168b5fa55933e02e767ff7c86fcc0232aecc6
+bug_api:
+    keras.applications.imagenet_utils._preprocess_numpy_input(x, data_format, mode):
+--------
+bug_id: 26
+python_version: 3.7.3
+buggy: 87417470c8168772559be0531e297120c569a422
+fixed: 97d5fa920e4f8248128f7c1b460fd9bb20d3478f
+bug_api:
+    keras.backend.tensorflow_backend.rnn._step(time, output_ta_t, *states):
+--------
+bug_id: 27
+python_version: 3.7.3
+buggy: 49f5b931410bc2e56378f20a15e8ac919e0efb88
+fixed: b076e227da6beaf87d6c84eff1a92285e4662acf
+bug_api:
+    keras.layers.wrappers.Bidirectional.updates(self):
+--------
+bug_id: 28
+python_version: 3.7.3
+buggy: 6171b3656ebd9b6038f709ba83f7475de284ba4e
+fixed: 5422fdd38baad36730cb6aeb946e17eeae6a551c
+bug_api:
+    keras.preprocessing.sequence.TimeseriesGenerator.__getitem__(self, index):
+    keras.preprocessing.sequence.TimeseriesGenerator.__init__(self, data, targets, length, sampling_rate=1, stride=1, start_index=0, end_index=None, shuffle=False, reverse=False, batch_size=128):
+--------
+bug_id: 29
+python_version: 3.7.3
+buggy: a341c014412cbfc86a9dd9816ae228e398dff3a2
+fixed: adc321b4d7a4e22f6bdb00b404dfe5e23d4887aa
+bug_api:
+    keras.engine.training.Model._fit_loop(self, f, ins, out_labels=None, batch_size=None, epochs=100, verbose=1, callbacks=None, val_f=None, val_ins=None, shuffle=True, callback_metrics=None, initial_epoch=0, steps_per_epoch=None, validation_steps=None):
+    keras.engine.training.Model._test_loop(self, f, ins, batch_size=None, verbose=0, steps=None):
+    keras.engine.training.Model.compile(self, optimizer, loss=None, metrics=None, loss_weights=None, sample_weight_mode=None, weighted_metrics=None, target_tensors=None, **kwargs):
+    keras.engine.training.Model.compile.handle_metrics(metrics, weights=None):
+    keras.engine.training.Model.evaluate_generator(self, generator, steps=None, max_queue_size=10, workers=1, use_multiprocessing=False, verbose=0):
+    keras.engine.training.Model.fit_generator(self, generator, steps_per_epoch=None, epochs=1, verbose=1, callbacks=None, validation_data=None, validation_steps=None, class_weight=None, max_queue_size=10, workers=1, use_multiprocessing=False, shuffle=True, initial_epoch=0):
+--------
+bug_id: 30
+python_version: 3.7.3
+buggy: c08ef613af27da896cee168daeee5c6fad1980b6
+fixed: 2c8d1d03599cc03243bce8f07ed9c4a3d5f384f9
+bug_api:
+    keras.engine.training.Model.evaluate_generator(self, generator, steps=None, max_queue_size=10, workers=1, use_multiprocessing=False, verbose=0):
+    keras.engine.training.Model.fit_generator(self, generator, steps_per_epoch=None, epochs=1, verbose=1, callbacks=None, validation_data=None, validation_steps=None, class_weight=None, max_queue_size=10, workers=1, use_multiprocessing=False, shuffle=True, initial_epoch=0):
+--------
+bug_id: 31
+python_version: 3.7.3
+buggy: ced81968b0e9d8b1389e6580721ac60d9cf3ca60
+fixed: e2a10a5e6e156a45e946c4d08db7133f997c1f9a
+bug_api:
+    keras.backend.tensorflow_backend.ctc_batch_cost(y_true, y_pred, input_length, label_length):
+--------
+bug_id: 32
+python_version: 3.7.3
+buggy: a3d160b9467c99cbb27f9aa0382c759f45c8ee66
+fixed: 709f791af201caaab4aa180bda259989087cfe47
+bug_api:
+    keras.callbacks.ReduceLROnPlateau(Callback):
+    keras.callbacks.ReduceLROnPlateau._reset(self):
+    keras.callbacks.ReduceLROnPlateau.on_epoch_end(self, epoch, logs=None):
+--------
+bug_id: 33
+python_version: 3.7.3
+buggy: 1c9a49781da2101507db23e2014e4e5d16bd2e52
+fixed: 70ad0d6e4a569701ef106058397ad0540ec08340
+bug_api:
+    keras.preprocessing.text.text_to_word_sequence(text, filters='!"#$%&()*+,-./:;<=>?@[\\]^_`{|}~\t\n', lower=True, split=" "):
+--------
+bug_id: 34
+python_version: 3.7.3
+buggy: 7ef5244a2f1f7f7b76e3c804b82cbb20cdf4d139
+fixed: 4b74fc5418944c9f449eb88ed4b40ada280fa5ca
+bug_api:
+    keras.engine.training.Model.evaluate_generator(self, generator, steps=None, max_queue_size=10, workers=1, use_multiprocessing=False):
+    keras.engine.training.Model.fit_generator(self, generator, steps_per_epoch=None, epochs=1, verbose=1, callbacks=None, validation_data=None, validation_steps=None, class_weight=None, max_queue_size=10, workers=1, use_multiprocessing=False, shuffle=True, initial_epoch=0):
+    keras.engine.training.Model.predict_generator(self, generator, steps=None, max_queue_size=10, workers=1, use_multiprocessing=False, verbose=0):
+    keras.utils.data_utils.Sequence.on_epoch_end(self):
+--------
+bug_id: 35
+python_version: 3.7.3
+buggy: 06eaeebecfb73c23bfd531013ca172ee3bf5069c
+fixed: 738819de0b7e6bc45abed8d0640f02b81c6ac4e9
+bug_api:
+    keras.preprocessing.image.DirectoryIterator._get_batches_of_transformed_samples(self, index_array):
+    keras.preprocessing.image.ImageDataGenerator.standardize(self, x):
+    keras.preprocessing.image.NumpyArrayIterator._get_batches_of_transformed_samples(self, index_array):
+--------
+bug_id: 36
+python_version: 3.7.3
+buggy: 85f011df5a5c0fcf1f01b39eca338eb6b7e58401
+fixed: fb1887d132a8ce8548ff53d868a6ba531cd63b34
+bug_api:
+    keras.backend.tensorflow_backend.separable_conv1d(x, depthwise_kernel, pointwise_kernel, strides=1, padding='valid', data_format=None, dilation_rate=1):
+--------
+bug_id: 37
+python_version: 3.7.3
+buggy: 81f6b3aa5b2b6215a533180e848a3b4dff851d03
+fixed: 1d2ad790dd43a2d702176c1170b2f3fd592a385a
+bug_api:
+    keras.layers.recurrent.RNN.__call__(self, inputs, initial_state=None, constants=None, **kwargs):
+    keras.layers.wrappers.Bidirectional.__init__(self, layer, merge_mode='concat', weights=None, **kwargs):
+    keras.layers.wrappers.Bidirectional.call(self, inputs, training=None, mask=None, initial_state=None):
+    keras.layers.wrappers.Bidirectional.compute_output_shape(self, input_shape):
+--------
+bug_id: 38
+python_version: 3.7.3
+buggy: 53ec990d54130dd0a457dd235c93d39de32d571d
+fixed: 64f80d6077edd5f277a1181df94bf4510ea0517a
+bug_api:
+    keras.layers.recurrent.StackedRNNCells.build(self, input_shape):
+--------
+bug_id: 39
+python_version: 3.7.3
+buggy: 3a431ea52d090fb3ef8a1e0e5d7f796d9a42e097
+fixed: a5ecde595c47f35fd7293d52eba48efd687ca94e
+bug_api:
+    keras.utils.generic_utils.Progbar.update(self, current, values=None, force=False):
+--------
+bug_id: 40
+python_version: 3.7.3
+buggy: 871007dbb0e6211459b9d16244cc3c9683459df7
+fixed: 4cad455ef4da600c96ddc69800bab39d0e52b677
+bug_api:
+    keras.layers.recurrent.RNN.compute_output_shape(self, input_shape):
+--------
+bug_id: 41
+python_version: 3.7.3
+buggy: a27b4a51f4880ad3a7669531b667c1ef44b173ef
+fixed: 4a58b178073f0ba3b166220f7ebd7d56149bfb20
+bug_api:
+    keras.utils.data_utils.GeneratorEnqueuer.__init__(self, generator, use_multiprocessing=False, wait_time=0.05, seed=None):
+    keras.utils.data_utils.GeneratorEnqueuer.get(self):
+    keras.utils.data_utils.GeneratorEnqueuer.start.data_generator_task():
+    keras.utils.data_utils.GeneratorEnqueuer.stop(self, timeout=None):
+    keras.utils.data_utils.OrderedEnqueuer.get(self):
+--------
+bug_id: 42
+python_version: 3.7.3
+buggy: 67a432c273cbd65866b1d2cb1e2c62714b633b6e
+fixed: 2f3edf96078d78450b985bdf3bfffe7e0c627169
+bug_api:
+    keras.engine.training.Model(Container):
+    keras.engine.training.Model.evaluate_generator(self, generator, steps, max_queue_size=10, workers=1, use_multiprocessing=False):
+    keras.engine.training.Model.fit_generator(self, generator, steps_per_epoch, epochs=1, verbose=1, callbacks=None, validation_data=None, validation_steps=None, class_weight=None, max_queue_size=10, workers=1, use_multiprocessing=False, shuffle=True, initial_epoch=0):
+    keras.engine.training.Model.predict_generator(self, generator, steps, max_queue_size=10, workers=1, use_multiprocessing=False, verbose=0):
+    keras.models.Sequential(Model):
+    keras.models.Sequential.evaluate_generator(self, generator, steps, max_queue_size=10, workers=1, use_multiprocessing=False):
+    keras.models.Sequential.fit_generator(self, generator, steps_per_epoch, epochs=1, verbose=1, callbacks=None, validation_data=None, validation_steps=None, class_weight=None, max_queue_size=10, workers=1, use_multiprocessing=False, shuffle=True, initial_epoch=0):
+    keras.models.Sequential.predict_generator(self, generator, steps, max_queue_size=10, workers=1, use_multiprocessing=False, verbose=0):
+--------
+bug_id: 43
+python_version: 3.7.3
+buggy: e3e97c401aa8251e957b73fba8ed4d108c106f12
+fixed: b17169ca5d6cd1c8aeb237fc2bb0555c9e1b6a02
+bug_api:
+    keras.utils.np_utils.to_categorical(y, num_classes=None):
+--------
+bug_id: 44
+python_version: 3.7.3
+buggy: cc08f0f01fe97a9659e3da8fa9b290a54992c74a
+fixed: 3292aa5a30350c67627f173ceac713956f68271f
+bug_api:
+    keras.layers.recurrent.RNN(Layer):
+--------
+bug_id: 45
+python_version: 3.7.3
+buggy: d368dc870bfd8fdd4ca0ff82bd5b61aa549291c5
+fixed: 159bb1aac17a8de0f96997d35703b8f26926a848
+bug_api:
+    keras.layers.recurrent.LSTMCell.call(self, inputs, states, training=None):

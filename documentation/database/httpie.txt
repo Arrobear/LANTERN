@@ -1,0 +1,35 @@
+bug_id: 1
+python_version: 3.7.3
+buggy: 001bda19450ad85c91345eea3cfa3991e1d492ba
+fixed: 5300b0b490b8db48fac30b5e32164be93dc574b7
+bug_api:
+    httpie.downloads.filename_from_url(url, content_type):
+--------
+bug_id: 2
+python_version: 3.7.3
+buggy: 356e0436510fee70b4071fac58be81c0a0a7db59
+fixed: e18b609ef7d867d6efa0efe42c832be5e0d09338
+bug_api:
+    httpie.client.get_response(args, config_dir):
+    httpie.core.main(args=sys.argv[1:], env=Environment(), error=None):
+--------
+bug_id: 3
+python_version: 3.7.3
+buggy: 8c33e5e3d31d3cd6476c4d9bc963a4c529f883d2
+fixed: 589887939507ff26d36ec74bd2c045819cfa3d56
+bug_api:
+    httpie.sessions.Session.update_headers(self, request_headers):
+--------
+bug_id: 4
+python_version: 3.7.3
+buggy: 8c892edd4fe700a7ca5cc733dcb4817831d253e2
+fixed: 040d981f00c3f6830b2d0db3daf3c64c080e96e3
+bug_api:
+    httpie.models.HTTPRequest.headers(self):
+--------
+bug_id: 5
+python_version: 3.7.3
+buggy: 16df8848e81eefac830f407e4b985f42b52970da
+fixed: 90af1f742230831792d74d303d1e7ce56c96d4bd
+bug_api:
+    httpie.cli.KeyValueType(object):

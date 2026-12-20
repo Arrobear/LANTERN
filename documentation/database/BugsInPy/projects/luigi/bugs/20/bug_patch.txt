@@ -1,0 +1,1 @@
+diff --git a/luigi/task.py b/luigi/task.py

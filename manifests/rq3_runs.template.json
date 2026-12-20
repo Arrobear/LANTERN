@@ -1,0 +1,26 @@
+{
+  "note": "Replace reference and candidate with explicit Git commits or tags before running. Exact historical revision pairs are not available in the saved summaries.",
+  "runs": [
+    {
+      "run_id": "mimesis",
+      "library": "mimesis",
+      "repo_dir": "mimesis",
+      "reference": "REPLACE_WITH_REFERENCE_REVISION",
+      "candidate": "REPLACE_WITH_CANDIDATE_REVISION"
+    },
+    {
+      "run_id": "boolean",
+      "library": "boolean",
+      "repo_dir": "boolean.py",
+      "reference": "REPLACE_WITH_REFERENCE_REVISION",
+      "candidate": "REPLACE_WITH_CANDIDATE_REVISION"
+    },
+    {
+      "run_id": "glom",
+      "library": "glom",
+      "repo_dir": "glom",
+      "reference": "REPLACE_WITH_REFERENCE_REVISION",
+      "candidate": "REPLACE_WITH_CANDIDATE_REVISION"
+    }
+  ]
+}

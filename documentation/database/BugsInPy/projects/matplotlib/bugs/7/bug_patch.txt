@@ -1,0 +1,1 @@
+diff --git a/lib/matplotlib/colors.py b/lib/matplotlib/colors.py

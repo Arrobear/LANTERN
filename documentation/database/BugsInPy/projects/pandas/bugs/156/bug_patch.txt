@@ -1,0 +1,1 @@
+diff --git a/pandas/core/sparse/frame.py b/pandas/core/sparse/frame.py

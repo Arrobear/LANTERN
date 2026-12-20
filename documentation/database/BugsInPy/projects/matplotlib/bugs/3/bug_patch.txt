@@ -1,0 +1,1 @@
+diff --git a/lib/matplotlib/markers.py b/lib/matplotlib/markers.py

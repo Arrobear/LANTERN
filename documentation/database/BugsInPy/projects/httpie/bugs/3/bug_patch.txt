@@ -1,0 +1,1 @@
+diff --git a/httpie/sessions.py b/httpie/sessions.py

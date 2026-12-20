@@ -1,0 +1,1 @@
+diff --git a/scrapy/contracts/__init__.py b/scrapy/contracts/__init__.py

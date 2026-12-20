@@ -1,0 +1,4 @@
+diff --git a/black.py b/black.py
+diff --git a/blib2to3/pgen2/driver.py b/blib2to3/pgen2/driver.py
+diff --git a/blib2to3/pgen2/tokenize.py b/blib2to3/pgen2/tokenize.py
+diff --git a/tests/data/python37.py b/tests/data/python37.py

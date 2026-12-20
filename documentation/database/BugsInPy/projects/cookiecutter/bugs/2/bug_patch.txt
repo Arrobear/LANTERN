@@ -1,0 +1,1 @@
+diff --git a/cookiecutter/hooks.py b/cookiecutter/hooks.py

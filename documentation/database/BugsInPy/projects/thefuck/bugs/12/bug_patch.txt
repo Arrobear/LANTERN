@@ -1,0 +1,1 @@
+diff --git a/thefuck/rules/no_command.py b/thefuck/rules/no_command.py

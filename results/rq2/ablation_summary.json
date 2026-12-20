@@ -1,0 +1,114 @@
+{
+  "task_count": 57,
+  "groups": [
+    {
+      "id": "lantern",
+      "model": "gpt-5.5",
+      "completed_tasks": 57,
+      "tp": 56,
+      "fp": 0,
+      "fn": 1,
+      "metrics": {
+        "recall": 0.9824561403508771,
+        "precision": 1.0,
+        "f1": 0.9911504424778761,
+        "line_coverage": 0.7557142857142857,
+        "branch_coverage": 0.6254107338444688,
+        "combined_coverage": 0.7162296714238301
+      },
+      "coverage_tasks": 57,
+      "coverage": {
+        "method": "saved-target-invocation-trace-proxy",
+        "covered_lines": 1587,
+        "missing_lines": 513,
+        "covered_branches": 571,
+        "missing_branches": 342,
+        "line_coverage": 0.7557142857142857,
+        "branch_coverage": 0.6254107338444688,
+        "combined_coverage": 0.7162296714238301
+      }
+    },
+    {
+      "id": "without_doc_constraints",
+      "tp": 25,
+      "fp": 0,
+      "metrics": {
+        "recall": 0.43859649122807015,
+        "precision": 1.0,
+        "f1": 0.6097560975609756,
+        "line_coverage": 0.7614678899082569,
+        "branch_coverage": 0.6635262449528937,
+        "combined_coverage": 0.7322074788902292
+      },
+      "model": "gpt-5.6",
+      "completed_tasks": 57,
+      "fn": 32,
+      "coverage_tasks": 56,
+      "coverage": {
+        "method": "saved-target-invocation-trace-proxy",
+        "covered_lines": 1328,
+        "missing_lines": 416,
+        "covered_branches": 493,
+        "missing_branches": 250,
+        "line_coverage": 0.7614678899082569,
+        "branch_coverage": 0.6635262449528937,
+        "combined_coverage": 0.7322074788902292
+      }
+    },
+    {
+      "id": "without_code",
+      "tp": 11,
+      "fp": 2,
+      "metrics": {
+        "recall": 0.19298245614035087,
+        "precision": 0.8461538461538461,
+        "f1": 0.3142857142857142,
+        "line_coverage": 0.4994110718492344,
+        "branch_coverage": 0.39077340569877883,
+        "combined_coverage": 0.46652977412731006
+      },
+      "model": "gpt-5.6",
+      "completed_tasks": 57,
+      "fn": 46,
+      "coverage_tasks": 50,
+      "coverage": {
+        "method": "saved-target-invocation-trace-proxy",
+        "covered_lines": 848,
+        "missing_lines": 850,
+        "covered_branches": 288,
+        "missing_branches": 449,
+        "line_coverage": 0.4994110718492344,
+        "branch_coverage": 0.39077340569877883,
+        "combined_coverage": 0.46652977412731006
+      }
+    },
+    {
+      "id": "independent_regeneration",
+      "model": "gpt-5.6",
+      "completed_tasks": 57,
+      "coverage_tasks": 52,
+      "tp": 49,
+      "fp": 0,
+      "fn": 8,
+      "metrics": {
+        "recall": 0.8596491228070176,
+        "precision": 1.0,
+        "f1": 0.9245283018867925,
+        "line_coverage": 0.6993222427603204,
+        "branch_coverage": 0.5900709219858156,
+        "combined_coverage": 0.6662371134020618
+      },
+      "coverage": {
+        "method": "saved-target-invocation-trace-proxy",
+        "covered_lines": 1135,
+        "missing_lines": 488,
+        "covered_branches": 416,
+        "missing_branches": 289,
+        "line_coverage": 0.6993222427603204,
+        "branch_coverage": 0.5900709219858156,
+        "combined_coverage": 0.6662371134020618
+      }
+    }
+  ],
+  "coverage_method": "saved-target-invocation-trace-proxy; Branch estimated on the bug revision"
+}

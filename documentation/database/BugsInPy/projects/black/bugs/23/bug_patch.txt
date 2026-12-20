@@ -1,0 +1,3 @@
+diff --git a/black.py b/black.py
+diff --git a/blib2to3/pygram.py b/blib2to3/pygram.py
+diff --git a/tests/function.py b/tests/function.py

@@ -1,0 +1,1 @@
+diff --git a/cookiecutter/prompt.py b/cookiecutter/prompt.py

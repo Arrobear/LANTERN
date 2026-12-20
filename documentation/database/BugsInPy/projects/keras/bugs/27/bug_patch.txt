@@ -1,0 +1,1 @@
+diff --git a/keras/layers/wrappers.py b/keras/layers/wrappers.py

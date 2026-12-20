@@ -1,0 +1,1 @@
+diff --git a/pandas/core/internals/construction.py b/pandas/core/internals/construction.py

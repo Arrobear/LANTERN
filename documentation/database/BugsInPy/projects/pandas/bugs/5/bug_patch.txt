@@ -1,0 +1,2 @@
+diff --git a/pandas/core/indexes/base.py b/pandas/core/indexes/base.py
+diff --git a/pandas/tests/indexes/multi/test_join.py b/pandas/tests/indexes/multi/test_join.py

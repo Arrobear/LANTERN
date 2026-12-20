@@ -1,0 +1,320 @@
+bug_id: 1
+python_version: 3.7.0
+buggy: 99036a1298089068dcf80c0985bfcc3f8c24f281
+fixed: 1cc47c667419e0eadc0a6989256ab7b276852adf
+bug_api:
+    youtube_dl.utils._match_one(filter_part, dct):
+--------
+bug_id: 2
+python_version: 3.7.0
+buggy: 84f085d4bdb66ee025fb337bcd571eab7469da97
+fixed: 9d6ac71c27b1dfb662c795ef598dbfd0286682da
+bug_api:
+    youtube_dl.extractor.common.InfoExtractor._parse_mpd_formats(self, mpd_doc, mpd_id=None, mpd_base_url='', formats_dict={}, mpd_url=None):
+--------
+bug_id: 3
+python_version: 3.7.0
+buggy: f5469da9e6e259c1690c7ef54f1da1c19f65036f
+fixed: 95f3f7c20a05e7ac490e768b8470b20538ef8581
+bug_api:
+    youtube_dl.utils.unescapeHTML(s):
+--------
+bug_id: 4
+python_version: 3.7.0
+buggy: bc40b3a5ba44006c23daf7fe0ed872af5e33bdc5
+fixed: 189935f15960300d316e8b07108b076ac6c2186a
+bug_api:
+    youtube_dl.jsinterp.JSInterpreter.interpret_expression(self, expr, local_vars, allow_recursion):
+--------
+bug_id: 5
+python_version: 3.7.0
+buggy: b02b960c6bba834d9e7199ac53430c7933079dc8
+fixed: 7dc2a74e0ac9cfa74cc9de6f586ffd5cc8bac0d9
+bug_api:
+    youtube_dl.utils.unified_timestamp(date_str, day_first=True):
+--------
+bug_id: 6
+python_version: 3.7.0
+buggy: 4f29fa99069760dc47ef9ca5dbf607a567d2982f
+fixed: d631d5f9f27f93767226192e4288990413fa9dbd
+bug_api:
+    youtube_dl.utils.dfxp2srt(dfxp_data):
+    youtube_dl.utils.parse_dfxp_time_expr(time_expr):
+--------
+bug_id: 7
+python_version: 3.7.0
+buggy: 63a64948342ebfe46db8c258765e698a04a61904
+fixed: d01949dc89feb2441f251e42e8a6bfa4711b9715
+bug_api:
+    youtube_dl.utils.js_to_json.fix_kv(m):
+--------
+bug_id: 8
+python_version: 3.7.0
+buggy: cf2ac6df6896dac4d23918867bb86fac1e1088d9
+fixed: f5f4a27a964b41646303921104f4d6d6fd2098e4
+bug_api:
+    youtube_dl.YoutubeDL.YoutubeDL.build_format_selector._parse_format_selection(tokens, inside_merge=False, inside_choice=False, inside_group=False):
+--------
+bug_id: 9
+python_version: 3.7.0
+buggy: 0130afb76e5cb6f470f39f127c8d09eea3e82d0d
+fixed: cf2ac6df6896dac4d23918867bb86fac1e1088d9
+bug_api:
+    youtube_dl.YoutubeDL.YoutubeDL.build_format_selector._parse_filter(tokens):
+    youtube_dl.YoutubeDL.YoutubeDL.build_format_selector._parse_format_selection(tokens, endwith=[]):
+--------
+bug_id: 10
+python_version: 3.7.0
+buggy: 85d586617750d38d742a24f141b099f6b898d269
+fixed: d305dd73a3d6927f0a2c63d08662a183fa173833
+bug_api:
+    youtube_dl.utils.js_to_json.fix_kv(m):
+--------
+bug_id: 11
+python_version: 3.7.4
+buggy: b568561eba6f4aceb87419e21aba11567c5de7da
+fixed: 348c6bf1c1a00eec323d6e21ff7b9b12699afe04
+bug_api:
+    youtube_dl.utils.str_to_int(int_str):
+--------
+bug_id: 12
+python_version: 3.7.4
+buggy: 435e382423f860aca82a58d7c3db58cbfa242b40
+fixed: e118a8794ffe5a3a414afd489726f34d753b0b23
+bug_api:
+    youtube_dl.YoutubeDL.YoutubeDL._build_format_filter(self, filter_spec):
+--------
+bug_id: 13
+python_version: 3.7.4
+buggy: 6945b9e78f38284eb4e440b7badea2fc60b66c2f
+fixed: fad4ceb53404227f471af2f3544c4c14a5df4acb
+bug_api:
+    youtube_dl.utils.urljoin(base, path):
+--------
+bug_id: 14
+python_version: 3.7.4
+buggy: 562de77f41d0c08df9dbb08cfa86ba6c7d239c5a
+fixed: 84213ea8d41d5fe1608333a16ac578dccdf9a915
+bug_api:
+    youtube_dl.extractor.youtube.YoutubeIE._extract_chapters(description, duration):
+    youtube_dl.extractor.youtube.YoutubeIE._real_extract(self, url):
+    youtube_dl.extractor.youtube.YoutubeIE.extract_id(cls, url):
+--------
+bug_id: 15
+python_version: 3.7.4
+buggy: e7f3529f68ee7c8ca78366d37f851cb31fa00f31
+fixed: c384d537f882efab10a78a56ce6dcb0a30f54b47
+bug_api:
+    youtube_dl.utils.js_to_json(code):
+--------
+bug_id: 16
+python_version: 3.7.4
+buggy: 68d43a61b552007a718894967b869c0f1d8ff00f
+fixed: 3869028ffb6be6ab719e5cf1004276dfdfd1216d
+bug_api:
+    youtube_dl.postprocessor.ffmpeg.FFmpegSubtitlesConvertorPP.run(self, info):
+    youtube_dl.utils.dfxp2srt(dfxp_data):
+--------
+bug_id: 17
+python_version: 3.7.4
+buggy: 4bf22f7a1014c55e3358b5a419945071b152eafc
+fixed: 5b232f46dcbdc805507c02edd4fd598f31d544d5
+bug_api:
+    youtube_dl.utils.cli_bool_option(params, command_option, param, true_value='true', false_value='false', separator=None):
+--------
+bug_id: 18
+python_version: 3.7.4
+buggy: dc6520aa3d1fe7afc52613e392f15dde90af4844
+fixed: 0396806f671e5828c2abdeb8048acf8b654507b6
+bug_api:
+    youtube_dl.YoutubeDL.YoutubeDL.process_ie_result(self, ie_result, download=True, extra_info={}):
+--------
+bug_id: 19
+python_version: 3.7.4
+buggy: 9a0942ad55bba714d6eaeb9ee4f66a138ec85e17
+fixed: 15da37c7dc8cf14ba5ce880aa1805fceaa71fc44
+bug_api:
+    youtube_dl.YoutubeDL.YoutubeDL.prepare_filename(self, info_dict):
+--------
+bug_id: 20
+python_version: 3.7.4
+buggy: b6c9fe416243373bcb59eb8aa5ef0baca8f3c97c
+fixed: 609ff8ca19f1c4c168a81121074b91cc0f0d4c47
+bug_api:
+    youtube_dl.utils.get_elements_by_attribute(attribute, value, html, escape_value=True):
+--------
+bug_id: 21
+python_version: 3.7.4
+buggy: 96182695e4e37795a30ab143129c91dab18a9865
+fixed: 4b5de77bdb7765df4797bf068592926285ba709a
+bug_api:
+    youtube_dl.utils.urljoin(base, path):
+--------
+bug_id: 22
+python_version: 3.7.4
+buggy: 1bd05345ea4b91598ec04b8e0d33fd14f9e2eddc
+fixed: db13c16ef8968613680e2bbc85f373c3e74faf98
+bug_api:
+    youtube_dl.utils._match_one(filter_part, dct):
+--------
+bug_id: 23
+python_version: 3.7.4
+buggy: a22b2fd19bd8c08d50f884d1903486d4f00f76ec
+fixed: b3ee552e4b918fb720111b23147e24fa5475a74b
+bug_api:
+    youtube_dl.utils.js_to_json(code):
+    youtube_dl.utils.js_to_json.fix_kv(m):
+--------
+bug_id: 24
+python_version: 3.7.4
+buggy: 2c6da7df4a4d69ec933688e3c53795fd3436a1c6
+fixed: e5a088dc4be4fdcc96927a9f1b7284d4cd49c415
+bug_api:
+    youtube_dl.utils._match_one(filter_part, dct):
+--------
+bug_id: 25
+python_version: 3.7.4
+buggy: 9e5751b9fe72f7425e4cb3f22a56b6a95b59e41d
+fixed: e4659b45474acb563db0ab4284abdfc80837307e
+bug_api:
+    youtube_dl.utils.js_to_json.fix_kv(m):
+--------
+bug_id: 26
+python_version: 3.7.4
+buggy: 4c93ee8d14dc081d413304d2d2eb694cb62cc71a
+fixed: 47212f7bcbd59af40f91796562a6b72ba0439ac4
+bug_api:
+    youtube_dl.utils.js_to_json(code):
+--------
+bug_id: 27
+python_version: 3.7.4
+buggy: d631d5f9f27f93767226192e4288990413fa9dbd
+fixed: db2fe38b5508cbd28b89893219d9cccd41406851
+bug_api:
+    youtube_dl.utils.parse_dfxp_time_expr(time_expr):
+--------
+bug_id: 28
+python_version: 3.7.4
+buggy: bd1512d19649c280197729814766d590ea6c023b
+fixed: 7aefc49c4013efb5056b2c1237e22c52cb5d3c49
+bug_api:
+    youtube_dl.utils._htmlentity_transform(entity):
+--------
+bug_id: 29
+python_version: 3.7.4
+buggy: c514b0ec655b23e7804eb18df04daa863d973f32
+fixed: 6a750402787dfc1f39a9ad347f2d78ae1c94c52c
+bug_api:
+    youtube_dl.utils.unified_strdate(date_str, day_first=True):
+--------
+bug_id: 30
+python_version: 3.7.4
+buggy: f5f4a27a964b41646303921104f4d6d6fd2098e4
+fixed: bb8e55366289e0c129ef85abb8c1ac1cbae86a66
+bug_api:
+    youtube_dl.YoutubeDL.YoutubeDL.build_format_selector._build_selector_function(selector):
+--------
+bug_id: 31
+python_version: 3.7.4
+buggy: ab07963b5cc79812c6fb7e4f9e363533d8123830
+fixed: e8df5cee12378acd708b6686130a73c5edc06f0e
+bug_api:
+    youtube_dl.extractor.minhateca.MinhatecaIE._real_extract(self, url):
+    youtube_dl.utils.parse_duration(s):
+--------
+bug_id: 32
+python_version: 3.7.4
+buggy: bf951c5e29548cfed80480389762edd29fcc8825
+fixed: 609a61e3e6fffce3d45e845f33ae2c5fa2d432ac
+bug_api:
+    youtube_dl.extractor.npo.NPOIE._get_info(self, video_id):
+    youtube_dl.utils.strip_jsonp(code):
+--------
+bug_id: 33
+python_version: 3.7.4
+buggy: 50c8266ef0b2b6d011257a909f47fd623dda8eb2
+fixed: 6ad4013d40e839211e2896129eed05ccd40ee963
+bug_api:
+    youtube_dl.extractor.drtv.DRTVIE(SubtitlesInfoExtractor):
+    youtube_dl.extractor.drtv.DRTVIE._real_extract(self, url):
+    youtube_dl.utils.parse_iso8601(date_str, delimiter='T'):
+--------
+bug_id: 34
+python_version: 3.7.4
+buggy: 07e764439a1cdd3a3b95fbf21acc6a517c6a889e
+fixed: 410f3e73ab268f74a455798ee39de5caba90caea
+bug_api:
+    youtube_dl.utils.ExtractorError.__init__(self, msg, tb=None, expected=False, cause=None, video_id=None):
+    youtube_dl.utils.js_to_json(code):
+--------
+bug_id: 35
+python_version: 3.7.4
+buggy: 89294b5f50462ede8ba83463ff262eb2c5219e1b
+fixed: 99b67fecc5ab6c57eada1e1678034dd71c57e338
+bug_api:
+    youtube_dl.extractor.arte.ArteTVPlus7IE._extract_from_json_url(self, json_url, video_id, lang):
+    youtube_dl.utils.unified_strdate(date_str):
+--------
+bug_id: 36
+python_version: 3.7.4
+buggy: 173a7026d59bacfbfe7a8eea92e10ef6e89d1798
+fixed: a6da7b6b9657f621a927cb4c7bc46cf7c6c27b11
+bug_api:
+    youtube_dl.extractor.facebook.FacebookIE(InfoExtractor):
+--------
+bug_id: 37
+python_version: 3.7.4
+buggy: 98b7cf1acefe398f792ca6ff4c5f84f1b7785fcb
+fixed: 676eb3f2dd542be3e84780b18388253382d3e465
+bug_api:
+    youtube_dl.utils.uppercase_escape(s):
+--------
+bug_id: 38
+python_version: 3.7.4
+buggy: 94eae04c94a43847e8ce7c9bf3d88dd029ef62f6
+fixed: b74fa8cd2c9deb412ac277c6cc44847c3839b844
+bug_api:
+    youtube_dl.extractor.facebook.FacebookIE._login(self):
+    youtube_dl.utils.read_batch_urls(batch_fd):
+--------
+bug_id: 39
+python_version: 3.7.4
+buggy: b04c8f735805ea2671429ac8d683c2887a6b4db8
+fixed: a020a0dc20ced6468ec46214c394f6f360735b1d
+bug_api:
+    youtube_dl.extractor.facebook.FacebookIE(InfoExtractor):
+    youtube_dl.extractor.facebook.FacebookIE._real_extract(self, url):
+    youtube_dl.utils.subprocess_check_output(*args, **kwargs):
+--------
+bug_id: 40
+python_version: 3.7.4
+buggy: 6a7a38967976ea0d0b911c2965aaa74bed2976d7
+fixed: b53466e1680db3d710415329674c887d38af46c5
+bug_api:
+    youtube_dl.downloader.f4m.FlvReader(io.BytesIO):
+    youtube_dl.downloader.f4m.write_flv_header(stream, metadata):
+    youtube_dl.utils.uppercase_escape(s):
+--------
+bug_id: 41
+python_version: 3.7.4
+buggy: 81c2f20b5386d89a62dc27293654d75b77f47473
+fixed: 026fcc04956f2077a50cd4b4e9b87f45d2bcddea
+bug_api:
+    youtube_dl.utils.unified_strdate(date_str):
+--------
+bug_id: 42
+python_version: 3.7.4
+buggy: b853d2e1555dbb4a09fe3d7857c6d2bc044646f4
+fixed: 5aafe895fce2a7be9595cb2e56b7bd73a748e6b6
+bug_api:
+    youtube_dl.extractor.clipsyndicate.ClipsyndicateIE._real_extract(self, url):
+    youtube_dl.extractor.metacritic.MetacriticIE._real_extract(self, url):
+    youtube_dl.extractor.mtv.MTVServicesInfoExtractor._get_videos_info(self, uri):
+    youtube_dl.utils.month_by_name(name):
+--------
+bug_id: 43
+python_version: 3.7.4
+buggy: cecaaf3f58ad9f544dbb79af1e565d9353fa2b2d
+fixed: d6c7a367e88096bb17e323954002c084477fe908
+bug_api:
+    youtube_dl.utils.url_basename(url):

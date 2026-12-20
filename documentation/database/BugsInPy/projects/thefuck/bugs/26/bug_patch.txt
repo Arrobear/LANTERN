@@ -1,0 +1,1 @@
+diff --git a/thefuck/rules/vagrant_up.py b/thefuck/rules/vagrant_up.py

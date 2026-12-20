@@ -1,0 +1,1917 @@
+{
+  "task_count": 57,
+  "tasks": [
+    {
+      "sample": "cookiecutter__4",
+      "project": "cookiecutter",
+      "bug_id": 4,
+      "python_version": "3.6.9",
+      "bug_version": "9568ab6ecd2d6836646006c59473c4a4ac0dee04",
+      "fix_version": "457a1a4e862aab4102b644ff1d2b2e2b5a766b3c",
+      "reference_test_counts": {
+        "lantern": 6,
+        "pynguin": 6,
+        "mutap_gpt5.5": 31,
+        "coverup_gpt5.5": 50
+      },
+      "reference_budget": {
+        "test_cases_per_path": 1,
+        "initial_case_slots": 7,
+        "max_repair_rounds": 8,
+        "case_timeout": 5
+      },
+      "record": {
+        "bug_id": 4,
+        "python_version": "3.6.9",
+        "bug_version": "9568ab6ecd2d6836646006c59473c4a4ac0dee04",
+        "fix_version": "457a1a4e862aab4102b644ff1d2b2e2b5a766b3c",
+        "bug_api": [
+          "cookiecutter.exceptions.InvalidModeException(CookiecutterException):",
+          "cookiecutter.generate.generate_files(repo_dir, context=None, output_dir='.', overwrite_if_exists=False):",
+          "cookiecutter.hooks.run_hook(hook_name, project_dir, context):",
+          "cookiecutter.hooks.run_script(script_path, cwd='.'):",
+          "cookiecutter.hooks.run_script_with_context(script_path, cwd, context):"
+        ]
+      },
+      "initial_api_slots": {
+        "cookiecutter.exceptions.InvalidModeException": 1,
+        "cookiecutter.generate.generate_files": 1,
+        "cookiecutter.hooks.run_hook": 2,
+        "cookiecutter.hooks.run_script": 2,
+        "cookiecutter.hooks.run_script_with_context": 1
+      }
+    },
+    {
+      "sample": "luigi__2",
+      "project": "luigi",
+      "bug_id": 2,
+      "python_version": "3.8.3",
+      "bug_version": "baa54c9f4f809692d62d4c3e4497161717c76550",
+      "fix_version": "24e85945ae39e5975491527e00c3f0f64b42ea6e",
+      "reference_test_counts": {
+        "lantern": 3,
+        "pynguin": 1,
+        "mutap_gpt5.5": 33,
+        "coverup_gpt5.5": 72
+      },
+      "reference_budget": {
+        "test_cases_per_path": 1,
+        "initial_case_slots": 4,
+        "max_repair_rounds": 8,
+        "case_timeout": 5
+      },
+      "record": {
+        "bug_id": 2,
+        "python_version": "3.8.3",
+        "bug_version": "baa54c9f4f809692d62d4c3e4497161717c76550",
+        "fix_version": "24e85945ae39e5975491527e00c3f0f64b42ea6e",
+        "bug_api": [
+          "luigi.contrib.beam_dataflow.BeamDataflowJobTask(MixinNaiveBulkComplete, luigi.Task):",
+          "luigi.contrib.beam_dataflow.BeamDataflowJobTask.__init__(self):"
+        ]
+      },
+      "initial_api_slots": {
+        "luigi.contrib.beam_dataflow.BeamDataflowJobTask": 2,
+        "luigi.contrib.beam_dataflow.BeamDataflowJobTask.__init__": 2
+      }
+    },
+    {
+      "sample": "luigi__4",
+      "project": "luigi",
+      "bug_id": 4,
+      "python_version": "3.8.3",
+      "bug_version": "ffa51b50103a3adaf3c4d0569fdb037a7ba01e8e",
+      "fix_version": "8501e5dbb8d3040453a89bb0d3562526086d51e5",
+      "reference_test_counts": {
+        "lantern": 2,
+        "pynguin": 3,
+        "mutap_gpt5.5": 31,
+        "coverup_gpt5.5": 83
+      },
+      "reference_budget": {
+        "test_cases_per_path": 1,
+        "initial_case_slots": 2,
+        "max_repair_rounds": 8,
+        "case_timeout": 5
+      },
+      "record": {
+        "bug_id": 4,
+        "python_version": "3.8.3",
+        "bug_version": "ffa51b50103a3adaf3c4d0569fdb037a7ba01e8e",
+        "fix_version": "8501e5dbb8d3040453a89bb0d3562526086d51e5",
+        "bug_api": [
+          "luigi.contrib.redshift.S3CopyToTable.copy(self, cursor, f):"
+        ]
+      },
+      "initial_api_slots": {
+        "luigi.contrib.redshift.S3CopyToTable.copy": 2
+      }
+    },
+    {
+      "sample": "luigi__5",
+      "project": "luigi",
+      "bug_id": 5,
+      "python_version": "3.8.3",
+      "bug_version": "45b5711d1900184ccd66c65216d28c0d69d10d4a",
+      "fix_version": "1fbec18ceb7c5de352e6d1df12960c61f09e67c2",
+      "reference_test_counts": {
+        "lantern": 2,
+        "pynguin": 7,
+        "mutap_gpt5.5": 16,
+        "coverup_gpt5.5": 19
+      },
+      "reference_budget": {
+        "test_cases_per_path": 1,
+        "initial_case_slots": 2,
+        "max_repair_rounds": 8,
+        "case_timeout": 5
+      },
+      "record": {
+        "bug_id": 5,
+        "python_version": "3.8.3",
+        "bug_version": "45b5711d1900184ccd66c65216d28c0d69d10d4a",
+        "fix_version": "1fbec18ceb7c5de352e6d1df12960c61f09e67c2",
+        "bug_api": [
+          "luigi.util.inherits.__init__(self, task_to_inherit):",
+          "luigi.util.requires.__call__(self, task_that_requires):"
+        ]
+      },
+      "initial_api_slots": {
+        "luigi.util.inherits.__init__": 1,
+        "luigi.util.requires.__call__": 1
+      }
+    },
+    {
+      "sample": "luigi__6",
+      "project": "luigi",
+      "bug_id": 6,
+      "python_version": "3.8.3",
+      "bug_version": "d9667b7c8ce75f17efa383e8f64e27e5852e6f89",
+      "fix_version": "ce881b2a95743887c6147ff4ba23ce5f622b3f5e",
+      "reference_test_counts": {
+        "lantern": 10,
+        "pynguin": 68,
+        "mutap_gpt5.5": 21,
+        "coverup_gpt5.5": 165
+      },
+      "reference_budget": {
+        "test_cases_per_path": 1,
+        "initial_case_slots": 10,
+        "max_repair_rounds": 8,
+        "case_timeout": 5
+      },
+      "record": {
+        "bug_id": 6,
+        "python_version": "3.8.3",
+        "bug_version": "d9667b7c8ce75f17efa383e8f64e27e5852e6f89",
+        "fix_version": "ce881b2a95743887c6147ff4ba23ce5f622b3f5e",
+        "bug_api": [
+          "luigi.parameter.DictParameter(Parameter):",
+          "luigi.parameter.DictParameter.parse(self, s):",
+          "luigi.parameter.ListParameter(Parameter):",
+          "luigi.parameter.ListParameter.parse(self, x):",
+          "luigi.parameter.ListParameter.serialize(self, x):",
+          "luigi.parameter.TupleParameter(Parameter):",
+          "luigi.parameter.TupleParameter.parse(self, x):",
+          "luigi.parameter._recursively_freeze(value):"
+        ]
+      },
+      "initial_api_slots": {
+        "luigi.parameter.DictParameter": 1,
+        "luigi.parameter.DictParameter.parse": 1,
+        "luigi.parameter.ListParameter": 1,
+        "luigi.parameter.ListParameter.parse": 1,
+        "luigi.parameter.ListParameter.serialize": 1,
+        "luigi.parameter.TupleParameter": 1,
+        "luigi.parameter.TupleParameter.parse": 1,
+        "luigi.parameter._recursively_freeze": 3
+      }
+    },
+    {
+      "sample": "luigi__8",
+      "project": "luigi",
+      "bug_id": 8,
+      "python_version": "3.8.3",
+      "bug_version": "61ee32e9968978c32be12a6af0affa3a5750e87e",
+      "fix_version": "8874b93165953c4f6bbe7b747804654d13290018",
+      "reference_test_counts": {
+        "lantern": 2,
+        "pynguin": 3,
+        "mutap_gpt5.5": 25,
+        "coverup_gpt5.5": 81
+      },
+      "reference_budget": {
+        "test_cases_per_path": 1,
+        "initial_case_slots": 2,
+        "max_repair_rounds": 8,
+        "case_timeout": 5
+      },
+      "record": {
+        "bug_id": 8,
+        "python_version": "3.8.3",
+        "bug_version": "61ee32e9968978c32be12a6af0affa3a5750e87e",
+        "fix_version": "8874b93165953c4f6bbe7b747804654d13290018",
+        "bug_api": [
+          "luigi.contrib.redshift.S3CopyToTable.does_table_exist(self, connection):"
+        ]
+      },
+      "initial_api_slots": {
+        "luigi.contrib.redshift.S3CopyToTable.does_table_exist": 2
+      }
+    },
+    {
+      "sample": "luigi__9",
+      "project": "luigi",
+      "bug_id": 9,
+      "python_version": "3.8.3",
+      "bug_version": "f7e0b7710fd8b12f27625b1efb62a8fde6e206c4",
+      "fix_version": "b7115974c3deadf77113686248b39567cb67e38f",
+      "reference_test_counts": {
+        "lantern": 64,
+        "pynguin": 2,
+        "mutap_gpt5.5": 19,
+        "coverup_gpt5.5": 64
+      },
+      "reference_budget": {
+        "test_cases_per_path": 1,
+        "initial_case_slots": 69,
+        "max_repair_rounds": 8,
+        "case_timeout": 5
+      },
+      "record": {
+        "bug_id": 9,
+        "python_version": "3.8.3",
+        "bug_version": "f7e0b7710fd8b12f27625b1efb62a8fde6e206c4",
+        "fix_version": "b7115974c3deadf77113686248b39567cb67e38f",
+        "bug_api": [
+          "luigi.execution_summary._depth_first_search(set_tasks, current_task, visited):",
+          "luigi.execution_summary._partition_tasks(worker):",
+          "luigi.execution_summary._summary_format(set_tasks, worker):",
+          "test.retcodes_test.RetcodesTest.test_unknown_reason(self):"
+        ]
+      },
+      "initial_api_slots": {
+        "luigi.execution_summary._depth_first_search": 3,
+        "luigi.execution_summary._partition_tasks": 1,
+        "luigi.execution_summary._summary_format": 64,
+        "test.retcodes_test.RetcodesTest.test_unknown_reason": 1
+      }
+    },
+    {
+      "sample": "luigi__24",
+      "project": "luigi",
+      "bug_id": 24,
+      "python_version": "3.8.3",
+      "bug_version": "572fce617a3b8133983cdee2b2cc336a65af5abe",
+      "fix_version": "8a4f73296f237fcf8182c342e62c2cb201c717df",
+      "reference_test_counts": {
+        "lantern": 2,
+        "pynguin": 25,
+        "mutap_gpt5.5": 19,
+        "coverup_gpt5.5": 126
+      },
+      "reference_budget": {
+        "test_cases_per_path": 1,
+        "initial_case_slots": 2,
+        "max_repair_rounds": 5,
+        "case_timeout": 5
+      },
+      "record": {
+        "bug_id": 24,
+        "python_version": "3.8.3",
+        "bug_version": "572fce617a3b8133983cdee2b2cc336a65af5abe",
+        "fix_version": "8a4f73296f237fcf8182c342e62c2cb201c717df",
+        "bug_api": [
+          "luigi.contrib.spark.SparkSubmitTask._dict_arg(self, name, value):"
+        ]
+      },
+      "initial_api_slots": {
+        "luigi.contrib.spark.SparkSubmitTask._dict_arg": 2
+      }
+    },
+    {
+      "sample": "luigi__26",
+      "project": "luigi",
+      "bug_id": 26,
+      "python_version": "3.8.3",
+      "bug_version": "ed351ca3c3baf3657de584db08dfe0414fa000a3",
+      "fix_version": "13673fd488c25325db633b1d49e664fb937fabc2",
+      "reference_test_counts": {
+        "lantern": 8,
+        "pynguin": 6,
+        "mutap_gpt5.5": 20,
+        "coverup_gpt5.5": 16
+      },
+      "reference_budget": {
+        "test_cases_per_path": 1,
+        "initial_case_slots": 8,
+        "max_repair_rounds": 5,
+        "case_timeout": 5
+      },
+      "record": {
+        "bug_id": 26,
+        "python_version": "3.8.3",
+        "bug_version": "ed351ca3c3baf3657de584db08dfe0414fa000a3",
+        "fix_version": "13673fd488c25325db633b1d49e664fb937fabc2",
+        "bug_api": [
+          "luigi.contrib.hadoop_jar.HadoopJarJobRunner.run_job(self, job):"
+        ]
+      },
+      "initial_api_slots": {
+        "luigi.contrib.hadoop_jar.HadoopJarJobRunner.run_job": 8
+      }
+    },
+    {
+      "sample": "luigi__28",
+      "project": "luigi",
+      "bug_id": 28,
+      "python_version": "3.8.3",
+      "bug_version": "e37cb0ea1d97e6340840128a68c8d59bd05c28c3",
+      "fix_version": "e2be971226c34a193d7029c51206e488b6a037cd",
+      "reference_test_counts": {
+        "lantern": 3,
+        "pynguin": 24,
+        "mutap_gpt5.5": 51,
+        "coverup_gpt5.5": 63
+      },
+      "reference_budget": {
+        "test_cases_per_path": 1,
+        "initial_case_slots": 3,
+        "max_repair_rounds": 5,
+        "case_timeout": 5
+      },
+      "record": {
+        "bug_id": 28,
+        "python_version": "3.8.3",
+        "bug_version": "e37cb0ea1d97e6340840128a68c8d59bd05c28c3",
+        "fix_version": "e2be971226c34a193d7029c51206e488b6a037cd",
+        "bug_api": [
+          "luigi.contrib.hive.HiveCommandClient.table_exists(self, table, database='default', partition=None):"
+        ]
+      },
+      "initial_api_slots": {
+        "luigi.contrib.hive.HiveCommandClient.table_exists": 3
+      }
+    },
+    {
+      "sample": "pandas__14",
+      "project": "pandas",
+      "bug_id": 14,
+      "python_version": "3.8.3",
+      "bug_version": "e7b23d4",
+      "fix_version": "dd71064327721c1ec7366000f357b0c08bcec4d2",
+      "reference_test_counts": {
+        "lantern": 10,
+        "pynguin": 1,
+        "mutap_gpt5.5": 19,
+        "coverup_gpt5.5": 13
+      },
+      "reference_budget": {
+        "test_cases_per_path": 1,
+        "initial_case_slots": 10,
+        "max_repair_rounds": 5,
+        "case_timeout": 5
+      },
+      "record": {
+        "bug_id": 14,
+        "python_version": "3.8.3",
+        "bug_version": "e7b23d4",
+        "fix_version": "dd71064327721c1ec7366000f357b0c08bcec4d2",
+        "bug_api": [
+          "pandas.core.ops.dispatch.should_series_dispatch(left, right, op):",
+          "pandas.tests.arithmetic.conftest.id_func(x):"
+        ]
+      },
+      "initial_api_slots": {
+        "pandas.core.ops.dispatch.should_series_dispatch": 7,
+        "pandas.tests.arithmetic.conftest.id_func": 3
+      }
+    },
+    {
+      "sample": "pandas__18",
+      "project": "pandas",
+      "bug_id": 18,
+      "python_version": "3.8.3",
+      "bug_version": "e008a0a",
+      "fix_version": "cb71376385c33270fa1922aec9eb6c49de4336f4",
+      "reference_test_counts": {
+        "lantern": 3,
+        "pynguin": 15,
+        "mutap_gpt5.5": 67,
+        "coverup_gpt5.5": 94
+      },
+      "reference_budget": {
+        "test_cases_per_path": 1,
+        "initial_case_slots": 3,
+        "max_repair_rounds": 5,
+        "case_timeout": 5
+      },
+      "record": {
+        "bug_id": 18,
+        "python_version": "3.8.3",
+        "bug_version": "e008a0a",
+        "fix_version": "cb71376385c33270fa1922aec9eb6c49de4336f4",
+        "bug_api": [
+          "pandas.core.window.common.validate_baseindexer_support(func_name: Optional[str]) -> None",
+          "pandas.core.window.rolling._Window._apply( self, func: Callable, center: bool, require_min_periods: int = 0, floor: int = 1, is_weighted: bool = False, name: Optional[str] = None, use_numba_cache: bool = False, **kwargs, ):"
+        ]
+      },
+      "initial_api_slots": {
+        "pandas.core.window.common.validate_baseindexer_support": 2,
+        "pandas.core.window.rolling._Window._apply": 1
+      }
+    },
+    {
+      "sample": "pandas__24",
+      "project": "pandas",
+      "bug_id": 24,
+      "python_version": "3.8.3",
+      "bug_version": "91dcc3a",
+      "fix_version": "6367bd23b935a85f1bcd2ae762c7f08433d0efbd",
+      "reference_test_counts": {
+        "lantern": 11,
+        "pynguin": 24,
+        "mutap_gpt5.5": 26,
+        "coverup_gpt5.5": 39
+      },
+      "reference_budget": {
+        "test_cases_per_path": 1,
+        "initial_case_slots": 11,
+        "max_repair_rounds": 5,
+        "case_timeout": 5
+      },
+      "record": {
+        "bug_id": 24,
+        "python_version": "3.8.3",
+        "bug_version": "91dcc3a",
+        "fix_version": "6367bd23b935a85f1bcd2ae762c7f08433d0efbd",
+        "bug_api": [
+          "pandas.core.arrays.datetimes.DatetimeArray.tz_localize(self, tz, ambiguous=\"raise\", nonexistent=\"raise\"):",
+          "pandas.tests.series.test_arithmetic.TestSeriesComparison.test_ser_cmp_result_names(self, names, op):"
+        ]
+      },
+      "initial_api_slots": {
+        "pandas.core.arrays.datetimes.DatetimeArray.tz_localize": 1,
+        "pandas.tests.series.test_arithmetic.TestSeriesComparison.test_ser_cmp_result_names": 10
+      }
+    },
+    {
+      "sample": "pandas__25",
+      "project": "pandas",
+      "bug_id": 25,
+      "python_version": "3.8.3",
+      "bug_version": "ecc3b2e",
+      "fix_version": "73d614403759831814ef7ab83ef1e4aaa645b33a",
+      "reference_test_counts": {
+        "lantern": 2,
+        "pynguin": 23,
+        "mutap_gpt5.5": 30,
+        "coverup_gpt5.5": 49
+      },
+      "reference_budget": {
+        "test_cases_per_path": 1,
+        "initial_case_slots": 2,
+        "max_repair_rounds": 5,
+        "case_timeout": 5
+      },
+      "record": {
+        "bug_id": 25,
+        "python_version": "3.8.3",
+        "bug_version": "ecc3b2e",
+        "fix_version": "73d614403759831814ef7ab83ef1e4aaa645b33a",
+        "bug_api": [
+          "pandas.core.arrays.datetimes.DatetimeArray.isocalendar(self):"
+        ]
+      },
+      "initial_api_slots": {
+        "pandas.core.arrays.datetimes.DatetimeArray.isocalendar": 2
+      }
+    },
+    {
+      "sample": "pandas__27",
+      "project": "pandas",
+      "bug_id": 27,
+      "python_version": "3.8.3",
+      "bug_version": "6658d89",
+      "fix_version": "13dc13f12c0fca943979cde065b7484bb0e40d66",
+      "reference_test_counts": {
+        "lantern": 6,
+        "pynguin": 23,
+        "mutap_gpt5.5": 35,
+        "coverup_gpt5.5": 35
+      },
+      "reference_budget": {
+        "test_cases_per_path": 1,
+        "initial_case_slots": 6,
+        "max_repair_rounds": 5,
+        "case_timeout": 5
+      },
+      "record": {
+        "bug_id": 27,
+        "python_version": "3.8.3",
+        "bug_version": "6658d89",
+        "fix_version": "13dc13f12c0fca943979cde065b7484bb0e40d66",
+        "bug_api": [
+          "pandas.core.arrays.datetimes.DatetimeArray.to_period(self, freq=None):"
+        ]
+      },
+      "initial_api_slots": {
+        "pandas.core.arrays.datetimes.DatetimeArray.to_period": 6
+      }
+    },
+    {
+      "sample": "pandas__30",
+      "project": "pandas",
+      "bug_id": 30,
+      "python_version": "3.8.3",
+      "bug_version": "60d6f28",
+      "fix_version": "d857cd12b3ae11be788ba96015383a5b7464ecc9",
+      "reference_test_counts": {
+        "lantern": 7,
+        "pynguin": 18,
+        "mutap_gpt5.5": 37,
+        "coverup_gpt5.5": 58
+      },
+      "reference_budget": {
+        "test_cases_per_path": 1,
+        "initial_case_slots": 7,
+        "max_repair_rounds": 5,
+        "case_timeout": 5
+      },
+      "record": {
+        "bug_id": 30,
+        "python_version": "3.8.3",
+        "bug_version": "60d6f28",
+        "fix_version": "d857cd12b3ae11be788ba96015383a5b7464ecc9",
+        "bug_api": [
+          "pandas.io.json._json.Parser._try_convert_to_date(self, data):"
+        ]
+      },
+      "initial_api_slots": {
+        "pandas.io.json._json.Parser._try_convert_to_date": 7
+      }
+    },
+    {
+      "sample": "pandas__32",
+      "project": "pandas",
+      "bug_id": 32,
+      "python_version": "3.8.3",
+      "bug_version": "467e1c2",
+      "fix_version": "c82cb179affed1c1136431ce39e4c66f4f3a65c0",
+      "reference_test_counts": {
+        "lantern": 4,
+        "pynguin": 2,
+        "mutap_gpt5.5": 14,
+        "coverup_gpt5.5": 17
+      },
+      "reference_budget": {
+        "test_cases_per_path": 1,
+        "initial_case_slots": 4,
+        "max_repair_rounds": 5,
+        "case_timeout": 5
+      },
+      "record": {
+        "bug_id": 32,
+        "python_version": "3.8.3",
+        "bug_version": "467e1c2",
+        "fix_version": "c82cb179affed1c1136431ce39e4c66f4f3a65c0",
+        "bug_api": [
+          "pandas.io.sas.sas_xport.XportReader.__init__( self, filepath_or_buffer, index=None, encoding=\"ISO-8859-1\", chunksize=None ):"
+        ]
+      },
+      "initial_api_slots": {
+        "pandas.io.sas.sas_xport.XportReader.__init__": 4
+      }
+    },
+    {
+      "sample": "pandas__46",
+      "project": "pandas",
+      "bug_id": 46,
+      "python_version": "3.8.3",
+      "bug_version": "e734449",
+      "fix_version": "0ed6d538c38010bcbd540cd6413ae8e4b749d9e6",
+      "reference_test_counts": {
+        "lantern": 10,
+        "pynguin": 5,
+        "mutap_gpt5.5": 30,
+        "coverup_gpt5.5": 25
+      },
+      "reference_budget": {
+        "test_cases_per_path": 1,
+        "initial_case_slots": 10,
+        "max_repair_rounds": 8,
+        "case_timeout": 5
+      },
+      "record": {
+        "bug_id": 46,
+        "python_version": "3.8.3",
+        "bug_version": "e734449",
+        "fix_version": "0ed6d538c38010bcbd540cd6413ae8e4b749d9e6",
+        "bug_api": [
+          "pandas.core.indexes.multi.MultiIndex.from_product(cls, iterables, sortorder=None, names=lib.no_default):",
+          "pandas.core.reshape.util.cartesian_product(X):",
+          "pandas.tests.reshape.test_util.TestCartesianProduct.test_datetimeindex(self):"
+        ]
+      },
+      "initial_api_slots": {
+        "pandas.core.indexes.multi.MultiIndex.from_product": 5,
+        "pandas.core.reshape.util.cartesian_product": 4,
+        "pandas.tests.reshape.test_util.TestCartesianProduct.test_datetimeindex": 1
+      }
+    },
+    {
+      "sample": "pandas__64",
+      "project": "pandas",
+      "bug_id": 64,
+      "python_version": "3.8.3",
+      "bug_version": "31c1856",
+      "fix_version": "d0c84ce57d23a409169daf7232ec7681e42363fe",
+      "reference_test_counts": {
+        "lantern": 11,
+        "pynguin": 10,
+        "mutap_gpt5.5": 36,
+        "coverup_gpt5.5": 65
+      },
+      "reference_budget": {
+        "test_cases_per_path": 1,
+        "initial_case_slots": 12,
+        "max_repair_rounds": 8,
+        "case_timeout": 5
+      },
+      "record": {
+        "bug_id": 64,
+        "python_version": "3.8.3",
+        "bug_version": "31c1856",
+        "fix_version": "d0c84ce57d23a409169daf7232ec7681e42363fe",
+        "bug_api": [
+          "pandas.io.formats.excel.ExcelFormatter.__init__( self, df, na_rep: str = \"\", float_format: Optional[str] = None, cols: Optional[Sequence[Label]] = None, header: Union[Sequence[Label], bool] = True, index: bool = True, index_label: Optional[Union[Label, Sequence[Label]]] = None, merge_cells: bool = False, inf_rep: str = \"inf\", style_converter: Optional[Callable] = None, ):"
+        ]
+      },
+      "initial_api_slots": {
+        "pandas.io.formats.excel.ExcelFormatter.__init__": 12
+      }
+    },
+    {
+      "sample": "pandas__73",
+      "project": "pandas",
+      "bug_id": 73,
+      "python_version": "3.8.3",
+      "bug_version": "f1d7ac6",
+      "fix_version": "6f93898d32c0f1fdb382d1e9dee434c158998374",
+      "reference_test_counts": {
+        "lantern": 16,
+        "pynguin": 3,
+        "mutap_gpt5.5": 41,
+        "coverup_gpt5.5": 17
+      },
+      "reference_budget": {
+        "test_cases_per_path": 1,
+        "initial_case_slots": 16,
+        "max_repair_rounds": 8,
+        "case_timeout": 5
+      },
+      "record": {
+        "bug_id": 73,
+        "python_version": "3.8.3",
+        "bug_version": "f1d7ac6",
+        "fix_version": "6f93898d32c0f1fdb382d1e9dee434c158998374",
+        "bug_api": [
+          "pandas.core.frame.DataFrame(NDFrame):",
+          "pandas.core.frame.DataFrame._combine_frame(self, other, func, fill_value=None, level=None):",
+          "pandas.core.frame.DataFrame._combine_match_index(self, other, func):",
+          "pandas.core.ops.missing.mask_zero_div_zero(x, y, result):"
+        ]
+      },
+      "initial_api_slots": {
+        "pandas.core.frame.DataFrame": 1,
+        "pandas.core.frame.DataFrame._combine_frame": 4,
+        "pandas.core.frame.DataFrame._combine_match_index": 2,
+        "pandas.core.ops.missing.mask_zero_div_zero": 9
+      }
+    },
+    {
+      "sample": "pandas__74",
+      "project": "pandas",
+      "bug_id": 74,
+      "python_version": "3.8.3",
+      "bug_version": "9a211aa",
+      "fix_version": "839e7f1416148caff518a5b75327a2480a2bbbb4",
+      "reference_test_counts": {
+        "lantern": 7,
+        "pynguin": 18,
+        "mutap_gpt5.5": 30,
+        "coverup_gpt5.5": 33
+      },
+      "reference_budget": {
+        "test_cases_per_path": 1,
+        "initial_case_slots": 7,
+        "max_repair_rounds": 8,
+        "case_timeout": 5
+      },
+      "record": {
+        "bug_id": 74,
+        "python_version": "3.8.3",
+        "bug_version": "9a211aa",
+        "fix_version": "839e7f1416148caff518a5b75327a2480a2bbbb4",
+        "bug_api": [
+          "pandas.core.indexes.timedeltas.TimedeltaIndex.__new__( cls, data=None, unit=None, freq=None, closed=None, dtype=_TD_DTYPE, copy=False, name=None, ):"
+        ]
+      },
+      "initial_api_slots": {
+        "pandas.core.indexes.timedeltas.TimedeltaIndex.__new__": 7
+      }
+    },
+    {
+      "sample": "pandas__75",
+      "project": "pandas",
+      "bug_id": 75,
+      "python_version": "3.8.3",
+      "bug_version": "2038d7a",
+      "fix_version": "9a211aae9f710db23c9113aea0251e2758904755",
+      "reference_test_counts": {
+        "lantern": 8,
+        "pynguin": 16,
+        "mutap_gpt5.5": 29,
+        "coverup_gpt5.5": 51
+      },
+      "reference_budget": {
+        "test_cases_per_path": 1,
+        "initial_case_slots": 9,
+        "max_repair_rounds": 8,
+        "case_timeout": 5
+      },
+      "record": {
+        "bug_id": 75,
+        "python_version": "3.8.3",
+        "bug_version": "2038d7a",
+        "fix_version": "9a211aae9f710db23c9113aea0251e2758904755",
+        "bug_api": [
+          "pandas.core.indexes.period.PeriodIndex.get_loc(self, key, method=None, tolerance=None):",
+          "pandas.core.indexes.period.PeriodIndex.get_value(self, series, key):"
+        ]
+      },
+      "initial_api_slots": {
+        "pandas.core.indexes.period.PeriodIndex.get_loc": 3,
+        "pandas.core.indexes.period.PeriodIndex.get_value": 6
+      }
+    },
+    {
+      "sample": "pandas__83",
+      "project": "pandas",
+      "bug_id": 83,
+      "python_version": "3.8.3",
+      "bug_version": "964400d",
+      "fix_version": "7ffcf9d6753e7de2c5318e8e0ecdc63586d502f3",
+      "reference_test_counts": {
+        "lantern": 10,
+        "pynguin": 29,
+        "mutap_gpt5.5": 41,
+        "coverup_gpt5.5": 74
+      },
+      "reference_budget": {
+        "test_cases_per_path": 1,
+        "initial_case_slots": 10,
+        "max_repair_rounds": 8,
+        "case_timeout": 5
+      },
+      "record": {
+        "bug_id": 83,
+        "python_version": "3.8.3",
+        "bug_version": "964400d",
+        "fix_version": "7ffcf9d6753e7de2c5318e8e0ecdc63586d502f3",
+        "bug_api": [
+          "pandas.core.indexes.api._get_combined_index( indexes: List[Index], intersect: bool = False, sort: bool = False ) -> Index",
+          "pandas.core.indexes.api.get_objs_combined_axis( objs, intersect: bool = False, axis=0, sort: bool = True ) -> Index",
+          "pandas.core.reshape.concat._Concatenator._get_comb_axis(self, i: int) -> Index"
+        ]
+      },
+      "initial_api_slots": {
+        "pandas.core.indexes.api._get_combined_index": 8,
+        "pandas.core.indexes.api.get_objs_combined_axis": 1,
+        "pandas.core.reshape.concat._Concatenator._get_comb_axis": 1
+      }
+    },
+    {
+      "sample": "pandas__90",
+      "project": "pandas",
+      "bug_id": 90,
+      "python_version": "3.8.3",
+      "bug_version": "a474a01",
+      "fix_version": "1c3d64bae7c07b5ae1be337e0ebd751385b7ce27",
+      "reference_test_counts": {
+        "lantern": 4,
+        "pynguin": 7,
+        "mutap_gpt5.5": 42,
+        "coverup_gpt5.5": 72
+      },
+      "reference_budget": {
+        "test_cases_per_path": 1,
+        "initial_case_slots": 5,
+        "max_repair_rounds": 8,
+        "case_timeout": 5
+      },
+      "record": {
+        "bug_id": 90,
+        "python_version": "3.8.3",
+        "bug_version": "a474a01",
+        "fix_version": "1c3d64bae7c07b5ae1be337e0ebd751385b7ce27",
+        "bug_api": [
+          "pandas._testing.round_trip_pickle(obj: FrameOrSeries, path: Optional[str] = None) -> FrameOrSeries",
+          "pandas.io.pickle.read_pickle(path, compression=\"infer\"):",
+          "pandas.io.pickle.to_pickle(obj, path, compression=\"infer\", protocol=pickle.HIGHEST_PROTOCOL):"
+        ]
+      },
+      "initial_api_slots": {
+        "pandas._testing.round_trip_pickle": 2,
+        "pandas.io.pickle.read_pickle": 1,
+        "pandas.io.pickle.to_pickle": 2
+      }
+    },
+    {
+      "sample": "pandas__91",
+      "project": "pandas",
+      "bug_id": 91,
+      "python_version": "3.8.3",
+      "bug_version": "5c12d4f",
+      "fix_version": "cb9a1c7d0319c34a97247973ca96af53ead8033a",
+      "reference_test_counts": {
+        "lantern": 7,
+        "pynguin": 30,
+        "mutap_gpt5.5": 32,
+        "coverup_gpt5.5": 35
+      },
+      "reference_budget": {
+        "test_cases_per_path": 1,
+        "initial_case_slots": 7,
+        "max_repair_rounds": 8,
+        "case_timeout": 5
+      },
+      "record": {
+        "bug_id": 91,
+        "python_version": "3.8.3",
+        "bug_version": "5c12d4f",
+        "fix_version": "cb9a1c7d0319c34a97247973ca96af53ead8033a",
+        "bug_api": [
+          "pandas.core.indexes.timedeltas.TimedeltaIndex( DatetimeTimedeltaMixin, dtl.TimelikeOps, TimedeltaDelegateMixin, ):"
+        ]
+      },
+      "initial_api_slots": {
+        "pandas.core.indexes.timedeltas.TimedeltaIndex": 7
+      }
+    },
+    {
+      "sample": "pandas__94",
+      "project": "pandas",
+      "bug_id": 94,
+      "python_version": "3.8.3",
+      "bug_version": "8803056",
+      "fix_version": "613df15047887957f5964d2a6ce59ea20b0c4c91",
+      "reference_test_counts": {
+        "lantern": 8,
+        "pynguin": 12,
+        "mutap_gpt5.5": 47,
+        "coverup_gpt5.5": 57
+      },
+      "reference_budget": {
+        "test_cases_per_path": 1,
+        "initial_case_slots": 8,
+        "max_repair_rounds": 8,
+        "case_timeout": 5
+      },
+      "record": {
+        "bug_id": 94,
+        "python_version": "3.8.3",
+        "bug_version": "8803056",
+        "fix_version": "613df15047887957f5964d2a6ce59ea20b0c4c91",
+        "bug_api": [
+          "pandas.core.indexes.datetimelike.DatetimeIndexOpsMixin(ExtensionIndex, ExtensionOpsMixin):",
+          "pandas.core.indexes.datetimelike.DatetimeIndexOpsMixin.take(self, indices, axis=0, allow_fill=True, fill_value=None, **kwargs):",
+          "pandas.core.indexes.datetimelike.DatetimeTimedeltaMixin._set_freq(self, freq):"
+        ]
+      },
+      "initial_api_slots": {
+        "pandas.core.indexes.datetimelike.DatetimeIndexOpsMixin": 1,
+        "pandas.core.indexes.datetimelike.DatetimeIndexOpsMixin.take": 3,
+        "pandas.core.indexes.datetimelike.DatetimeTimedeltaMixin._set_freq": 4
+      }
+    },
+    {
+      "sample": "pandas__106",
+      "project": "pandas",
+      "bug_id": 106,
+      "python_version": "3.8.3",
+      "bug_version": "114d552",
+      "fix_version": "e46026ff4669a30192b91e362ce8cdcbc9693870",
+      "reference_test_counts": {
+        "lantern": 3,
+        "pynguin": 163,
+        "mutap_gpt5.5": 64,
+        "coverup_gpt5.5": 15
+      },
+      "reference_budget": {
+        "test_cases_per_path": 1,
+        "initial_case_slots": 4,
+        "max_repair_rounds": 8,
+        "case_timeout": 5
+      },
+      "record": {
+        "bug_id": 106,
+        "python_version": "3.8.3",
+        "bug_version": "114d552",
+        "fix_version": "e46026ff4669a30192b91e362ce8cdcbc9693870",
+        "bug_api": [
+          "pandas.core.indexes.base.Index.get_indexer_non_unique(self, target):"
+        ]
+      },
+      "initial_api_slots": {
+        "pandas.core.indexes.base.Index.get_indexer_non_unique": 4
+      }
+    },
+    {
+      "sample": "pandas__110",
+      "project": "pandas",
+      "bug_id": 110,
+      "python_version": "3.8.3",
+      "bug_version": "cceef8e",
+      "fix_version": "96bb151fe1a5b812ecab400adcd297d14fd0e0e4",
+      "reference_test_counts": {
+        "lantern": 9,
+        "pynguin": 39,
+        "mutap_gpt5.5": 51,
+        "coverup_gpt5.5": 69
+      },
+      "reference_budget": {
+        "test_cases_per_path": 1,
+        "initial_case_slots": 10,
+        "max_repair_rounds": 8,
+        "case_timeout": 5
+      },
+      "record": {
+        "bug_id": 110,
+        "python_version": "3.8.3",
+        "bug_version": "cceef8e",
+        "fix_version": "96bb151fe1a5b812ecab400adcd297d14fd0e0e4",
+        "bug_api": [
+          "pandas.core.indexes.base.Index._convert_slice_indexer(self, key: slice, kind=None):",
+          "pandas.core.indexes.category.CategoricalIndex(Index, accessor.PandasDelegate):"
+        ]
+      },
+      "initial_api_slots": {
+        "pandas.core.indexes.base.Index._convert_slice_indexer": 9,
+        "pandas.core.indexes.category.CategoricalIndex": 1
+      }
+    },
+    {
+      "sample": "pandas__111",
+      "project": "pandas",
+      "bug_id": 111,
+      "python_version": "3.8.3",
+      "bug_version": "28715a7",
+      "fix_version": "27836e93dc3c9d55c60282ccb15c88c42a340d87",
+      "reference_test_counts": {
+        "lantern": 11,
+        "pynguin": 222,
+        "mutap_gpt5.5": 55,
+        "coverup_gpt5.5": 66
+      },
+      "reference_budget": {
+        "test_cases_per_path": 1,
+        "initial_case_slots": 11,
+        "max_repair_rounds": 8,
+        "case_timeout": 5
+      },
+      "record": {
+        "bug_id": 111,
+        "python_version": "3.8.3",
+        "bug_version": "28715a7",
+        "fix_version": "27836e93dc3c9d55c60282ccb15c88c42a340d87",
+        "bug_api": [
+          "pandas.core.indexes.base.Index._convert_scalar_indexer(self, key, kind=None):",
+          "pandas.core.indexes.category.CategoricalIndex(Index, accessor.PandasDelegate):"
+        ]
+      },
+      "initial_api_slots": {
+        "pandas.core.indexes.base.Index._convert_scalar_indexer": 10,
+        "pandas.core.indexes.category.CategoricalIndex": 1
+      }
+    },
+    {
+      "sample": "pandas__112",
+      "project": "pandas",
+      "bug_id": 112,
+      "python_version": "3.8.3",
+      "bug_version": "ebbe2a2",
+      "fix_version": "8a354b7630f74739212725c38cbaa9b069191a88",
+      "reference_test_counts": {
+        "lantern": 7,
+        "pynguin": 46,
+        "mutap_gpt5.5": 47,
+        "coverup_gpt5.5": 55
+      },
+      "reference_budget": {
+        "test_cases_per_path": 1,
+        "initial_case_slots": 7,
+        "max_repair_rounds": 8,
+        "case_timeout": 5
+      },
+      "record": {
+        "bug_id": 112,
+        "python_version": "3.8.3",
+        "bug_version": "ebbe2a2",
+        "fix_version": "8a354b7630f74739212725c38cbaa9b069191a88",
+        "bug_api": [
+          "pandas.core.indexes.interval.IntervalIndex.get_indexer( self, target: AnyArrayLike, method: Optional[str] = None, limit: Optional[int] = None, tolerance: Optional[Any] = None, ) -> np.ndarray",
+          "pandas.tests.indexes.interval.test_indexing.TestGetIndexer.test_get_indexer_length_one_interval(self, size, closed):"
+        ]
+      },
+      "initial_api_slots": {
+        "pandas.core.indexes.interval.IntervalIndex.get_indexer": 6,
+        "pandas.tests.indexes.interval.test_indexing.TestGetIndexer.test_get_indexer_length_one_interval": 1
+      }
+    },
+    {
+      "sample": "pandas__124",
+      "project": "pandas",
+      "bug_id": 124,
+      "python_version": "3.8.3",
+      "bug_version": "deceebe",
+      "fix_version": "5a0f7e9e03976020ba52a7473f90cb1c8a4354c0",
+      "reference_test_counts": {
+        "lantern": 1,
+        "pynguin": 132,
+        "mutap_gpt5.5": 63,
+        "coverup_gpt5.5": 12
+      },
+      "reference_budget": {
+        "test_cases_per_path": 1,
+        "initial_case_slots": 1,
+        "max_repair_rounds": 8,
+        "case_timeout": 5
+      },
+      "record": {
+        "bug_id": 124,
+        "python_version": "3.8.3",
+        "bug_version": "deceebe",
+        "fix_version": "5a0f7e9e03976020ba52a7473f90cb1c8a4354c0",
+        "bug_api": [
+          "pandas.core.strings.StringMethods(NoNewAttributesMixin):"
+        ]
+      },
+      "initial_api_slots": {
+        "pandas.core.strings.StringMethods": 1
+      }
+    },
+    {
+      "sample": "pandas__128",
+      "project": "pandas",
+      "bug_id": 128,
+      "python_version": "3.8.3",
+      "bug_version": "794a1c2",
+      "fix_version": "112e6b8d054f9adc1303138533ed6506975f94db",
+      "reference_test_counts": {
+        "lantern": 13,
+        "pynguin": 27,
+        "mutap_gpt5.5": 26,
+        "coverup_gpt5.5": 29
+      },
+      "reference_budget": {
+        "test_cases_per_path": 1,
+        "initial_case_slots": 14,
+        "max_repair_rounds": 8,
+        "case_timeout": 5
+      },
+      "record": {
+        "bug_id": 128,
+        "python_version": "3.8.3",
+        "bug_version": "794a1c2",
+        "fix_version": "112e6b8d054f9adc1303138533ed6506975f94db",
+        "bug_api": [
+          "pandas.io.json._json.read_json( path_or_buf=None, orient=None, typ=\"frame\", dtype=None, convert_axes=None, convert_dates=True, keep_default_dates=True, numpy=False, precise_float=False, date_unit=None, encoding=None, lines=False, chunksize=None, compression=\"infer\", ):"
+        ]
+      },
+      "initial_api_slots": {
+        "pandas.io.json._json.read_json": 14
+      }
+    },
+    {
+      "sample": "pandas__134",
+      "project": "pandas",
+      "bug_id": 134,
+      "python_version": "3.8.3",
+      "bug_version": "da1401b",
+      "fix_version": "b1eb97bdfe17f477600eef19e82d65480457bbf5",
+      "reference_test_counts": {
+        "lantern": 4,
+        "pynguin": 25,
+        "mutap_gpt5.5": 52,
+        "coverup_gpt5.5": 52
+      },
+      "reference_budget": {
+        "test_cases_per_path": 1,
+        "initial_case_slots": 4,
+        "max_repair_rounds": 8,
+        "case_timeout": 5
+      },
+      "record": {
+        "bug_id": 134,
+        "python_version": "3.8.3",
+        "bug_version": "da1401b",
+        "fix_version": "b1eb97bdfe17f477600eef19e82d65480457bbf5",
+        "bug_api": [
+          "pandas.tseries.holiday.AbstractHolidayCalendar(metaclass=HolidayCalendarMetaClass):"
+        ]
+      },
+      "initial_api_slots": {
+        "pandas.tseries.holiday.AbstractHolidayCalendar": 4
+      }
+    },
+    {
+      "sample": "pandas__141",
+      "project": "pandas",
+      "bug_id": 141,
+      "python_version": "3.8.3",
+      "bug_version": "b298696",
+      "fix_version": "411dd249e755d7e281603fe3e0ab9e0e48383df9",
+      "reference_test_counts": {
+        "lantern": 7,
+        "pynguin": 52,
+        "mutap_gpt5.5": 28,
+        "coverup_gpt5.5": 50
+      },
+      "reference_budget": {
+        "test_cases_per_path": 1,
+        "initial_case_slots": 7,
+        "max_repair_rounds": 8,
+        "case_timeout": 5
+      },
+      "record": {
+        "bug_id": 141,
+        "python_version": "3.8.3",
+        "bug_version": "b298696",
+        "fix_version": "411dd249e755d7e281603fe3e0ab9e0e48383df9",
+        "bug_api": [
+          "pandas.core.indexes.range.RangeIndex.get_indexer(self, target, method=None, limit=None, tolerance=None):"
+        ]
+      },
+      "initial_api_slots": {
+        "pandas.core.indexes.range.RangeIndex.get_indexer": 7
+      }
+    },
+    {
+      "sample": "pandas__148",
+      "project": "pandas",
+      "bug_id": 148,
+      "python_version": "3.8.3",
+      "bug_version": "4ac7f9d",
+      "fix_version": "95edcf1cbee630e42daca0404c44d8128ea156fb",
+      "reference_test_counts": {
+        "lantern": 5,
+        "pynguin": 18,
+        "mutap_gpt5.5": 28,
+        "coverup_gpt5.5": 26
+      },
+      "reference_budget": {
+        "test_cases_per_path": 1,
+        "initial_case_slots": 5,
+        "max_repair_rounds": 8,
+        "case_timeout": 5
+      },
+      "record": {
+        "bug_id": 148,
+        "python_version": "3.8.3",
+        "bug_version": "4ac7f9d",
+        "fix_version": "95edcf1cbee630e42daca0404c44d8128ea156fb",
+        "bug_api": [
+          "pandas.core.apply.FrameApply.apply_empty_result(self):"
+        ]
+      },
+      "initial_api_slots": {
+        "pandas.core.apply.FrameApply.apply_empty_result": 5
+      }
+    },
+    {
+      "sample": "pandas__150",
+      "project": "pandas",
+      "bug_id": 150,
+      "python_version": "3.8.3",
+      "bug_version": "54e9b75",
+      "fix_version": "d38627b5889db3f663cad339fe8f995af823b76b",
+      "reference_test_counts": {
+        "lantern": 12,
+        "pynguin": 24,
+        "mutap_gpt5.5": 38,
+        "coverup_gpt5.5": 2
+      },
+      "reference_budget": {
+        "test_cases_per_path": 1,
+        "initial_case_slots": 13,
+        "max_repair_rounds": 8,
+        "case_timeout": 5
+      },
+      "record": {
+        "bug_id": 150,
+        "python_version": "3.8.3",
+        "bug_version": "54e9b75",
+        "fix_version": "d38627b5889db3f663cad339fe8f995af823b76b",
+        "bug_api": [
+          "pandas.core.dtypes.missing.array_equivalent(left, right, strict_nan=False):"
+        ]
+      },
+      "initial_api_slots": {
+        "pandas.core.dtypes.missing.array_equivalent": 13
+      }
+    },
+    {
+      "sample": "pandas__151",
+      "project": "pandas",
+      "bug_id": 151,
+      "python_version": "3.8.3",
+      "bug_version": "6110608",
+      "fix_version": "5a227a410c520ceec2d94369a44e2ab774a40dc3",
+      "reference_test_counts": {
+        "lantern": 8,
+        "pynguin": 3,
+        "mutap_gpt5.5": 36,
+        "coverup_gpt5.5": 2
+      },
+      "reference_budget": {
+        "test_cases_per_path": 1,
+        "initial_case_slots": 8,
+        "max_repair_rounds": 8,
+        "case_timeout": 5
+      },
+      "record": {
+        "bug_id": 151,
+        "python_version": "3.8.3",
+        "bug_version": "6110608",
+        "fix_version": "5a227a410c520ceec2d94369a44e2ab774a40dc3",
+        "bug_api": [
+          "pandas.core.arrays.numpy_.PandasArray.__setitem__(self, key, value):"
+        ]
+      },
+      "initial_api_slots": {
+        "pandas.core.arrays.numpy_.PandasArray.__setitem__": 8
+      }
+    },
+    {
+      "sample": "pandas__162",
+      "project": "pandas",
+      "bug_id": 162,
+      "python_version": "3.8.3",
+      "bug_version": "341043d",
+      "fix_version": "640d9e1f5fe8ab64d1f6496b8216c28185e53225",
+      "reference_test_counts": {
+        "lantern": 11,
+        "pynguin": 27,
+        "mutap_gpt5.5": 22,
+        "coverup_gpt5.5": 27
+      },
+      "reference_budget": {
+        "test_cases_per_path": 1,
+        "initial_case_slots": 12,
+        "max_repair_rounds": 8,
+        "case_timeout": 5
+      },
+      "record": {
+        "bug_id": 162,
+        "python_version": "3.8.3",
+        "bug_version": "341043d",
+        "fix_version": "640d9e1f5fe8ab64d1f6496b8216c28185e53225",
+        "bug_api": [
+          "pandas.core.reshape.pivot._normalize(table, normalize, margins, margins_name=\"All\"):"
+        ]
+      },
+      "initial_api_slots": {
+        "pandas.core.reshape.pivot._normalize": 12
+      }
+    },
+    {
+      "sample": "thefuck__1",
+      "project": "thefuck",
+      "bug_id": 1,
+      "python_version": "3.7.0",
+      "bug_version": "2ced7a7f33ae0bec3ffc7a43ce95330bdf6cfcb9",
+      "fix_version": "444908ce1c17767ef4aaf9e0b4950497914f7f63",
+      "reference_test_counts": {
+        "lantern": 1,
+        "pynguin": 1,
+        "mutap_gpt5.5": 16,
+        "coverup_gpt5.5": 8
+      },
+      "reference_budget": {
+        "test_cases_per_path": 1,
+        "initial_case_slots": 1,
+        "max_repair_rounds": 8,
+        "case_timeout": 5
+      },
+      "record": {
+        "bug_id": 1,
+        "python_version": "3.7.0",
+        "bug_version": "2ced7a7f33ae0bec3ffc7a43ce95330bdf6cfcb9",
+        "fix_version": "444908ce1c17767ef4aaf9e0b4950497914f7f63",
+        "bug_api": [
+          "thefuck.rules.pip_unknown_command.get_new_command(command):"
+        ]
+      },
+      "initial_api_slots": {
+        "thefuck.rules.pip_unknown_command.get_new_command": 1
+      }
+    },
+    {
+      "sample": "thefuck__26",
+      "project": "thefuck",
+      "bug_id": 26,
+      "python_version": "3.7.0",
+      "bug_version": "7cb0388ed0845545e878b29783bbf8e901a02745",
+      "fix_version": "feb3eee2a08f0cba4552373d728509bc90b561ab",
+      "reference_test_counts": {
+        "lantern": 2,
+        "pynguin": 1,
+        "mutap_gpt5.5": 9,
+        "coverup_gpt5.5": 6
+      },
+      "reference_budget": {
+        "test_cases_per_path": 1,
+        "initial_case_slots": 2,
+        "max_repair_rounds": 8,
+        "case_timeout": 5
+      },
+      "record": {
+        "bug_id": 26,
+        "python_version": "3.7.0",
+        "bug_version": "7cb0388ed0845545e878b29783bbf8e901a02745",
+        "fix_version": "feb3eee2a08f0cba4552373d728509bc90b561ab",
+        "bug_api": [
+          "thefuck.rules.vagrant_up.get_new_command(command, settings):"
+        ]
+      },
+      "initial_api_slots": {
+        "thefuck.rules.vagrant_up.get_new_command": 2
+      }
+    },
+    {
+      "sample": "thefuck__27",
+      "project": "thefuck",
+      "bug_id": 27,
+      "python_version": "3.7.0",
+      "bug_version": "bc6b107066d3f1e60b4cfcaa8cf6399e98cf1b1c",
+      "fix_version": "1becd92b126a368d6e7d93aa8eea209414ce4aa2",
+      "reference_test_counts": {
+        "lantern": 1,
+        "pynguin": 1,
+        "mutap_gpt5.5": 25,
+        "coverup_gpt5.5": 21
+      },
+      "reference_budget": {
+        "test_cases_per_path": 1,
+        "initial_case_slots": 1,
+        "max_repair_rounds": 8,
+        "case_timeout": 5
+      },
+      "record": {
+        "bug_id": 27,
+        "python_version": "3.7.0",
+        "bug_version": "bc6b107066d3f1e60b4cfcaa8cf6399e98cf1b1c",
+        "fix_version": "1becd92b126a368d6e7d93aa8eea209414ce4aa2",
+        "bug_api": [
+          "thefuck.rules.open.get_new_command(command, settings):"
+        ]
+      },
+      "initial_api_slots": {
+        "thefuck.rules.open.get_new_command": 1
+      }
+    },
+    {
+      "sample": "thefuck__28",
+      "project": "thefuck",
+      "bug_id": 28,
+      "python_version": "3.7.0",
+      "bug_version": "88831c424f569e6a55fc98883d3eeecc7d425b18",
+      "fix_version": "9b30ae0424607a4e268bd26eaee8ccb91a5588f9",
+      "reference_test_counts": {
+        "lantern": 2,
+        "pynguin": 1,
+        "mutap_gpt5.5": 14,
+        "coverup_gpt5.5": 11
+      },
+      "reference_budget": {
+        "test_cases_per_path": 1,
+        "initial_case_slots": 2,
+        "max_repair_rounds": 8,
+        "case_timeout": 5
+      },
+      "record": {
+        "bug_id": 28,
+        "python_version": "3.7.0",
+        "bug_version": "88831c424f569e6a55fc98883d3eeecc7d425b18",
+        "fix_version": "9b30ae0424607a4e268bd26eaee8ccb91a5588f9",
+        "bug_api": [
+          "thefuck.rules.fix_file.match(command, settings):"
+        ]
+      },
+      "initial_api_slots": {
+        "thefuck.rules.fix_file.match": 2
+      }
+    },
+    {
+      "sample": "thefuck__30",
+      "project": "thefuck",
+      "bug_id": 30,
+      "python_version": "3.7.0",
+      "bug_version": "de513cacb150049e3f95434f8d6d30b7ed1e0ea7",
+      "fix_version": "43fead02d3a24fef71534116c5550def0f56830c",
+      "reference_test_counts": {
+        "lantern": 1,
+        "pynguin": 2,
+        "mutap_gpt5.5": 17,
+        "coverup_gpt5.5": 10
+      },
+      "reference_budget": {
+        "test_cases_per_path": 1,
+        "initial_case_slots": 1,
+        "max_repair_rounds": 8,
+        "case_timeout": 5
+      },
+      "record": {
+        "bug_id": 30,
+        "python_version": "3.7.0",
+        "bug_version": "de513cacb150049e3f95434f8d6d30b7ed1e0ea7",
+        "fix_version": "43fead02d3a24fef71534116c5550def0f56830c",
+        "bug_api": [
+          "thefuck.rules.fix_file.match(command, settings):"
+        ]
+      },
+      "initial_api_slots": {
+        "thefuck.rules.fix_file.match": 1
+      }
+    },
+    {
+      "sample": "thefuck__32",
+      "project": "thefuck",
+      "bug_id": 32,
+      "python_version": "3.7.0",
+      "bug_version": "cb33c912e5f2f4c2da6b70d708ff0437bfcd3b94",
+      "fix_version": "25cc98a21a3450a046caf418f08713c82a290805",
+      "reference_test_counts": {
+        "lantern": 1,
+        "pynguin": 1,
+        "mutap_gpt5.5": 16,
+        "coverup_gpt5.5": 6
+      },
+      "reference_budget": {
+        "test_cases_per_path": 1,
+        "initial_case_slots": 1,
+        "max_repair_rounds": 8,
+        "case_timeout": 5
+      },
+      "record": {
+        "bug_id": 32,
+        "python_version": "3.7.0",
+        "bug_version": "cb33c912e5f2f4c2da6b70d708ff0437bfcd3b94",
+        "fix_version": "25cc98a21a3450a046caf418f08713c82a290805",
+        "bug_api": [
+          "thefuck.rules.ls_lah.match(command, settings):"
+        ]
+      },
+      "initial_api_slots": {
+        "thefuck.rules.ls_lah.match": 1
+      }
+    },
+    {
+      "sample": "tornado__8",
+      "project": "tornado",
+      "bug_id": 8,
+      "python_version": "3.7.0",
+      "bug_version": "34c43f4775971ab9b2b8ed43356f218add6387b2",
+      "fix_version": "5d4a9ab26372efd255bbb29fde55c41395ed17b1",
+      "reference_test_counts": {
+        "lantern": 1,
+        "pynguin": 17,
+        "mutap_gpt5.5": 32,
+        "coverup_gpt5.5": 201
+      },
+      "reference_budget": {
+        "test_cases_per_path": 1,
+        "initial_case_slots": 1,
+        "max_repair_rounds": 8,
+        "case_timeout": 5
+      },
+      "record": {
+        "bug_id": 8,
+        "python_version": "3.7.0",
+        "bug_version": "34c43f4775971ab9b2b8ed43356f218add6387b2",
+        "fix_version": "5d4a9ab26372efd255bbb29fde55c41395ed17b1",
+        "bug_api": [
+          "tornado.websocket.WebSocketProtocol13.accept_connection(self):"
+        ]
+      },
+      "initial_api_slots": {
+        "tornado.websocket.WebSocketProtocol13.accept_connection": 1
+      }
+    },
+    {
+      "sample": "tornado__13",
+      "project": "tornado",
+      "bug_id": 13,
+      "python_version": "3.7.0",
+      "bug_version": "d7d9c467cda38f4c9352172ba7411edc29a85196",
+      "fix_version": "34903f9e1a99441b2729bbe6f1d65d46cf352ea7",
+      "reference_test_counts": {
+        "lantern": 7,
+        "pynguin": 20,
+        "mutap_gpt5.5": 29,
+        "coverup_gpt5.5": 112
+      },
+      "reference_budget": {
+        "test_cases_per_path": 1,
+        "initial_case_slots": 7,
+        "max_repair_rounds": 8,
+        "case_timeout": 5
+      },
+      "record": {
+        "bug_id": 13,
+        "python_version": "3.7.0",
+        "bug_version": "d7d9c467cda38f4c9352172ba7411edc29a85196",
+        "fix_version": "34903f9e1a99441b2729bbe6f1d65d46cf352ea7",
+        "bug_api": [
+          "tornado.http1connection.HTTP1Connection._can_keep_alive(self, start_line, headers):"
+        ]
+      },
+      "initial_api_slots": {
+        "tornado.http1connection.HTTP1Connection._can_keep_alive": 7
+      }
+    },
+    {
+      "sample": "tornado__14",
+      "project": "tornado",
+      "bug_id": 14,
+      "python_version": "3.7.0",
+      "bug_version": "81ee310adcd905fbdf7c98d9fb6ef0c5a46026c2",
+      "fix_version": "1d02ed606f1c52636462633d009bdcbaac644331",
+      "reference_test_counts": {
+        "lantern": 5,
+        "pynguin": 32,
+        "mutap_gpt5.5": 35,
+        "coverup_gpt5.5": 122
+      },
+      "reference_budget": {
+        "test_cases_per_path": 1,
+        "initial_case_slots": 5,
+        "max_repair_rounds": 8,
+        "case_timeout": 5
+      },
+      "record": {
+        "bug_id": 14,
+        "python_version": "3.7.0",
+        "bug_version": "81ee310adcd905fbdf7c98d9fb6ef0c5a46026c2",
+        "fix_version": "1d02ed606f1c52636462633d009bdcbaac644331",
+        "bug_api": [
+          "tornado.ioloop.IOLoop.initialize(self, make_current=None):"
+        ]
+      },
+      "initial_api_slots": {
+        "tornado.ioloop.IOLoop.initialize": 5
+      }
+    },
+    {
+      "sample": "tornado__15",
+      "project": "tornado",
+      "bug_id": 15,
+      "python_version": "3.7.0",
+      "bug_version": "fdfaf3dffa49479c7461050eacca07bc5ee8d207",
+      "fix_version": "ecb3ea7543cc942659faf3d2144853018afa6139",
+      "reference_test_counts": {
+        "lantern": 8,
+        "pynguin": 42,
+        "mutap_gpt5.5": 35,
+        "coverup_gpt5.5": 359
+      },
+      "reference_budget": {
+        "test_cases_per_path": 1,
+        "initial_case_slots": 8,
+        "max_repair_rounds": 8,
+        "case_timeout": 5
+      },
+      "record": {
+        "bug_id": 15,
+        "python_version": "3.7.0",
+        "bug_version": "fdfaf3dffa49479c7461050eacca07bc5ee8d207",
+        "fix_version": "ecb3ea7543cc942659faf3d2144853018afa6139",
+        "bug_api": [
+          "tornado.web.StaticFileHandler.validate_absolute_path(self, root, absolute_path):"
+        ]
+      },
+      "initial_api_slots": {
+        "tornado.web.StaticFileHandler.validate_absolute_path": 8
+      }
+    },
+    {
+      "sample": "tornado__16",
+      "project": "tornado",
+      "bug_id": 16,
+      "python_version": "3.7.0",
+      "bug_version": "b450ff270df0395ee80f4ee5896a92bfe7f9b6ae",
+      "fix_version": "d1676810ef5972c4defb0a710a1d8f8a0018983b",
+      "reference_test_counts": {
+        "lantern": 5,
+        "pynguin": 62,
+        "mutap_gpt5.5": 27,
+        "coverup_gpt5.5": 124
+      },
+      "reference_budget": {
+        "test_cases_per_path": 1,
+        "initial_case_slots": 5,
+        "max_repair_rounds": 8,
+        "case_timeout": 5
+      },
+      "record": {
+        "bug_id": 16,
+        "python_version": "3.7.0",
+        "bug_version": "b450ff270df0395ee80f4ee5896a92bfe7f9b6ae",
+        "fix_version": "d1676810ef5972c4defb0a710a1d8f8a0018983b",
+        "bug_api": [
+          "tornado.gen.WaitIterator.__init__(self, *args, **kwargs):",
+          "tornado.gen.WaitIterator.next(self):"
+        ]
+      },
+      "initial_api_slots": {
+        "tornado.gen.WaitIterator.__init__": 3,
+        "tornado.gen.WaitIterator.next": 2
+      }
+    },
+    {
+      "sample": "youtube-dl__2",
+      "project": "youtube-dl",
+      "bug_id": 2,
+      "python_version": "3.7.0",
+      "bug_version": "84f085d4bdb66ee025fb337bcd571eab7469da97",
+      "fix_version": "9d6ac71c27b1dfb662c795ef598dbfd0286682da",
+      "reference_test_counts": {
+        "lantern": 2,
+        "pynguin": 22,
+        "mutap_gpt5.5": 29,
+        "coverup_gpt5.5": 122
+      },
+      "reference_budget": {
+        "test_cases_per_path": 1,
+        "initial_case_slots": 2,
+        "max_repair_rounds": 8,
+        "case_timeout": 5
+      },
+      "record": {
+        "bug_id": 2,
+        "python_version": "3.7.0",
+        "bug_version": "84f085d4bdb66ee025fb337bcd571eab7469da97",
+        "fix_version": "9d6ac71c27b1dfb662c795ef598dbfd0286682da",
+        "bug_api": [
+          "youtube_dl.extractor.common.InfoExtractor._parse_mpd_formats(self, mpd_doc, mpd_id=None, mpd_base_url='', formats_dict={}, mpd_url=None):"
+        ]
+      },
+      "initial_api_slots": {
+        "youtube_dl.extractor.common.InfoExtractor._parse_mpd_formats": 2
+      }
+    },
+    {
+      "sample": "youtube-dl__31",
+      "project": "youtube-dl",
+      "bug_id": 31,
+      "python_version": "3.7.4",
+      "bug_version": "ab07963b5cc79812c6fb7e4f9e363533d8123830",
+      "fix_version": "e8df5cee12378acd708b6686130a73c5edc06f0e",
+      "reference_test_counts": {
+        "lantern": 2,
+        "pynguin": 1,
+        "mutap_gpt5.5": 43,
+        "coverup_gpt5.5": 283
+      },
+      "reference_budget": {
+        "test_cases_per_path": 1,
+        "initial_case_slots": 2,
+        "max_repair_rounds": 8,
+        "case_timeout": 5
+      },
+      "record": {
+        "bug_id": 31,
+        "python_version": "3.7.4",
+        "bug_version": "ab07963b5cc79812c6fb7e4f9e363533d8123830",
+        "fix_version": "e8df5cee12378acd708b6686130a73c5edc06f0e",
+        "bug_api": [
+          "youtube_dl.extractor.minhateca.MinhatecaIE._real_extract(self, url):",
+          "youtube_dl.utils.parse_duration(s):"
+        ]
+      },
+      "initial_api_slots": {
+        "youtube_dl.extractor.minhateca.MinhatecaIE._real_extract": 1,
+        "youtube_dl.utils.parse_duration": 1
+      }
+    },
+    {
+      "sample": "youtube-dl__32",
+      "project": "youtube-dl",
+      "bug_id": 32,
+      "python_version": "3.7.4",
+      "bug_version": "bf951c5e29548cfed80480389762edd29fcc8825",
+      "fix_version": "609a61e3e6fffce3d45e845f33ae2c5fa2d432ac",
+      "reference_test_counts": {
+        "lantern": 2,
+        "pynguin": 1,
+        "mutap_gpt5.5": 66,
+        "coverup_gpt5.5": 264
+      },
+      "reference_budget": {
+        "test_cases_per_path": 1,
+        "initial_case_slots": 2,
+        "max_repair_rounds": 8,
+        "case_timeout": 5
+      },
+      "record": {
+        "bug_id": 32,
+        "python_version": "3.7.4",
+        "bug_version": "bf951c5e29548cfed80480389762edd29fcc8825",
+        "fix_version": "609a61e3e6fffce3d45e845f33ae2c5fa2d432ac",
+        "bug_api": [
+          "youtube_dl.extractor.npo.NPOIE._get_info(self, video_id):",
+          "youtube_dl.utils.strip_jsonp(code):"
+        ]
+      },
+      "initial_api_slots": {
+        "youtube_dl.extractor.npo.NPOIE._get_info": 1,
+        "youtube_dl.utils.strip_jsonp": 1
+      }
+    },
+    {
+      "sample": "youtube-dl__33",
+      "project": "youtube-dl",
+      "bug_id": 33,
+      "python_version": "3.7.4",
+      "bug_version": "50c8266ef0b2b6d011257a909f47fd623dda8eb2",
+      "fix_version": "6ad4013d40e839211e2896129eed05ccd40ee963",
+      "reference_test_counts": {
+        "lantern": 8,
+        "pynguin": 1,
+        "mutap_gpt5.5": 20,
+        "coverup_gpt5.5": 237
+      },
+      "reference_budget": {
+        "test_cases_per_path": 1,
+        "initial_case_slots": 10,
+        "max_repair_rounds": 8,
+        "case_timeout": 5
+      },
+      "record": {
+        "bug_id": 33,
+        "python_version": "3.7.4",
+        "bug_version": "50c8266ef0b2b6d011257a909f47fd623dda8eb2",
+        "fix_version": "6ad4013d40e839211e2896129eed05ccd40ee963",
+        "bug_api": [
+          "youtube_dl.extractor.drtv.DRTVIE(SubtitlesInfoExtractor):",
+          "youtube_dl.extractor.drtv.DRTVIE._real_extract(self, url):",
+          "youtube_dl.utils.parse_iso8601(date_str, delimiter='T'):"
+        ]
+      },
+      "initial_api_slots": {
+        "youtube_dl.extractor.drtv.DRTVIE": 3,
+        "youtube_dl.extractor.drtv.DRTVIE._real_extract": 3,
+        "youtube_dl.utils.parse_iso8601": 4
+      }
+    },
+    {
+      "sample": "youtube-dl__35",
+      "project": "youtube-dl",
+      "bug_id": 35,
+      "python_version": "3.7.4",
+      "bug_version": "89294b5f50462ede8ba83463ff262eb2c5219e1b",
+      "fix_version": "99b67fecc5ab6c57eada1e1678034dd71c57e338",
+      "reference_test_counts": {
+        "lantern": 9,
+        "pynguin": 1,
+        "mutap_gpt5.5": 54,
+        "coverup_gpt5.5": 277
+      },
+      "reference_budget": {
+        "test_cases_per_path": 1,
+        "initial_case_slots": 9,
+        "max_repair_rounds": 8,
+        "case_timeout": 5
+      },
+      "record": {
+        "bug_id": 35,
+        "python_version": "3.7.4",
+        "bug_version": "89294b5f50462ede8ba83463ff262eb2c5219e1b",
+        "fix_version": "99b67fecc5ab6c57eada1e1678034dd71c57e338",
+        "bug_api": [
+          "youtube_dl.extractor.arte.ArteTVPlus7IE._extract_from_json_url(self, json_url, video_id, lang):",
+          "youtube_dl.utils.unified_strdate(date_str):"
+        ]
+      },
+      "initial_api_slots": {
+        "youtube_dl.extractor.arte.ArteTVPlus7IE._extract_from_json_url": 5,
+        "youtube_dl.utils.unified_strdate": 4
+      }
+    },
+    {
+      "sample": "youtube-dl__36",
+      "project": "youtube-dl",
+      "bug_id": 36,
+      "python_version": "3.7.4",
+      "bug_version": "173a7026d59bacfbfe7a8eea92e10ef6e89d1798",
+      "fix_version": "a6da7b6b9657f621a927cb4c7bc46cf7c6c27b11",
+      "reference_test_counts": {
+        "lantern": 2,
+        "pynguin": 1,
+        "mutap_gpt5.5": 14,
+        "coverup_gpt5.5": 11
+      },
+      "reference_budget": {
+        "test_cases_per_path": 1,
+        "initial_case_slots": 2,
+        "max_repair_rounds": 8,
+        "case_timeout": 5
+      },
+      "record": {
+        "bug_id": 36,
+        "python_version": "3.7.4",
+        "bug_version": "173a7026d59bacfbfe7a8eea92e10ef6e89d1798",
+        "fix_version": "a6da7b6b9657f621a927cb4c7bc46cf7c6c27b11",
+        "bug_api": [
+          "youtube_dl.extractor.facebook.FacebookIE(InfoExtractor):"
+        ]
+      },
+      "initial_api_slots": {
+        "youtube_dl.extractor.facebook.FacebookIE": 2
+      }
+    },
+    {
+      "sample": "youtube-dl__38",
+      "project": "youtube-dl",
+      "bug_id": 38,
+      "python_version": "3.7.4",
+      "bug_version": "94eae04c94a43847e8ce7c9bf3d88dd029ef62f6",
+      "fix_version": "b74fa8cd2c9deb412ac277c6cc44847c3839b844",
+      "reference_test_counts": {
+        "lantern": 3,
+        "pynguin": 2,
+        "mutap_gpt5.5": 48,
+        "coverup_gpt5.5": 229
+      },
+      "reference_budget": {
+        "test_cases_per_path": 1,
+        "initial_case_slots": 3,
+        "max_repair_rounds": 8,
+        "case_timeout": 5
+      },
+      "record": {
+        "bug_id": 38,
+        "python_version": "3.7.4",
+        "bug_version": "94eae04c94a43847e8ce7c9bf3d88dd029ef62f6",
+        "fix_version": "b74fa8cd2c9deb412ac277c6cc44847c3839b844",
+        "bug_api": [
+          "youtube_dl.extractor.facebook.FacebookIE._login(self):",
+          "youtube_dl.utils.read_batch_urls(batch_fd):"
+        ]
+      },
+      "initial_api_slots": {
+        "youtube_dl.extractor.facebook.FacebookIE._login": 2,
+        "youtube_dl.utils.read_batch_urls": 1
+      }
+    },
+    {
+      "sample": "youtube-dl__42",
+      "project": "youtube-dl",
+      "bug_id": 42,
+      "python_version": "3.7.4",
+      "bug_version": "b853d2e1555dbb4a09fe3d7857c6d2bc044646f4",
+      "fix_version": "5aafe895fce2a7be9595cb2e56b7bd73a748e6b6",
+      "reference_test_counts": {
+        "lantern": 4,
+        "pynguin": 3,
+        "mutap_gpt5.5": 18,
+        "coverup_gpt5.5": 24
+      },
+      "reference_budget": {
+        "test_cases_per_path": 1,
+        "initial_case_slots": 4,
+        "max_repair_rounds": 8,
+        "case_timeout": 5
+      },
+      "record": {
+        "bug_id": 42,
+        "python_version": "3.7.4",
+        "bug_version": "b853d2e1555dbb4a09fe3d7857c6d2bc044646f4",
+        "fix_version": "5aafe895fce2a7be9595cb2e56b7bd73a748e6b6",
+        "bug_api": [
+          "youtube_dl.extractor.clipsyndicate.ClipsyndicateIE._real_extract(self, url):",
+          "youtube_dl.extractor.metacritic.MetacriticIE._real_extract(self, url):",
+          "youtube_dl.extractor.mtv.MTVServicesInfoExtractor._get_videos_info(self, uri):",
+          "youtube_dl.utils.month_by_name(name):"
+        ]
+      },
+      "initial_api_slots": {
+        "youtube_dl.extractor.clipsyndicate.ClipsyndicateIE._real_extract": 1,
+        "youtube_dl.extractor.metacritic.MetacriticIE._real_extract": 1,
+        "youtube_dl.extractor.mtv.MTVServicesInfoExtractor._get_videos_info": 1,
+        "youtube_dl.utils.month_by_name": 1
+      }
+    }
+  ]
+}

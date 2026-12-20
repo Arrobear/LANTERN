@@ -1,0 +1,2 @@
+diff --git a/luigi/execution_summary.py b/luigi/execution_summary.py
+diff --git a/test/retcodes_test.py b/test/retcodes_test.py

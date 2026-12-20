@@ -1,0 +1,1 @@
+diff --git a/thefuck/rules/fix_file.py b/thefuck/rules/fix_file.py

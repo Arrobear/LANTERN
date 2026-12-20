@@ -1,0 +1,4 @@
+diff --git a/examples/userdemo/colormap_normalizations.py b/examples/userdemo/colormap_normalizations.py
+diff --git a/examples/userdemo/colormap_normalizations_symlognorm.py b/examples/userdemo/colormap_normalizations_symlognorm.py
+diff --git a/lib/matplotlib/colors.py b/lib/matplotlib/colors.py
+diff --git a/tutorials/colors/colormapnorms.py b/tutorials/colors/colormapnorms.py

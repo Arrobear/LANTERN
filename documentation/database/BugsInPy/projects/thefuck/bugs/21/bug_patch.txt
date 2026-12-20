@@ -1,0 +1,1 @@
+diff --git a/thefuck/rules/git_fix_stash.py b/thefuck/rules/git_fix_stash.py

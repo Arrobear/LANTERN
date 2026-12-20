@@ -1,0 +1,3 @@
+diff --git a/pandas/core/arrays/datetimelike.py b/pandas/core/arrays/datetimelike.py
+diff --git a/pandas/tests/indexing/test_coercion.py b/pandas/tests/indexing/test_coercion.py
+diff --git a/pandas/tests/indexing/test_partial.py b/pandas/tests/indexing/test_partial.py

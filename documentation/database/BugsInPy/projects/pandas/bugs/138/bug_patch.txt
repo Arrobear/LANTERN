@@ -1,0 +1,2 @@
+diff --git a/pandas/core/reshape/tile.py b/pandas/core/reshape/tile.py
+diff --git a/pandas/tests/reshape/test_cut.py b/pandas/tests/reshape/test_cut.py

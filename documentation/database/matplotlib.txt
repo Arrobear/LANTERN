@@ -1,0 +1,228 @@
+bug_id: 1
+python_version: 3.8.1
+buggy: c404d1f716e8aaefd4d7371ff49673e9c1f7f07c
+fixed: 5324adaec6a7fd3d78dea7b28451d5f6e95392a6
+bug_api:
+    lib.matplotlib.backend_bases.FigureCanvasBase.print_figure( self, filename, dpi=None, facecolor=None, edgecolor=None, orientation='portrait', format=None, *, bbox_inches=None, pad_inches=None, bbox_extra_artists=None, backend=None, **kwargs):
+    lib.matplotlib.backend_bases.KeyEvent.__init__(self, name, canvas, key, x=0, y=0, guiEvent=None):
+    lib.matplotlib.backend_bases._get_renderer(figure, print_method=None, *, draw_disabled=False):
+    lib.matplotlib.figure.Figure.tight_layout(self, renderer=None, pad=1.08, h_pad=None, w_pad=None, rect=None):
+    lib.matplotlib.tight_layout.get_renderer(fig):
+--------
+bug_id: 2
+python_version: 3.8.1
+buggy: 2a3707d9c3472b1a010492322b6946388d4989ae
+fixed: d86cc2bab8183fd3288ed474e4dfd33e0f018908
+bug_api:
+    lib.matplotlib.axes._axes.Axes.scatter(self, x, y, s=None, c=None, marker=None, cmap=None, norm=None, vmin=None, vmax=None, alpha=None, linewidths=None, verts=None, edgecolors=None, *, plotnonfinite=False, **kwargs):
+--------
+bug_id: 3
+python_version: 3.8.1
+buggy: 5e046f72ae82788788c7e9b9354b87b131891cd8
+fixed: 2a3707d9c3472b1a010492322b6946388d4989ae
+bug_api:
+    lib.matplotlib.markers.MarkerStyle._recache(self):
+--------
+bug_id: 4
+python_version: 3.8.1
+buggy: 793c6b05381231371267b44b107726f3878e14f2
+fixed: fafa132484872141431a5be3727eab1d8b3c7b82
+bug_api:
+    lib.matplotlib.axes._axes.Axes(_AxesBase):
+    lib.matplotlib.axes._axes.Axes.hlines(self, y, xmin, xmax, colors='k', linestyles='solid', label='', **kwargs):
+    lib.matplotlib.axes._axes.Axes.vlines(self, x, ymin, ymax, colors='k', linestyles='solid', label='', **kwargs):
+    lib.matplotlib.pyplot.hlines( y, xmin, xmax, colors='k', linestyles='solid', label='', *, data=None, **kwargs):
+    lib.matplotlib.pyplot.vlines( x, ymin, ymax, colors='k', linestyles='solid', label='', *, data=None, **kwargs):
+--------
+bug_id: 5
+python_version: 3.8.1
+buggy: 49593b73854e10ace8f3c05343220328def6a328
+fixed: 66289c4f1895b8c65ca92a03d92f6b1cfa552267
+bug_api:
+    lib.matplotlib.axes._axes.Axes.scatter(self, x, y, s=None, c=None, marker=None, cmap=None, norm=None, vmin=None, vmax=None, alpha=None, linewidths=None, verts=None, edgecolors=None, *, plotnonfinite=False, **kwargs):
+--------
+bug_id: 6
+python_version: 3.8.1
+buggy: fb9e72309aeefb51d1a56ecbdb1e7399d105ff06
+fixed: d84f4a7ac8d43d1288cb8ce11ab60ae557306b7e
+bug_api:
+    lib.matplotlib.axes._axes.Axes._parse_scatter_color_args(c, edgecolors, kwargs, xsize, get_next_color_func):
+--------
+bug_id: 7
+python_version: 3.8.1
+buggy: 969513e2a5227331a2eb9e4bc4ba8448a0f9831d
+fixed: ac400b51bb31b91920ee9aae02a0606a67983a8f
+bug_api:
+    lib.matplotlib.colors.LightSource.shade_rgb(self, rgb, elevation, fraction=1., blend_mode='hsv', vert_exag=1, dx=1, dy=1, **kwargs):
+--------
+bug_id: 8
+python_version: 3.8.1
+buggy: 54bd6f19b23dc940a4d572583c449613b6b1ae3c
+fixed: 2f41868de465b86d2fc357f7ed58ff323d58030f
+bug_api:
+    lib.matplotlib.axes._base._AxesBase.set_xlim(self, left=None, right=None, emit=True, auto=False, *, xmin=None, xmax=None):
+    lib.matplotlib.axes._base._AxesBase.set_ylim(self, bottom=None, top=None, emit=True, auto=False, *, ymin=None, ymax=None):
+--------
+bug_id: 9
+python_version: 3.8.1
+buggy: 8673167d4c44dc2ede02fedd718dadf7f88e102d
+fixed: c01f9d3eff9b6239446c1bb2d205eccd69054aeb
+bug_api:
+    lib.matplotlib.projections.polar.PolarAxes(Axes):
+--------
+bug_id: 10
+python_version: 3.8.1
+buggy: b31d64ce3910e8d297d8300690e459587f77181f
+fixed: 1986da3968ee76c6bce8f4c04aed80e23bd4ecfa
+bug_api:
+    lib.matplotlib.axis.Axis.set_tick_params(self, which='major', reset=False, **kw):
+--------
+bug_id: 11
+python_version: 3.8.1
+buggy: f8459a513c3f67447ceb1a07c29760d504517ff2
+fixed: af745264376a10782bd0d8b96d255f958c2950f3
+bug_api:
+    lib.matplotlib.text.Text.get_window_extent(self, renderer=None, dpi=None):
+--------
+bug_id: 12
+python_version: 3.8.1
+buggy: e92685a26442bfced06067934f34c104487583a8
+fixed: 382be60aec3e6ebbf92f3d5792ba059bf3cfe6cf
+bug_api:
+    lib.matplotlib.axes._axes.Axes.hlines(self, y, xmin, xmax, colors='k', linestyles='solid', label='', **kwargs):
+    lib.matplotlib.axes._axes.Axes.vlines(self, x, ymin, ymax, colors='k', linestyles='solid', label='', **kwargs):
+--------
+bug_id: 13
+python_version: 3.8.1
+buggy: 2c845db9d961ddea6e072c3e6dbb0bec823ac25e
+fixed: eb4b15b47a4d019f0e9edb2fb0587aebc2dbd8e8
+bug_api:
+    lib.matplotlib.path.Path.make_compound_path(cls, *args):
+--------
+bug_id: 14
+python_version: 3.8.1
+buggy: dbc35a9d625e162445f864b9f463c9961888e901
+fixed: c986a12b6d0d0d44f5a87f7cd4408f38040e2537
+bug_api:
+    lib.matplotlib.text.Text(Artist):
+--------
+bug_id: 15
+python_version: 3.8.1
+buggy: 6a8e39f4eba28e99d7b1dd454b001b987dd0bbca
+fixed: c7df5d2770030fe4588a0fc1ab4449a689554dfc
+bug_api:
+    lib.matplotlib.colors.SymLogNorm(Normalize):
+    lib.matplotlib.colors.SymLogNorm.__init__(self, linthresh, linscale=1.0, vmin=None, vmax=None, clip=False):
+    lib.matplotlib.colors.SymLogNorm._inv_transform(self, a):
+    lib.matplotlib.colors.SymLogNorm._transform(self, a):
+--------
+bug_id: 16
+python_version: 3.8.1
+buggy: 89ff308306bafac22647c050a42141f040210216
+fixed: 5d99e151be80bcb0b3b6d081fd3038330f573d94
+bug_api:
+    lib.matplotlib.transforms.nonsingular(vmin, vmax, expander=0.001, tiny=1e-15, increasing=True):
+--------
+bug_id: 17
+python_version: 3.8.1
+buggy: 58c66982d98851c56b045137ced803fd62c6c5e8
+fixed: 05a5db0fec2eced55076736f0b9520641b279ad6
+bug_api:
+    lib.matplotlib.transforms.nonsingular(vmin, vmax, expander=0.001, tiny=1e-15, increasing=True):
+--------
+bug_id: 18
+python_version: 3.8.1
+buggy: 7d958c63f4fbcd8a28df666d738400b251f89af7
+fixed: 47479b04b6718a65ebaac094db106d44b40da509
+bug_api:
+    lib.matplotlib.projections.polar.RadialLocator(mticker.Locator):
+    lib.matplotlib.projections.polar.RadialLocator.refresh(self):
+--------
+bug_id: 19
+python_version: 3.8.1
+buggy: 47cfa35fc01af26498f493affcd8cb42b8fb2fc8
+fixed: 670d5614e884be8013cf5dbb2160b4d33314d771
+bug_api:
+    lib.matplotlib.projections.polar.RadialLocator(mticker.Locator):
+    lib.matplotlib.projections.polar.RadialLocator.refresh(self):
+--------
+bug_id: 20
+python_version: 3.8.1
+buggy: 805f451b7122d1ef595c7a01592bb2f500aed41f
+fixed: 5375487ab28c877c8008c5a178e0b81a6e267957
+bug_api:
+    lib.matplotlib._constrained_layout._make_ghost_gridspec_slots(fig, gs):
+    lib.matplotlib.backend_bases.FigureCanvasBase.inaxes(self, xy):
+    lib.matplotlib.backend_bases.FigureCanvasBase:
+--------
+bug_id: 21
+python_version: 3.8.1
+buggy: e240493a899ac05cb992cdb88f5487386586090e
+fixed: 6fceb054369445d0b20d2864957e8bcfd8d2cb87
+bug_api:
+    lib.matplotlib.axes._axes.Axes.bxp(self, bxpstats, positions=None, widths=None, vert=True, patch_artist=False, shownotches=False, showmeans=False, showcaps=True, showbox=True, showfliers=True, boxprops=None, whiskerprops=None, flierprops=None, medianprops=None, capprops=None, meanprops=None, meanline=False, manage_ticks=True, zorder=None):
+--------
+bug_id: 22
+python_version: 3.8.1
+buggy: a87cd8a4c43688137155accdc57ed64fb95e2d40
+fixed: 2349d826a170a10510d1ee8be02eaff51f7ee89f
+bug_api:
+    lib.matplotlib.axes._axes.Axes.hist(self, x, bins=None, range=None, density=False, weights=None, cumulative=False, bottom=None, histtype='bar', align='mid', orientation='vertical', rwidth=None, log=False, color=None, label=None, stacked=False, **kwargs):
+--------
+bug_id: 23
+python_version: 3.8.1
+buggy: bb6a4af984778dbac55c8391ae29fa2b5b201361
+fixed: 418a1adf597b4d7759dcd64b864bd64cc1b507f4
+bug_api:
+    lib.matplotlib.axes._base._AxesBase.apply_aspect(self, position=None):
+--------
+bug_id: 24
+python_version: 3.8.1
+buggy: 9a5473dbac05f3d6773b42c8e16d58a7dc3159b8
+fixed: 407a9fe71a4c0a8ba4914b8f54f21d32d6dd2d74
+bug_api:
+    lib.matplotlib.axis._make_getset_interval.setter(self, vmin, vmax, ignore=False):
+--------
+bug_id: 25
+python_version: 3.8.1
+buggy: 9a5473dbac05f3d6773b42c8e16d58a7dc3159b8
+fixed: 184225bc5639fbd2f29c1253602806a8b6462d9f
+bug_api:
+    lib.matplotlib.collections.EventCollection.__init__(self, positions,     # Cannot be None. orientation=None, lineoffset=0, linelength=1, linewidth=None, color=None, linestyle='solid', antialiased=None, **kwargs ):
+--------
+bug_id: 26
+python_version: 3.8.1
+buggy: 04d9d28b820af0b4df230a3c67314ed5b0af8fdd
+fixed: 557375ff91f64c1b827f6014da2d369513a69316
+bug_api:
+    lib.matplotlib.axis._make_getset_interval.setter(self, vmin, vmax, ignore=False):
+--------
+bug_id: 27
+python_version: 3.8.1
+buggy: 11269123d516cda369764a081ddfb8c1a10ddc53
+fixed: 02f25d60139b160fd9b321802b4a2f6c6f3f8672
+bug_api:
+    lib.matplotlib.colorbar.ColorbarBase(_ColorbarMappableDummy):
+--------
+bug_id: 28
+python_version: 3.8.1
+buggy: 896fb8140a600341ebb5eaa4191584f23df2d2a0
+fixed: 94ac78a47cfaed9a09e5fd8295b88e8248b67f55
+bug_api:
+    lib.matplotlib.axes._base._AxesBase.set_xlim(self, left=None, right=None, emit=True, auto=False, *, xmin=None, xmax=None):
+--------
+bug_id: 29
+python_version: 3.8.1
+buggy: cdf9e30e4f3fb7747b178ee9c3849dfdebee7bd0
+fixed: fc51b411ba5d0984544ecff97e0a28ea4b6a6d03
+bug_api:
+    lib.matplotlib.axis.Axis.set_inverted(self, inverted):
+    lib.matplotlib.axis.XAxis.get_minpos(self):
+    lib.matplotlib.axis.YAxis.get_minpos(self):
+--------
+bug_id: 30
+python_version: 3.8.1
+buggy: 3b26ee6f6b31bc0cca4be0407dbb40f44756030d
+fixed: d4de838fe7b38abb02f061540fd93962cc063fc4
+bug_api:
+    lib.matplotlib.colors.makeMappingArray(N, data, gamma=1.0):

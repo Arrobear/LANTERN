@@ -1,0 +1,1 @@
+diff --git a/luigi/scheduler.py b/luigi/scheduler.py

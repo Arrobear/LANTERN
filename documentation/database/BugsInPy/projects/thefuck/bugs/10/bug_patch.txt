@@ -1,0 +1,1 @@
+diff --git a/thefuck/rules/man.py b/thefuck/rules/man.py

@@ -1,0 +1,1 @@
+diff --git a/fastapi/exception_handlers.py b/fastapi/exception_handlers.py

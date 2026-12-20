@@ -1,0 +1,1 @@
+diff --git a/lib/ansible/utils/version.py b/lib/ansible/utils/version.py

@@ -1,0 +1,1 @@
+diff --git a/pandas/core/indexes/base.py b/pandas/core/indexes/base.py

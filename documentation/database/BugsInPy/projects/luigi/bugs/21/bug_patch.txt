@@ -1,0 +1,1 @@
+diff --git a/luigi/interface.py b/luigi/interface.py

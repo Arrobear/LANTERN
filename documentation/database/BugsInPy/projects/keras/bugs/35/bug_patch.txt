@@ -1,0 +1,1 @@
+diff --git a/keras/preprocessing/image.py b/keras/preprocessing/image.py

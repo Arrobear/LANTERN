@@ -1,0 +1,2 @@
+diff --git a/pandas/tests/groupby/test_categorical.py b/pandas/tests/groupby/test_categorical.py
+diff --git a/pandas/tseries/holiday.py b/pandas/tseries/holiday.py

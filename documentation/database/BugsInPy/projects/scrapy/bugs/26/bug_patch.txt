@@ -1,0 +1,1 @@
+diff --git a/scrapy/settings/__init__.py b/scrapy/settings/__init__.py

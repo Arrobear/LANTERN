@@ -1,0 +1,240 @@
+bug_id: 1
+python_version: 3.8.3
+buggy: 1164eb6b85b8a70f596dbb99452bec513e72c12e
+fixed: aec5dc2ed8db53fc282a0bd24aabe59031b6d1ba
+bug_api:
+    luigi.server.MetricsHandler.initialize(self, scheduler):
+--------
+bug_id: 2
+python_version: 3.8.3
+buggy: baa54c9f4f809692d62d4c3e4497161717c76550
+fixed: 24e85945ae39e5975491527e00c3f0f64b42ea6e
+bug_api:
+    luigi.contrib.beam_dataflow.BeamDataflowJobTask(MixinNaiveBulkComplete, luigi.Task):
+    luigi.contrib.beam_dataflow.BeamDataflowJobTask.__init__(self):
+--------
+bug_id: 3
+python_version: 3.8.3
+buggy: a0f1db01ddab5b4b2bda3fbe58bad09a6d94a7b4
+fixed: 3a0bfbff69addfb3be1107adab3d4914bcae3e4b
+bug_api:
+    luigi.parameter.TupleParameter.parse(self, x):
+--------
+bug_id: 4
+python_version: 3.8.3
+buggy: ffa51b50103a3adaf3c4d0569fdb037a7ba01e8e
+fixed: 8501e5dbb8d3040453a89bb0d3562526086d51e5
+bug_api:
+    luigi.contrib.redshift.S3CopyToTable.copy(self, cursor, f):
+--------
+bug_id: 5
+python_version: 3.8.3
+buggy: 45b5711d1900184ccd66c65216d28c0d69d10d4a
+fixed: 1fbec18ceb7c5de352e6d1df12960c61f09e67c2
+bug_api:
+    luigi.util.inherits.__init__(self, task_to_inherit):
+    luigi.util.requires.__call__(self, task_that_requires):
+--------
+bug_id: 6
+python_version: 3.8.3
+buggy: d9667b7c8ce75f17efa383e8f64e27e5852e6f89
+fixed: ce881b2a95743887c6147ff4ba23ce5f622b3f5e
+bug_api:
+    luigi.parameter.DictParameter(Parameter):
+    luigi.parameter.DictParameter.parse(self, s):
+    luigi.parameter.ListParameter(Parameter):
+    luigi.parameter.ListParameter.parse(self, x):
+    luigi.parameter.ListParameter.serialize(self, x):
+    luigi.parameter.TupleParameter(Parameter):
+    luigi.parameter.TupleParameter.parse(self, x):
+    luigi.parameter._recursively_freeze(value):
+--------
+bug_id: 7
+python_version: 3.8.3
+buggy: dd1f2ce0061e7787166522a3c75339ba4755dd2c
+fixed: daf9ce99a3a7ed4227d1564570c5fce8848357e5
+bug_api:
+    luigi.scheduler.Scheduler.add_task(self, task_id=None, status=PENDING, runnable=True, deps=None, new_deps=None, expl=None, resources=None, priority=0, family='', module=None, params=None, assistant=False, tracking_url=None, worker=None, batchable=None, batch_id=None, retry_policy_dict={}, owners=None, **kwargs):
+--------
+bug_id: 8
+python_version: 3.8.3
+buggy: 61ee32e9968978c32be12a6af0affa3a5750e87e
+fixed: 8874b93165953c4f6bbe7b747804654d13290018
+bug_api:
+    luigi.contrib.redshift.S3CopyToTable.does_table_exist(self, connection):
+--------
+bug_id: 9
+python_version: 3.8.3
+buggy: f7e0b7710fd8b12f27625b1efb62a8fde6e206c4
+fixed: b7115974c3deadf77113686248b39567cb67e38f
+bug_api:
+    luigi.execution_summary._depth_first_search(set_tasks, current_task, visited):
+    luigi.execution_summary._partition_tasks(worker):
+    luigi.execution_summary._summary_format(set_tasks, worker):
+    test.retcodes_test.RetcodesTest.test_unknown_reason(self):
+--------
+bug_id: 10
+python_version: 3.8.3
+buggy: f538d1b3d473d542a19d508e5f7e0809b1dfe5ef
+fixed: 3c55acd2cd5cf9c6c760bec5bb3159e0bc48a614
+bug_api:
+    luigi.scheduler.Worker.get_pending_tasks(self, state):
+--------
+bug_id: 11
+python_version: 3.8.3
+buggy: bf8b5cba573d5d6cd11f7f10a03b458aeaf955c1
+fixed: 70d8734d60e168389f425082b41b1936d63c028e
+bug_api:
+    luigi.scheduler.Scheduler.get_work(self, host=None, assistant=False, current_tasks=None, worker=None, **kwargs):
+--------
+bug_id: 13
+python_version: 3.8.3
+buggy: 3c90bcdac63d978dbdaeae408420e22b963c9863
+fixed: a8e64fe7f83d69702166a44c7e8cb9470ff31040
+bug_api:
+    luigi.file.LocalFileSystem.move(self, old_path, new_path, raise_if_exists=False):
+--------
+bug_id: 14
+python_version: 3.8.3
+buggy: f7219c38121098d464011a094156d99b5b320362
+fixed: 43f2de2646c8e1efd6e17ffabbb11accc21e70b6
+bug_api:
+    luigi.scheduler.SimpleTaskState.set_status(self, task, new_status, config=None):
+    luigi.scheduler.Task.add_failure(self):
+    luigi.scheduler.Task.has_excessive_failures(self):
+    luigi.scheduler.scheduler(Config):
+--------
+bug_id: 15
+python_version: 3.8.3
+buggy: a822f55d4d7c5adf5b9e3b64f23189d8305e9bf9
+fixed: 736c0f1352463c20ece84f2f651bcd37fd2b88ae
+bug_api:
+    luigi.scheduler.SimpleTaskState.get_necessary_tasks(self):
+--------
+bug_id: 16
+python_version: 3.8.3
+buggy: e38392a1381dd8daee0f180f0ac7f651edb88e0c
+fixed: 96f2b5a97c2cc5f63bea0f422c57f93dcec0ebac
+bug_api:
+    luigi.scheduler.CentralPlannerScheduler.prune(self):
+--------
+bug_id: 17
+python_version: 3.8.3
+buggy: c39922350cba3a93c96c2ed223283bf8cf315a7d
+fixed: e38392a1381dd8daee0f180f0ac7f651edb88e0c
+bug_api:
+    luigi.interface._WorkerSchedulerFactory(object):
+--------
+bug_id: 18
+python_version: 3.8.3
+buggy: 6cffbf438d023441f7f42c2019a51c62eecd9018
+fixed: c521d59c5eacf6c19ce3c17a62f73e042fa0556e
+bug_api:
+    luigi.scheduler.SimpleTaskState.set_status(self, task, new_status, config=None):
+--------
+bug_id: 19
+python_version: 3.8.3
+buggy: 3d2f75224c7649402927a5ef57558d8c3717cd94
+fixed: 6cffbf438d023441f7f42c2019a51c62eecd9018
+bug_api:
+    luigi.scheduler.SimpleTaskState.set_status(self, task, new_status, config=None):
+--------
+bug_id: 20
+python_version: 3.8.3
+buggy: b958140c2ec838e590a5be02dbac7414d5d0bf17
+fixed: c3d685e2b03369aab6f4d86ed1c95169c1c2c217
+bug_api:
+    luigi.task.Task.to_str_params(self):
+--------
+bug_id: 21
+python_version: 3.8.3
+buggy: b7768da963570bd2223d97c1035f811c2eaf30b4
+fixed: 1a6a89d8b510089392bb407d4ec660451deb1f23
+bug_api:
+    luigi.interface.run(cmdline_args=None, main_task_cls=None, worker_scheduler_factory=None, use_dynamic_argparse=False, local_scheduler=False):
+--------
+bug_id: 22
+python_version: 3.8.3
+buggy: 9c4c47ae449593c55fb67ce51115d0be1fecb163
+fixed: 2db9768958c9665c2bb78f040054a25534205fc4
+bug_api:
+    luigi.scheduler.Worker(object):
+--------
+bug_id: 23
+python_version: 3.8.3
+buggy: c707253572deb795a900c3e07d21eee591a55fca
+fixed: dc41727f4de88f86f4e77aa45be51eff4ee6b3be
+bug_api:
+    luigi.interface.WorkerSchedulerFactory(object):
+    luigi.scheduler.CentralPlannerScheduler.get_work(self, host=None, assistant=False, **kwargs):
+    luigi.scheduler.Worker.__init__(self, worker_id, last_active=None):
+    luigi.scheduler.scheduler(Config):
+--------
+bug_id: 24
+python_version: 3.8.3
+buggy: 572fce617a3b8133983cdee2b2cc336a65af5abe
+fixed: 8a4f73296f237fcf8182c342e62c2cb201c717df
+bug_api:
+    luigi.contrib.spark.SparkSubmitTask._dict_arg(self, name, value):
+--------
+bug_id: 25
+python_version: 3.8.3
+buggy: d7ec31609c88503391d12d65b6037f397feff816
+fixed: 040bbc9ef8d1703b64d13c60f271fded63e13601
+bug_api:
+    luigi.contrib.redshift.S3CopyToTable.run(self):
+--------
+bug_id: 26
+python_version: 3.8.3
+buggy: ed351ca3c3baf3657de584db08dfe0414fa000a3
+fixed: 13673fd488c25325db633b1d49e664fb937fabc2
+bug_api:
+    luigi.contrib.hadoop_jar.HadoopJarJobRunner.run_job(self, job):
+--------
+bug_id: 27
+python_version: 3.8.3
+buggy: 69dfec33dc7c34d551ddc71742fa9c847295b01f
+fixed: fa17292ebb54c8b83db8cf0995618a2a057103a6
+bug_api:
+    luigi.parameter.Parameter.add_to_cmdline_parser(self, parser, param_name, task_name, optparse=False, glob=False, is_without_section=False):
+    luigi.parameter.Parameter.parse_from_args(self, param_name, task_name, args, params):
+    luigi.parameter.Parameter.parse_from_input(self, param_name, x):
+    luigi.parameter.Parameter.serialize(self, x):
+    luigi.parameter.Parameter.set_global_from_args(self, param_name, task_name, args, is_without_section=False):
+--------
+bug_id: 28
+python_version: 3.8.3
+buggy: e37cb0ea1d97e6340840128a68c8d59bd05c28c3
+fixed: e2be971226c34a193d7029c51206e488b6a037cd
+bug_api:
+    luigi.contrib.hive.HiveCommandClient.table_exists(self, table, database='default', partition=None):
+--------
+bug_id: 29
+python_version: 3.8.3
+buggy: 07efdd9136966ffe143ea57e15b1a57b5698fd5a
+fixed: 2898a2d2d178499435892d7a69bb1dfc90c70b29
+bug_api:
+    luigi.task_register.Register.__get_reg(cls):
+    test.cmdline_test.AmbiguousClass(luigi.Task):
+    test.cmdline_test.CmdlineTest.test_cmdline_ambiguous_class(self, logger):
+--------
+bug_id: 30
+python_version: 3.8.3
+buggy: 97fa4afea3748f0d714482d2c97990bb467bc9d1
+fixed: f1e3fb48fe9877e511a2d079636fd75eaaba4573
+bug_api:
+    luigi.worker.TaskProcess.run(self):
+--------
+bug_id: 31
+python_version: 3.8.3
+buggy: 554850f32784537796383db5ee188d0455863ca9
+fixed: c0857e9e06012b696017e0a353ae74f4f621d066
+bug_api:
+    luigi.scheduler.CentralPlannerScheduler.get_work(self, worker, host=None, assistant=False, **kwargs):
+--------
+bug_id: 33
+python_version: 3.8.3
+buggy: a7c0662eab78fd226fd7ef6b4461d7199336cbb1
+fixed: fccb631a14e1d52138d39f06004be14ca8f3337d
+bug_api:
+    luigi.task.Task.get_param_values(cls, params, args, kwargs):

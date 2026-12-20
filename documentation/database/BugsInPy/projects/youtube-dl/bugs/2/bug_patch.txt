@@ -1,0 +1,1 @@
+diff --git a/youtube_dl/extractor/common.py b/youtube_dl/extractor/common.py

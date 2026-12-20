@@ -1,0 +1,1 @@
+diff --git a/thefuck/rules/sudo.py b/thefuck/rules/sudo.py

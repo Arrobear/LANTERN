@@ -1,0 +1,137 @@
+bug_id: 1
+python_version: 3.6.9
+buggy: 25c5388fdec9e56517a93feb5e8d485680946c25
+fixed: 343ffaa18b63c92e182b16c3ad84b8d81ca4df69
+bug_api:
+    lib.ansible.galaxy.collection.verify_collections(collections, search_paths, apis, validate_certs, ignore_errors, allow_pre_release=False):
+--------
+bug_id: 2
+python_version: 3.6.9
+buggy: de59b17c7f69d5cfb72479b71776cc8b97e29a6b
+fixed: 5b9418c06ca6d51507468124250bb58046886be6
+bug_api:
+    lib.ansible.utils.version._Alpha.__lt__(self, other):
+    lib.ansible.utils.version._Numeric.__lt__(self, other):
+--------
+bug_id: 3
+python_version: 3.6.9
+buggy: 70219df9056ffb1e2766f572fbe71f7a1800c9f5
+fixed: 9d48884e36fb4fd9551f000b87d264383de74e75
+bug_api:
+    lib.ansible.module_utils.facts.system.distribution.DistributionFiles.parse_distribution_file_Debian(self, name, data, path, collected_facts):
+--------
+bug_id: 4
+python_version: 3.6.9
+buggy: d91658ec0c8434c82c3ef98bfe9eb4e1027a43a3
+fixed: 18a66e291dad71128a32d662aa808213acefe0e9
+bug_api:
+    lib.ansible.playbook.collectionsearch.CollectionSearch._load_collections(self, attr, ds):
+--------
+bug_id: 5
+python_version: 3.6.9
+buggy: 2af76f16be8cf2239daaec4c2f31c3dcb4e3469e
+fixed: 3c3ffc09c203d1b2262f6a319cceadd727749761
+bug_api:
+    lib.ansible.module_utils.common.validation.check_required_arguments(argument_spec, module_parameters):
+    test.units.module_utils.common.validation.test_check_mutually_exclusive.test_check_mutually_exclusive_found(mutually_exclusive_terms):
+    test.units.module_utils.common.validation.test_check_mutually_exclusive.test_check_mutually_exclusive_no_params(mutually_exclusive_terms):
+--------
+bug_id: 6
+python_version: 3.6.9
+buggy: 90898132e456ee1993db99a1531379f1b98ee915
+fixed: 4881af2e7e0506ada0225fd764e874e20569d5b2
+bug_api:
+    lib.ansible.galaxy.collection.CollectionRequirement._meets_requirements(self, version, requirements, parent):
+    lib.ansible.galaxy.collection.CollectionRequirement.from_path(b_path, force, parent=None):
+    lib.ansible.galaxy.collection._get_collection_info(dep_map, existing_collections, collection, requirement, source, b_temp_path, apis, validate_certs, force, parent=None):
+--------
+bug_id: 7
+python_version: 3.6.9
+buggy: cd146b836e032df785ecd9eb711c6ef23c2228b8
+fixed: 4ec1437212b2fb3c313e44ed5a76b105f2151622
+bug_api:
+    lib.ansible.module_utils.network.eos.config.vlans.vlans.generate_commands(vlan_id, to_set, to_remove):
+--------
+bug_id: 8
+python_version: 3.6.9
+buggy: 81378b3e744cd0d13b33d18a4f8a38aeb8a6e97a
+fixed: fc7980af9a42676913b4054163570ee438b82e9c
+bug_api:
+    lib.ansible.plugins.shell.powershell.ShellModule.env_prefix(self, **kwargs):
+--------
+bug_id: 9
+python_version: 3.6.9
+buggy: 9276dd2007a73172ed99ab5a56cded4298d3cd2b
+fixed: 6f1bb37feb81acd99157f5ba0933fecd747015a2
+bug_api:
+    lib.ansible.modules.packaging.os.redhat_subscription.Rhsm.subscribe_by_pool_ids(self, pool_ids):
+--------
+bug_id: 10
+python_version: 3.6.9
+buggy: e368f788f71c338cd3f049d5d6bdc643a51c0514
+fixed: a4b59d021368285490f7cda50c11ac4f7a8030b5
+bug_api:
+    lib.ansible.modules.system.pamd.PamdRule(PamdLine):
+    lib.ansible.modules.system.pamd.PamdService.remove(self, rule_type, rule_control, rule_path):
+--------
+bug_id: 11
+python_version: 3.6.9
+buggy: da07b98b7a433493728ddb7ac7efbd20b8988776
+fixed: 52f3ce8a808f943561803bd664e695fed1841fe8
+bug_api:
+    lib.ansible.modules.network.ios.ios_banner.map_config_to_obj(module):
+    lib.ansible.modules.network.ios.ios_banner.map_obj_to_commands(updates, module):
+    lib.ansible.modules.network.ios.ios_banner.map_params_to_obj(module):
+--------
+bug_id: 12
+python_version: 3.6.9
+buggy: 05e2e1806162393d76542a75c2520c7d61c2d855
+fixed: 2fa8f9cfd80daf32c7d222190edf7cfc7234582a
+bug_api:
+    lib.ansible.plugins.lookup.env.LookupModule.run(self, terms, variables, **kwargs):
+--------
+bug_id: 13
+python_version: 3.6.9
+buggy: 41472ee3878be215af8b933b2b04b4a72b9165ca
+fixed: 694ef5660d45fcb97c9beea5b2750f6eadcf5e93
+bug_api:
+    lib.ansible.cli.galaxy.GalaxyCLI.execute_install(self):
+    lib.ansible.galaxy.collection._get_collection_info(dep_map, existing_collections, collection, requirement, source, b_temp_path, apis, validate_certs, force, parent=None):
+--------
+bug_id: 14
+python_version: 3.6.9
+buggy: a1ab093ddbd32f1002cbf6d6f184c7d0041d890d
+fixed: 7acae62fa849481b2a5e2e2d56961c5e1dcea96c
+bug_api:
+    lib.ansible.galaxy.api.GalaxyAPI.fetch_role_related(self, related, role_id):
+--------
+bug_id: 15
+python_version: 3.6.9
+buggy: b1e8a6c1cbd2a668b462995487b819ef7dd8ba4b
+fixed: 68de182555b185737353e780882159a3d213908c
+bug_api:
+    lib.ansible.modules.network.eos.eos_eapi.map_obj_to_commands(updates, module, warnings):
+--------
+bug_id: 16
+python_version: 3.6.9
+buggy: 2a9964ede8b2b77a62a005f6f5abc964b2819b0e
+fixed: 93d9d640380252084855885ad27873b4377898ec
+bug_api:
+    lib.ansible.module_utils.facts.hardware.linux.LinuxHardware.get_cpu_facts(self, collected_facts=None):
+--------
+bug_id: 17
+python_version: 3.6.9
+buggy: 9cb47832d15c61884b30d70f9d4e0f816b064b05
+fixed: b38cb37728df76e0529243bdce694b18ca0e1163
+bug_api:
+    lib.ansible.module_utils.facts.hardware.linux.LinuxHardware(Hardware):
+    lib.ansible.module_utils.facts.hardware.linux.LinuxHardware._mtab_entries(self):
+    lib.ansible.module_utils.facts.hardware.linux.LinuxHardware.get_mount_facts(self):
+--------
+bug_id: 18
+python_version: 3.6.9
+buggy: bb1256ca9aa4c22225dbeef0ef23a20fa9388b2f
+fixed: 056aac1e3012d0e65991b73f2478b844b7cbdfc8
+bug_api:
+    lib.ansible.cli.galaxy.GalaxyCLI.execute_init(self):
+    lib.ansible.cli.galaxy.GalaxyCLI.init_parser(self):

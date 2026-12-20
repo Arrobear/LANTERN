@@ -1,0 +1,2 @@
+diff --git a/pandas/core/nanops.py b/pandas/core/nanops.py
+diff --git a/pandas/core/series.py b/pandas/core/series.py

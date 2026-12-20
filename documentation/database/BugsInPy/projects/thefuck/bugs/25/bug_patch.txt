@@ -1,0 +1,1 @@
+diff --git a/thefuck/rules/mkdir_p.py b/thefuck/rules/mkdir_p.py

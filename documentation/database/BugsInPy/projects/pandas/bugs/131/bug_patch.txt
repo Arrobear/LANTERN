@@ -1,0 +1,1 @@
+diff --git a/pandas/core/indexes/accessors.py b/pandas/core/indexes/accessors.py

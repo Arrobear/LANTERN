@@ -1,0 +1,1 @@
+diff --git a/httpie/cli.py b/httpie/cli.py

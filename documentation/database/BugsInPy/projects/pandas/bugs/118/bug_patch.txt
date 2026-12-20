@@ -1,0 +1,1 @@
+diff --git a/pandas/core/reshape/melt.py b/pandas/core/reshape/melt.py

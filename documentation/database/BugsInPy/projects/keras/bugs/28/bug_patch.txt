@@ -1,0 +1,1 @@
+diff --git a/keras/preprocessing/sequence.py b/keras/preprocessing/sequence.py

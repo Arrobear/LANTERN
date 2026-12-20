@@ -1,0 +1,4 @@
+diff --git a/youtube_dl/extractor/clipsyndicate.py b/youtube_dl/extractor/clipsyndicate.py
+diff --git a/youtube_dl/extractor/metacritic.py b/youtube_dl/extractor/metacritic.py
+diff --git a/youtube_dl/extractor/mtv.py b/youtube_dl/extractor/mtv.py
+diff --git a/youtube_dl/utils.py b/youtube_dl/utils.py

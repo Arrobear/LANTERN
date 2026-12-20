@@ -1,0 +1,1 @@
+diff --git a/youtube_dl/jsinterp.py b/youtube_dl/jsinterp.py

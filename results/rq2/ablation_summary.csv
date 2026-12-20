@@ -1,0 +1,5 @@
+variant,model,completed_tasks,coverage_tasks,tp,fp,fn,recall_percent,precision_percent,f1_percent,covered_lines,total_lines,covered_branches,total_branches,coverage_method
+lantern,gpt-5.5,57,57,56,0,1,98.2456,100.0,99.115,1587,2100,571,913,saved-target-invocation-trace-proxy
+without_doc_constraints,gpt-5.6,57,56,25,0,32,43.8596,100.0,60.9756,1328,1744,493,743,saved-target-invocation-trace-proxy
+without_code,gpt-5.6,57,50,11,2,46,19.2982,84.6154,31.4286,848,1698,288,737,saved-target-invocation-trace-proxy
+independent_regeneration,gpt-5.6,57,52,49,0,8,85.9649,100.0,92.4528,1135,1623,416,705,saved-target-invocation-trace-proxy

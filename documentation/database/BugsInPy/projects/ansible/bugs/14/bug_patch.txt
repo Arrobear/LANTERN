@@ -1,0 +1,1 @@
+diff --git a/lib/ansible/galaxy/api.py b/lib/ansible/galaxy/api.py

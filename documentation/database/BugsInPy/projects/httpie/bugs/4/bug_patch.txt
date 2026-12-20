@@ -1,0 +1,1 @@
+diff --git a/httpie/models.py b/httpie/models.py

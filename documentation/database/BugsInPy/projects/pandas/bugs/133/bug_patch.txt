@@ -1,0 +1,1 @@
+diff --git a/pandas/core/generic.py b/pandas/core/generic.py

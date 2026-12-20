@@ -1,0 +1,2 @@
+diff --git a/httpie/client.py b/httpie/client.py
+diff --git a/httpie/core.py b/httpie/core.py

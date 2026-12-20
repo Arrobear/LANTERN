@@ -1,0 +1,1 @@
+diff --git a/pandas/core/computation/expressions.py b/pandas/core/computation/expressions.py

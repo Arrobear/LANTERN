@@ -1,0 +1,1 @@
+diff --git a/pandas/core/frame.py b/pandas/core/frame.py

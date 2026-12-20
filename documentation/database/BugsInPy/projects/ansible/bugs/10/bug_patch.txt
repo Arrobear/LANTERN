@@ -1,0 +1,1 @@
+diff --git a/lib/ansible/modules/system/pamd.py b/lib/ansible/modules/system/pamd.py

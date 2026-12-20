@@ -1,0 +1,1 @@
+diff --git a/fastapi/dependencies/utils.py b/fastapi/dependencies/utils.py

@@ -1,0 +1,1 @@
+diff --git a/keras/engine/sequential.py b/keras/engine/sequential.py

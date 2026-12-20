@@ -1,0 +1,5 @@
+diff --git a/keras/backend/cntk_backend.py b/keras/backend/cntk_backend.py
+diff --git a/keras/backend/tensorflow_backend.py b/keras/backend/tensorflow_backend.py
+diff --git a/keras/backend/theano_backend.py b/keras/backend/theano_backend.py
+diff --git a/keras/layers/convolutional.py b/keras/layers/convolutional.py
+diff --git a/keras/utils/conv_utils.py b/keras/utils/conv_utils.py

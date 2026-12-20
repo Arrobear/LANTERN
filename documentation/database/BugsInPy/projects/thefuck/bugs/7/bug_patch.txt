@@ -1,0 +1,1 @@
+diff --git a/thefuck/rules/php_s.py b/thefuck/rules/php_s.py

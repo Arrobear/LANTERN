@@ -1,0 +1,1 @@
+diff --git a/scrapy/crawler.py b/scrapy/crawler.py

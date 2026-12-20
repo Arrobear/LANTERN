@@ -1,0 +1,4 @@
+diff --git a/keras/backend/tensorflow_backend.py b/keras/backend/tensorflow_backend.py
+diff --git a/keras/backend/theano_backend.py b/keras/backend/theano_backend.py
+diff --git a/keras/initializers.py b/keras/initializers.py
+diff --git a/tests/keras/backend/backend_test.py b/tests/keras/backend/backend_test.py

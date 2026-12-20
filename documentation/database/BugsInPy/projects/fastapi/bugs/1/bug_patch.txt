@@ -1,0 +1,5 @@
+diff --git a/fastapi/applications.py b/fastapi/applications.py
+diff --git a/fastapi/encoders.py b/fastapi/encoders.py
+diff --git a/fastapi/openapi/utils.py b/fastapi/openapi/utils.py
+diff --git a/fastapi/routing.py b/fastapi/routing.py
+diff --git a/tests/test_skip_defaults.py b/tests/test_skip_defaults.py

@@ -1,0 +1,1 @@
+diff --git a/luigi/contrib/hadoop_jar.py b/luigi/contrib/hadoop_jar.py

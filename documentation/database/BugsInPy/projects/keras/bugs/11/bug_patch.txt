@@ -1,0 +1,5 @@
+diff --git a/keras/engine/training_generator.py b/keras/engine/training_generator.py
+diff --git a/keras/engine/training_utils.py b/keras/engine/training_utils.py
+diff --git a/keras/utils/data_utils.py b/keras/utils/data_utils.py
+diff --git a/tests/keras/utils/data_utils_test.py b/tests/keras/utils/data_utils_test.py
+diff --git a/tests/test_multiprocessing.py b/tests/test_multiprocessing.py

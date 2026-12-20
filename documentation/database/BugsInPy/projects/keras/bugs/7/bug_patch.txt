@@ -1,0 +1,1 @@
+diff --git a/keras/wrappers/scikit_learn.py b/keras/wrappers/scikit_learn.py

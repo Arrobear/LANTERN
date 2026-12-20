@@ -1,0 +1,1 @@
+diff --git a/luigi/contrib/redshift.py b/luigi/contrib/redshift.py

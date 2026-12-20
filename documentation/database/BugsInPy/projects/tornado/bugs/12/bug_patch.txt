@@ -1,0 +1,1 @@
+diff --git a/tornado/auth.py b/tornado/auth.py

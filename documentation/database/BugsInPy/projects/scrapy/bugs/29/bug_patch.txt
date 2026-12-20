@@ -1,0 +1,1 @@
+diff --git a/scrapy/utils/request.py b/scrapy/utils/request.py

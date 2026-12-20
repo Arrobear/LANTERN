@@ -1,0 +1,3 @@
+diff --git a/pandas/core/indexes/base.py b/pandas/core/indexes/base.py
+diff --git a/pandas/core/series.py b/pandas/core/series.py
+diff --git a/pandas/tests/indexing/test_scalar.py b/pandas/tests/indexing/test_scalar.py

@@ -1,0 +1,2 @@
+diff --git a/tqdm/std.py b/tqdm/std.py
+diff --git a/tqdm/utils.py b/tqdm/utils.py

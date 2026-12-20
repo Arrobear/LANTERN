@@ -1,0 +1,1 @@
+diff --git a/pandas/core/window/rolling.py b/pandas/core/window/rolling.py

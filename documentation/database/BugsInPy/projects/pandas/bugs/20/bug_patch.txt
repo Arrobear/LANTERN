@@ -1,0 +1,1 @@
+diff --git a/pandas/tseries/offsets.py b/pandas/tseries/offsets.py

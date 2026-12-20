@@ -1,0 +1,1 @@
+diff --git a/httpie/downloads.py b/httpie/downloads.py

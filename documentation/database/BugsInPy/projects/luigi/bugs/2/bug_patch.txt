@@ -1,0 +1,1 @@
+diff --git a/luigi/contrib/beam_dataflow.py b/luigi/contrib/beam_dataflow.py

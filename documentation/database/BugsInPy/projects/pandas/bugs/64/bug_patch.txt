@@ -1,0 +1,1 @@
+diff --git a/pandas/io/formats/excel.py b/pandas/io/formats/excel.py

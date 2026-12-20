@@ -1,0 +1,2 @@
+diff --git a/black.py b/black.py
+diff --git a/tests/data/python2_unicode_literals.py b/tests/data/python2_unicode_literals.py

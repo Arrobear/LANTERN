@@ -1,0 +1,1 @@
+diff --git a/pandas/core/arrays/string_.py b/pandas/core/arrays/string_.py

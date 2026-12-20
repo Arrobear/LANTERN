@@ -1,0 +1,2 @@
+diff --git a/keras/engine/training.py b/keras/engine/training.py
+diff --git a/keras/models.py b/keras/models.py

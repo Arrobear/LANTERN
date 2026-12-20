@@ -1,0 +1,1 @@
+diff --git a/scrapy/exporters.py b/scrapy/exporters.py

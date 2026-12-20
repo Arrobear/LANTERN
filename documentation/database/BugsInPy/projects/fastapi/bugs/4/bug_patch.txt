@@ -1,0 +1,1 @@
+diff --git a/fastapi/openapi/utils.py b/fastapi/openapi/utils.py

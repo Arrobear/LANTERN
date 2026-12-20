@@ -1,0 +1,2 @@
+diff --git a/examples/information_extraction/entity_relations.py b/examples/information_extraction/entity_relations.py
+diff --git a/spacy/util.py b/spacy/util.py

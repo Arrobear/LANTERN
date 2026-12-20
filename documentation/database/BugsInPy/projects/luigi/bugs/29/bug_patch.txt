@@ -1,0 +1,2 @@
+diff --git a/luigi/task_register.py b/luigi/task_register.py
+diff --git a/test/cmdline_test.py b/test/cmdline_test.py

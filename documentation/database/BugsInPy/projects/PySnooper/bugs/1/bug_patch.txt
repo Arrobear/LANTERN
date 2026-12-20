@@ -1,0 +1,3 @@
+diff --git a/pysnooper/pycompat.py b/pysnooper/pycompat.py
+diff --git a/pysnooper/tracer.py b/pysnooper/tracer.py
+diff --git a/tests/utils.py b/tests/utils.py

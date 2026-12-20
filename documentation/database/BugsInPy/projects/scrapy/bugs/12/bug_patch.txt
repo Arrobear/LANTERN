@@ -1,0 +1,1 @@
+diff --git a/scrapy/selector/unified.py b/scrapy/selector/unified.py

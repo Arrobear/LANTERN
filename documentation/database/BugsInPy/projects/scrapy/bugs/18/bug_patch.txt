@@ -1,0 +1,1 @@
+diff --git a/scrapy/responsetypes.py b/scrapy/responsetypes.py

@@ -1,0 +1,1 @@
+diff --git a/pysnooper/tracer.py b/pysnooper/tracer.py

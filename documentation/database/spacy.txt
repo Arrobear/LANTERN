@@ -1,0 +1,70 @@
+bug_id: 1
+python_version: 3.7.7
+buggy: 9ce059dd067ecc3f097d04023e3cfa0d70d35bb8
+fixed: a987e9e45d4084f30964a4cec9914ae6ed25a73c
+bug_api:
+    spacy.errors.add_codes(err_cls):
+--------
+bug_id: 2
+python_version: 3.7.7
+buggy: efec28ce70a0ff69471cc379867deebe7eb881e0
+fixed: cfdaf99b8029d6762730c5d5bd2b6f6c173c1241
+bug_api:
+    spacy.util.load_model_from_path(model_path, meta=False, **overrides):
+--------
+bug_id: 3
+python_version: 3.7.7
+buggy: dac70f29eb3b1f21ae9e2c6346666bf6a46307b6
+fixed: 663333c3b2bad90915d1a48a626ca1275b7ef077
+bug_api:
+    bin.wiki_entity_linking.wikipedia_processor._process_wp_text(article_title, article_text, wp_to_id):
+--------
+bug_id: 4
+python_version: 3.8.3
+buggy: abd5c06374eab5db0cf897b73543b1f3eb007e12
+fixed: 9fa9d7f2cb52ce6a70c264d4e57c7f190d7686bf
+bug_api:
+    spacy.cli.converters.conllu2json.read_conllx(input_data, use_morphology=False, n=0):
+--------
+bug_id: 5
+python_version: 3.7.7
+buggy: bdfb696677a7591ced018e7597c00929e97c6837
+fixed: 3bd15055ce74b04dcaf3b9abe2adeb01fb595776
+bug_api:
+    spacy.language.Language.evaluate( self, docs_golds, verbose=False, batch_size=256, scorer=None, component_cfg=None ):
+--------
+bug_id: 6
+python_version: 3.7.7
+buggy: 6b874ef09611ac32ad038203423d44087cbeb3ae
+fixed: afe4a428f78abe45d6104d74ef42a066570fa43d
+bug_api:
+    spacy.language.Language.remove_pipe(self, name):
+--------
+bug_id: 7
+python_version: 3.7.7
+buggy: da6e0de34f4947fdebc839df3969c641014cfa97
+fixed: 6f54e59fe7ccb3bacce896ed33d36b39f11cbfaf
+bug_api:
+    examples.information_extraction.entity_relations.filter_spans(spans):
+    spacy.util.filter_spans(spans):
+--------
+bug_id: 8
+python_version: 3.7.7
+buggy: fa95c030a511337935d1a2e930cb954c7a4cd376
+fixed: 5efae495f18f37316bd641a05ca26e62cb78e242
+bug_api:
+    spacy.errors.Errors(object):
+--------
+bug_id: 9
+python_version: 3.7.7
+buggy: bc7e7db208d351fae2982afbcdff7633f9636779
+fixed: 3297a19545027c8d8550b1ae793ce290567eff32
+bug_api:
+    spacy.errors.Warnings(object):
+--------
+bug_id: 10
+python_version: 3.7.7
+buggy: 38de08c7a99d5d8c490223126071afe7dd4f4b67
+fixed: 52904b72700a3f301a26563d3f94493bad96a446
+bug_api:
+    spacy.errors.Errors(object):

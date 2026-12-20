@@ -1,0 +1,1 @@
+diff --git a/pandas/core/internals/managers.py b/pandas/core/internals/managers.py

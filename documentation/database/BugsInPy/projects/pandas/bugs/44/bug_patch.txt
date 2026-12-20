@@ -1,0 +1,5 @@
+diff --git a/pandas/core/indexes/base.py b/pandas/core/indexes/base.py
+diff --git a/pandas/core/indexes/datetimelike.py b/pandas/core/indexes/datetimelike.py
+diff --git a/pandas/core/indexes/datetimes.py b/pandas/core/indexes/datetimes.py
+diff --git a/pandas/core/indexes/period.py b/pandas/core/indexes/period.py
+diff --git a/pandas/core/indexes/timedeltas.py b/pandas/core/indexes/timedeltas.py

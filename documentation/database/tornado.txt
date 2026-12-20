@@ -1,0 +1,118 @@
+bug_id: 1
+python_version: 3.7.0
+buggy: 6a5a0bfa370b6c0d3dbbf9589a560a98202d2baa
+fixed: 4677c54cc18bbfbdf0f4dadf11610fab6203fd63
+bug_api:
+    tornado.websocket.WebSocketHandler.set_nodelay(self, value: bool) -> None
+    tornado.websocket.WebSocketProtocol._receive_frame_loop(self) -> None
+    tornado.websocket.WebSocketProtocol13.periodic_ping(self) -> None
+--------
+bug_id: 2
+python_version: 3.7.0
+buggy: 2ca8821d006f6693f920a4b183a3a7c985a5c8ad
+fixed: 4f486a4aec746e9d66441600ee3b0743228b061c
+bug_api:
+    tornado.http1connection.HTTP1Connection.write_headers( self, start_line: Union[httputil.RequestStartLine, httputil.ResponseStartLine], headers: httputil.HTTPHeaders, chunk: bytes = None, ) -> "Future[None]"
+--------
+bug_id: 3
+python_version: 3.7.0
+buggy: 940fd87fe9145d1154c8457221f86d56ea063c65
+fixed: aa622e724f80e0f7fcee369f75d69d1db13d72f2
+bug_api:
+    tornado.httpclient.AsyncHTTPClient.close(self) -> None
+--------
+bug_id: 4
+python_version: 3.7.0
+buggy: a8420fc681c5423d072978f00eab4d0645057d16
+fixed: db529031a1e1a6e951826aba0b7d0b18f05cd4c7
+bug_api:
+    tornado.web.StaticFileHandler.get(self, path: str, include_body: bool = True) -> None
+--------
+bug_id: 5
+python_version: 3.7.0
+buggy: 2d4053daa56c609d642b214399e046671d4a593e
+fixed: 886643965b5cb782503d8d7b374b7a794ec2077b
+bug_api:
+    tornado.ioloop.PeriodicCallback._schedule_next(self):
+--------
+bug_id: 6
+python_version: 3.7.0
+buggy: fb74e4816ccfa7fc6a7abd8c8aab1f415cfc1b13
+fixed: 2905ee4fb3c283d40b10f609359e189c83a0dc06
+bug_api:
+    tornado.ioloop.IOLoop(Configurable):
+    tornado.platform.asyncio.BaseAsyncIOLoop.close(self, all_fds=False):
+    tornado.platform.asyncio.BaseAsyncIOLoop.initialize(self, asyncio_loop, **kwargs):
+--------
+bug_id: 7
+python_version: 3.7.0
+buggy: fa3409179588536f2f743d16e537f6f9827fa92f
+fixed: a3b44cd701e0e82693363701bc0346b0125d2362
+bug_api:
+    tornado.ioloop.IOLoop.run_in_executor(self, executor, func, *args):
+--------
+bug_id: 8
+python_version: 3.7.0
+buggy: 34c43f4775971ab9b2b8ed43356f218add6387b2
+fixed: 5d4a9ab26372efd255bbb29fde55c41395ed17b1
+bug_api:
+    tornado.websocket.WebSocketProtocol13.accept_connection(self):
+--------
+bug_id: 9
+python_version: 3.7.0
+buggy: c9d2a3fa573987629ad576e991c2f3b65f4daab4
+fixed: 86cc31f52992fb9d11f92de6fd5496842fea2265
+bug_api:
+    tornado.httputil.url_concat(url, args):
+--------
+bug_id: 10
+python_version: 3.7.0
+buggy: ecd8968c5135b810cd607b5902dda2cd32122b39
+fixed: 5931d913b4ea250891a0b582f1f8b2901b868c79
+bug_api:
+    tornado.web.RequestHandler.finish(self, chunk=None):
+    tornado.websocket.WebSocketHandler.on_connection_close(self):
+--------
+bug_id: 11
+python_version: 3.7.0
+buggy: 79ef301eb05cac82c075198e502d94dad296f6aa
+fixed: 1131c9b50a6a4c0868d0d6fa5e0be077cf8fd1ca
+bug_api:
+    tornado.http1connection.HTTP1Connection._read_body(self, code, headers, delegate):
+--------
+bug_id: 12
+python_version: 3.7.0
+buggy: 4ee9ba94de11aaa4f932560fa2b3d8ceb8c61d2a
+fixed: 301f52b532c071a0d2fec1eb7c23f2714bb38567
+bug_api:
+    tornado.auth.FacebookGraphMixin._on_access_token(self, redirect_uri, client_id, client_secret, future, fields, response):
+    tornado.auth.FacebookGraphMixin.facebook_request(self, path, callback, access_token=None, post_args=None, **args):
+--------
+bug_id: 13
+python_version: 3.7.0
+buggy: d7d9c467cda38f4c9352172ba7411edc29a85196
+fixed: 34903f9e1a99441b2729bbe6f1d65d46cf352ea7
+bug_api:
+    tornado.http1connection.HTTP1Connection._can_keep_alive(self, start_line, headers):
+--------
+bug_id: 14
+python_version: 3.7.0
+buggy: 81ee310adcd905fbdf7c98d9fb6ef0c5a46026c2
+fixed: 1d02ed606f1c52636462633d009bdcbaac644331
+bug_api:
+    tornado.ioloop.IOLoop.initialize(self, make_current=None):
+--------
+bug_id: 15
+python_version: 3.7.0
+buggy: fdfaf3dffa49479c7461050eacca07bc5ee8d207
+fixed: ecb3ea7543cc942659faf3d2144853018afa6139
+bug_api:
+    tornado.web.StaticFileHandler.validate_absolute_path(self, root, absolute_path):
+--------
+bug_id: 16
+python_version: 3.7.0
+buggy: b450ff270df0395ee80f4ee5896a92bfe7f9b6ae
+fixed: d1676810ef5972c4defb0a710a1d8f8a0018983b
+bug_api:
+    tornado.gen.WaitIterator.__init__(self, *args, **kwargs):
+    tornado.gen.WaitIterator.next(self):

@@ -1,0 +1,1 @@
+diff --git a/luigi/contrib/hdfs/clients.py b/luigi/contrib/hdfs/clients.py

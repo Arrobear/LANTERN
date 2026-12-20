@@ -1,0 +1,1 @@
+diff --git a/scrapy/http/cookies.py b/scrapy/http/cookies.py

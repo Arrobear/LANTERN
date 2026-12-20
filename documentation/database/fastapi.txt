@@ -1,0 +1,143 @@
+bug_id: 1
+python_version: 3.8.3
+buggy: 766157bfb4e7dfccba09ab398e8ec444d14e947c
+fixed: 3397d4d69a9c2d64c1219fcbf291ea5697a4abb8
+bug_api:
+    fastapi.applications.FastAPI.add_api_route( self, path: str, endpoint: Callable, *, response_model: Type[Any] = None, status_code: int = 200, tags: List[str] = None, dependencies: Sequence[Depends] = None, summary: str = None, description: str = None, response_description: str = "Successful Response", responses: Dict[Union[int, str], Dict[str, Any]] = None, deprecated: bool = None, methods: List[str] = None, operation_id: str = None, response_model_include: Union[SetIntStr, DictIntStrAny] = None, response_model_exclude: Union[SetIntStr, DictIntStrAny] = set(), response_model_by_alias: bool = True, response_model_skip_defaults: bool = None, response_model_exclude_unset: bool = False, include_in_schema: bool = True, response_class: Type[Response] = None, name: str = None, ) -> None
+    fastapi.applications.FastAPI.api_route( self, path: str, *, response_model: Type[Any] = None, status_code: int = 200, tags: List[str] = None, dependencies: Sequence[Depends] = None, summary: str = None, description: str = None, response_description: str = "Successful Response", responses: Dict[Union[int, str], Dict[str, Any]] = None, deprecated: bool = None, methods: List[str] = None, operation_id: str = None, response_model_include: Union[SetIntStr, DictIntStrAny] = None, response_model_exclude: Union[SetIntStr, DictIntStrAny] = set(), response_model_by_alias: bool = True, response_model_skip_defaults: bool = None, response_model_exclude_unset: bool = False, include_in_schema: bool = True, response_class: Type[Response] = None, name: str = None, ) -> Callable
+    fastapi.applications.FastAPI.api_route.decorator(func: Callable) -> Callable
+    fastapi.applications.FastAPI.delete( self, path: str, *, response_model: Type[Any] = None, status_code: int = 200, tags: List[str] = None, dependencies: Sequence[Depends] = None, summary: str = None, description: str = None, response_description: str = "Successful Response", responses: Dict[Union[int, str], Dict[str, Any]] = None, deprecated: bool = None, operation_id: str = None, response_model_include: Union[SetIntStr, DictIntStrAny] = None, response_model_exclude: Union[SetIntStr, DictIntStrAny] = set(), response_model_by_alias: bool = True, response_model_skip_defaults: bool = None, response_model_exclude_unset: bool = False, include_in_schema: bool = True, response_class: Type[Response] = None, name: str = None, callbacks: List[routing.APIRoute] = None, ) -> Callable
+    fastapi.applications.FastAPI.get( self, path: str, *, response_model: Type[Any] = None, status_code: int = 200, tags: List[str] = None, dependencies: Sequence[Depends] = None, summary: str = None, description: str = None, response_description: str = "Successful Response", responses: Dict[Union[int, str], Dict[str, Any]] = None, deprecated: bool = None, operation_id: str = None, response_model_include: Union[SetIntStr, DictIntStrAny] = None, response_model_exclude: Union[SetIntStr, DictIntStrAny] = set(), response_model_by_alias: bool = True, response_model_skip_defaults: bool = None, response_model_exclude_unset: bool = False, include_in_schema: bool = True, response_class: Type[Response] = None, name: str = None, callbacks: List[routing.APIRoute] = None, ) -> Callable
+    fastapi.applications.FastAPI.head( self, path: str, *, response_model: Type[Any] = None, status_code: int = 200, tags: List[str] = None, dependencies: Sequence[Depends] = None, summary: str = None, description: str = None, response_description: str = "Successful Response", responses: Dict[Union[int, str], Dict[str, Any]] = None, deprecated: bool = None, operation_id: str = None, response_model_include: Union[SetIntStr, DictIntStrAny] = None, response_model_exclude: Union[SetIntStr, DictIntStrAny] = set(), response_model_by_alias: bool = True, response_model_skip_defaults: bool = None, response_model_exclude_unset: bool = False, include_in_schema: bool = True, response_class: Type[Response] = None, name: str = None, callbacks: List[routing.APIRoute] = None, ) -> Callable
+    fastapi.applications.FastAPI.options( self, path: str, *, response_model: Type[Any] = None, status_code: int = 200, tags: List[str] = None, dependencies: Sequence[Depends] = None, summary: str = None, description: str = None, response_description: str = "Successful Response", responses: Dict[Union[int, str], Dict[str, Any]] = None, deprecated: bool = None, operation_id: str = None, response_model_include: Union[SetIntStr, DictIntStrAny] = None, response_model_exclude: Union[SetIntStr, DictIntStrAny] = set(), response_model_by_alias: bool = True, response_model_skip_defaults: bool = None, response_model_exclude_unset: bool = False, include_in_schema: bool = True, response_class: Type[Response] = None, name: str = None, callbacks: List[routing.APIRoute] = None, ) -> Callable
+    fastapi.applications.FastAPI.patch( self, path: str, *, response_model: Type[Any] = None, status_code: int = 200, tags: List[str] = None, dependencies: Sequence[Depends] = None, summary: str = None, description: str = None, response_description: str = "Successful Response", responses: Dict[Union[int, str], Dict[str, Any]] = None, deprecated: bool = None, operation_id: str = None, response_model_include: Union[SetIntStr, DictIntStrAny] = None, response_model_exclude: Union[SetIntStr, DictIntStrAny] = set(), response_model_by_alias: bool = True, response_model_skip_defaults: bool = None, response_model_exclude_unset: bool = False, include_in_schema: bool = True, response_class: Type[Response] = None, name: str = None, callbacks: List[routing.APIRoute] = None, ) -> Callable
+    fastapi.applications.FastAPI.post( self, path: str, *, response_model: Type[Any] = None, status_code: int = 200, tags: List[str] = None, dependencies: Sequence[Depends] = None, summary: str = None, description: str = None, response_description: str = "Successful Response", responses: Dict[Union[int, str], Dict[str, Any]] = None, deprecated: bool = None, operation_id: str = None, response_model_include: Union[SetIntStr, DictIntStrAny] = None, response_model_exclude: Union[SetIntStr, DictIntStrAny] = set(), response_model_by_alias: bool = True, response_model_skip_defaults: bool = None, response_model_exclude_unset: bool = False, include_in_schema: bool = True, response_class: Type[Response] = None, name: str = None, callbacks: List[routing.APIRoute] = None, ) -> Callable
+    fastapi.applications.FastAPI.put( self, path: str, *, response_model: Type[Any] = None, status_code: int = 200, tags: List[str] = None, dependencies: Sequence[Depends] = None, summary: str = None, description: str = None, response_description: str = "Successful Response", responses: Dict[Union[int, str], Dict[str, Any]] = None, deprecated: bool = None, operation_id: str = None, response_model_include: Union[SetIntStr, DictIntStrAny] = None, response_model_exclude: Union[SetIntStr, DictIntStrAny] = set(), response_model_by_alias: bool = True, response_model_skip_defaults: bool = None, response_model_exclude_unset: bool = False, include_in_schema: bool = True, response_class: Type[Response] = None, name: str = None, callbacks: List[routing.APIRoute] = None, ) -> Callable
+    fastapi.applications.FastAPI.trace( self, path: str, *, response_model: Type[Any] = None, status_code: int = 200, tags: List[str] = None, dependencies: Sequence[Depends] = None, summary: str = None, description: str = None, response_description: str = "Successful Response", responses: Dict[Union[int, str], Dict[str, Any]] = None, deprecated: bool = None, operation_id: str = None, response_model_include: Union[SetIntStr, DictIntStrAny] = None, response_model_exclude: Union[SetIntStr, DictIntStrAny] = set(), response_model_by_alias: bool = True, response_model_skip_defaults: bool = None, response_model_exclude_unset: bool = False, include_in_schema: bool = True, response_class: Type[Response] = None, name: str = None, callbacks: List[routing.APIRoute] = None, ) -> Callable
+    fastapi.openapi.utils.get_openapi( *, title: str, version: str, openapi_version: str = "3.0.2", description: str = None, routes: Sequence[BaseRoute], openapi_prefix: str = "" ) -> Dict
+    fastapi.openapi.utils.get_openapi_security_definitions(flat_dependant: Dependant) -> Tuple[Dict, List]
+    fastapi.routing.APIRoute.get_route_handler(self) -> Callable
+    fastapi.routing.APIRouter.add_api_route( self, path: str, endpoint: Callable, *, response_model: Type[Any] = None, status_code: int = 200, tags: List[str] = None, dependencies: Sequence[params.Depends] = None, summary: str = None, description: str = None, response_description: str = "Successful Response", responses: Dict[Union[int, str], Dict[str, Any]] = None, deprecated: bool = None, methods: Optional[Union[Set[str], List[str]]] = None, operation_id: str = None, response_model_include: Union[SetIntStr, DictIntStrAny] = None, response_model_exclude: Union[SetIntStr, DictIntStrAny] = set(), response_model_by_alias: bool = True, response_model_skip_defaults: bool = None, response_model_exclude_unset: bool = False, include_in_schema: bool = True, response_class: Type[Response] = None, name: str = None, route_class_override: Optional[Type[APIRoute]] = None, callbacks: List[APIRoute] = None, ) -> None
+    fastapi.routing.APIRouter.api_route( self, path: str, *, response_model: Type[Any] = None, status_code: int = 200, tags: List[str] = None, dependencies: Sequence[params.Depends] = None, summary: str = None, description: str = None, response_description: str = "Successful Response", responses: Dict[Union[int, str], Dict[str, Any]] = None, deprecated: bool = None, methods: List[str] = None, operation_id: str = None, response_model_include: Union[SetIntStr, DictIntStrAny] = None, response_model_exclude: Union[SetIntStr, DictIntStrAny] = set(), response_model_by_alias: bool = True, response_model_skip_defaults: bool = None, response_model_exclude_unset: bool = False, include_in_schema: bool = True, response_class: Type[Response] = None, name: str = None, callbacks: List[APIRoute] = None, ) -> Callable
+    fastapi.routing.APIRouter.api_route.decorator(func: Callable) -> Callable
+    fastapi.routing.APIRouter.delete( self, path: str, *, response_model: Type[Any] = None, status_code: int = 200, tags: List[str] = None, dependencies: Sequence[params.Depends] = None, summary: str = None, description: str = None, response_description: str = "Successful Response", responses: Dict[Union[int, str], Dict[str, Any]] = None, deprecated: bool = None, operation_id: str = None, response_model_include: Union[SetIntStr, DictIntStrAny] = None, response_model_exclude: Union[SetIntStr, DictIntStrAny] = set(), response_model_by_alias: bool = True, response_model_skip_defaults: bool = None, response_model_exclude_unset: bool = False, include_in_schema: bool = True, response_class: Type[Response] = None, name: str = None, callbacks: List[APIRoute] = None, ) -> Callable
+    fastapi.routing.APIRouter.get( self, path: str, *, response_model: Type[Any] = None, status_code: int = 200, tags: List[str] = None, dependencies: Sequence[params.Depends] = None, summary: str = None, description: str = None, response_description: str = "Successful Response", responses: Dict[Union[int, str], Dict[str, Any]] = None, deprecated: bool = None, operation_id: str = None, response_model_include: Union[SetIntStr, DictIntStrAny] = None, response_model_exclude: Union[SetIntStr, DictIntStrAny] = set(), response_model_by_alias: bool = True, response_model_skip_defaults: bool = None, response_model_exclude_unset: bool = False, include_in_schema: bool = True, response_class: Type[Response] = None, name: str = None, callbacks: List[APIRoute] = None, ) -> Callable
+    fastapi.routing.APIRouter.head( self, path: str, *, response_model: Type[Any] = None, status_code: int = 200, tags: List[str] = None, dependencies: Sequence[params.Depends] = None, summary: str = None, description: str = None, response_description: str = "Successful Response", responses: Dict[Union[int, str], Dict[str, Any]] = None, deprecated: bool = None, operation_id: str = None, response_model_include: Union[SetIntStr, DictIntStrAny] = None, response_model_exclude: Union[SetIntStr, DictIntStrAny] = set(), response_model_by_alias: bool = True, response_model_skip_defaults: bool = None, response_model_exclude_unset: bool = False, include_in_schema: bool = True, response_class: Type[Response] = None, name: str = None, callbacks: List[APIRoute] = None, ) -> Callable
+    fastapi.routing.APIRouter.include_router( self, router: "APIRouter", *, prefix: str = "", tags: List[str] = None, dependencies: Sequence[params.Depends] = None, responses: Dict[Union[int, str], Dict[str, Any]] = None, default_response_class: Optional[Type[Response]] = None, ) -> None
+    fastapi.routing.APIRouter.options( self, path: str, *, response_model: Type[Any] = None, status_code: int = 200, tags: List[str] = None, dependencies: Sequence[params.Depends] = None, summary: str = None, description: str = None, response_description: str = "Successful Response", responses: Dict[Union[int, str], Dict[str, Any]] = None, deprecated: bool = None, operation_id: str = None, response_model_include: Union[SetIntStr, DictIntStrAny] = None, response_model_exclude: Union[SetIntStr, DictIntStrAny] = set(), response_model_by_alias: bool = True, response_model_skip_defaults: bool = None, response_model_exclude_unset: bool = False, include_in_schema: bool = True, response_class: Type[Response] = None, name: str = None, callbacks: List[APIRoute] = None, ) -> Callable
+    fastapi.routing.APIRouter.patch( self, path: str, *, response_model: Type[Any] = None, status_code: int = 200, tags: List[str] = None, dependencies: Sequence[params.Depends] = None, summary: str = None, description: str = None, response_description: str = "Successful Response", responses: Dict[Union[int, str], Dict[str, Any]] = None, deprecated: bool = None, operation_id: str = None, response_model_include: Union[SetIntStr, DictIntStrAny] = None, response_model_exclude: Union[SetIntStr, DictIntStrAny] = set(), response_model_by_alias: bool = True, response_model_skip_defaults: bool = None, response_model_exclude_unset: bool = False, include_in_schema: bool = True, response_class: Type[Response] = None, name: str = None, callbacks: List[APIRoute] = None, ) -> Callable
+    fastapi.routing.APIRouter.post( self, path: str, *, response_model: Type[Any] = None, status_code: int = 200, tags: List[str] = None, dependencies: Sequence[params.Depends] = None, summary: str = None, description: str = None, response_description: str = "Successful Response", responses: Dict[Union[int, str], Dict[str, Any]] = None, deprecated: bool = None, operation_id: str = None, response_model_include: Union[SetIntStr, DictIntStrAny] = None, response_model_exclude: Union[SetIntStr, DictIntStrAny] = set(), response_model_by_alias: bool = True, response_model_skip_defaults: bool = None, response_model_exclude_unset: bool = False, include_in_schema: bool = True, response_class: Type[Response] = None, name: str = None, callbacks: List[APIRoute] = None, ) -> Callable
+    fastapi.routing.APIRouter.put( self, path: str, *, response_model: Type[Any] = None, status_code: int = 200, tags: List[str] = None, dependencies: Sequence[params.Depends] = None, summary: str = None, description: str = None, response_description: str = "Successful Response", responses: Dict[Union[int, str], Dict[str, Any]] = None, deprecated: bool = None, operation_id: str = None, response_model_include: Union[SetIntStr, DictIntStrAny] = None, response_model_exclude: Union[SetIntStr, DictIntStrAny] = set(), response_model_by_alias: bool = True, response_model_skip_defaults: bool = None, response_model_exclude_unset: bool = False, include_in_schema: bool = True, response_class: Type[Response] = None, name: str = None, callbacks: List[APIRoute] = None, ) -> Callable
+    fastapi.routing.APIRouter.trace( self, path: str, *, response_model: Type[Any] = None, status_code: int = 200, tags: List[str] = None, dependencies: Sequence[params.Depends] = None, summary: str = None, description: str = None, response_description: str = "Successful Response", responses: Dict[Union[int, str], Dict[str, Any]] = None, deprecated: bool = None, operation_id: str = None, response_model_include: Union[SetIntStr, DictIntStrAny] = None, response_model_exclude: Union[SetIntStr, DictIntStrAny] = set(), response_model_by_alias: bool = True, response_model_skip_defaults: bool = None, response_model_exclude_unset: bool = False, include_in_schema: bool = True, response_class: Type[Response] = None, name: str = None, callbacks: List[APIRoute] = None, ) -> Callable
+    fastapi.routing._prepare_response_content( res: Any, *, by_alias: bool = True, exclude_unset: bool ) -> Any
+    fastapi.routing.get_request_handler( dependant: Dependant, body_field: ModelField = None, status_code: int = 200, response_class: Type[Response] = JSONResponse, response_field: ModelField = None, response_model_include: Union[SetIntStr, DictIntStrAny] = None, response_model_exclude: Union[SetIntStr, DictIntStrAny] = set(), response_model_by_alias: bool = True, response_model_exclude_unset: bool = False, dependency_overrides_provider: Any = None, ) -> Callable
+    fastapi.routing.get_request_handler.app(request: Request) -> Response
+    tests.test_skip_defaults.ModelSubclass(Model):
+--------
+bug_id: 2
+python_version: 3.8.3
+buggy: 210af1fd3dc0f612a08fa02a0cb3f5adb81e5bfb
+fixed: 02441ff0313d5b471b662293244c53e712f1243f
+bug_api:
+    fastapi.routing.APIRouter.add_api_websocket_route( self, path: str, endpoint: Callable, name: str = None ) -> None
+--------
+bug_id: 3
+python_version: 3.8.3
+buggy: 869c7389e22dc9ad659940fa271da76c4f3ba3b1
+fixed: aea04ee32ee1942e6e1a904527bb8da6ba76abd9
+bug_api:
+    fastapi.routing.serialize_response( *, field: ModelField = None, response_content: Any, include: Union[SetIntStr, DictIntStrAny] = None, exclude: Union[SetIntStr, DictIntStrAny] = set(), by_alias: bool = True, exclude_unset: bool = False, is_coroutine: bool = True, ) -> Any
+--------
+bug_id: 4
+python_version: 3.8.3
+buggy: 7ccd81f70653857bd8f3a15ee946aa3fb0edc2cb
+fixed: 74c4d1c1dbe6bfdb05d6e4fc767ffe062398f0a3
+bug_api:
+    fastapi.openapi.utils.get_openapi_path( *, route: routing.APIRoute, model_name_map: Dict[Type, str] ) -> Tuple[Dict, Dict, Dict]
+--------
+bug_id: 5
+python_version: 3.8.3
+buggy: 7cea84b74ca3106a7f861b774e9d215e5228728f
+fixed: 75a07f24bf01a31225ee687f3e2b3fc1981b67ab
+bug_api:
+    fastapi.utils.create_cloned_field(field: ModelField) -> ModelField
+--------
+bug_id: 6
+python_version: 3.8.3
+buggy: 5db99a27cf640864b4793807811848698c5ff4a2
+fixed: 874d24181e779ebc6e1c52afb7d6598f863fd6a8
+bug_api:
+    fastapi.dependencies.utils.request_body_to_args( required_params: List[ModelField], received_body: Optional[Union[Dict[str, Any], FormData]], ) -> Tuple[Dict[str, Any], List[ErrorWrapper]]
+--------
+bug_id: 7
+python_version: 3.8.3
+buggy: cc4c13e4ae3f65fc76c23962b316df4a60e0c7e0
+fixed: 19c77e35bdde33aeec1eb2cfa680f95016492b69
+bug_api:
+    fastapi.exception_handlers.request_validation_exception_handler( request: Request, exc: RequestValidationError ) -> JSONResponse
+--------
+bug_id: 8
+python_version: 3.8.3
+buggy: fdb6d43e103bcf7a7325d796e37c9435c9460e4c
+fixed: dd963511d699b463b416408a0ad705b3dda0d067
+bug_api:
+    fastapi.routing.APIRouter.add_api_route( self, path: str, endpoint: Callable, *, response_model: Type[Any] = None, status_code: int = 200, tags: List[str] = None, dependencies: Sequence[params.Depends] = None, summary: str = None, description: str = None, response_description: str = "Successful Response", responses: Dict[Union[int, str], Dict[str, Any]] = None, deprecated: bool = None, methods: Optional[Union[Set[str], List[str]]] = None, operation_id: str = None, response_model_include: Union[SetIntStr, DictIntStrAny] = None, response_model_exclude: Union[SetIntStr, DictIntStrAny] = set(), response_model_by_alias: bool = True, response_model_skip_defaults: bool = False, include_in_schema: bool = True, response_class: Type[Response] = None, name: str = None, ) -> None
+    fastapi.routing.APIRouter.include_router( self, router: "APIRouter", *, prefix: str = "", tags: List[str] = None, dependencies: Sequence[params.Depends] = None, responses: Dict[Union[int, str], Dict[str, Any]] = None, default_response_class: Optional[Type[Response]] = None, ) -> None
+--------
+bug_id: 9
+python_version: 3.8.3
+buggy: a7a92bc63768ccee3f3afc2b73b2c581928dfe75
+fixed: c5817912d2be25bb310bf9da517882f57bbe7bb5
+bug_api:
+    fastapi.dependencies.utils.get_body_field(*, dependant: Dependant, name: str) -> Optional[Field]
+--------
+bug_id: 10
+python_version: 3.8.3
+buggy: b77a43bcac3ec8e7edbe82543e777c60ae85c178
+fixed: 38495fffa560fa57a8f0e6437d8e43c36c8e5612
+bug_api:
+    fastapi.routing.serialize_response( *, field: Field = None, response: Response, include: Set[str] = None, exclude: Set[str] = set(), by_alias: bool = True, skip_defaults: bool = False, ) -> Any
+--------
+bug_id: 11
+python_version: 3.8.3
+buggy: bf229ad5d830eb5320f966d51a55e590e8d57008
+fixed: 06eb4219345a77d23484528c9d164eb8d2097fec
+bug_api:
+    fastapi.dependencies.utils.is_scalar_field(field: Field) -> bool
+--------
+bug_id: 12
+python_version: 3.8.3
+buggy: d61f5e4b555b123bf222503fc0e076cbae6a7ebc
+fixed: d262f6e9296993e528e2327f0a73f7bf5514e7c6
+bug_api:
+    fastapi.security.http.HTTPBearer.__call__( self, request: Request ) -> Optional[HTTPAuthorizationCredentials]
+--------
+bug_id: 13
+python_version: 3.8.3
+buggy: 6f7f9268f6b03f42831dcfeaa5c15ba9813333ec
+fixed: c8df3ae57c57e119d115dd3c1f44efa78de1022a
+bug_api:
+    fastapi.routing.APIRouter.include_router( self, router: "APIRouter", *, prefix: str = "", tags: List[str] = None, responses: Dict[Union[int, str], Dict[str, Any]] = None, ) -> None
+--------
+bug_id: 14
+python_version: 3.8.3
+buggy: 2ddb804940bbcad4ed730b2a910c8fd3c1167127
+fixed: b7d184363fad5f6b55d15ec3a3a844aa81092bbd
+bug_api:
+    fastapi.openapi.models.Operation(BaseModel):
+    fastapi.openapi.models.Schema(SchemaBase):
+    fastapi.openapi.models.SchemaBase(BaseModel):
+--------
+bug_id: 15
+python_version: 3.8.3
+buggy: b16ca54c30644667ab9f65a712704850666a039c
+fixed: 6d77e2ac5f2cadc63424f2d85d8d8cded2975922
+bug_api:
+    fastapi.routing.APIRouter.include_router( self, router: "APIRouter", *, prefix: str = "", tags: List[str] = None ) -> None
+--------
+bug_id: 16
+python_version: 3.8.3
+buggy: 92c825be6a7362099400c9c3fe8b01ea13add3dc
+fixed: 9745a5d1ae86a7fefacf79bdde8e5dd2d59fa2f4
+bug_api:
+    fastapi.encoders.jsonable_encoder( obj: Any, include: Set[str] = None, exclude: Set[str] = set(), by_alias: bool = False, include_none: bool = True, custom_encoder: dict = {}, ) -> Any

@@ -1,0 +1,1 @@
+diff --git a/tqdm/_tqdm.py b/tqdm/_tqdm.py

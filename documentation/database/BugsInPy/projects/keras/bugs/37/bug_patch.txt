@@ -1,0 +1,2 @@
+diff --git a/keras/layers/recurrent.py b/keras/layers/recurrent.py
+diff --git a/keras/layers/wrappers.py b/keras/layers/wrappers.py

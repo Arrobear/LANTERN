@@ -1,0 +1,2 @@
+diff --git a/pandas/core/groupby/generic.py b/pandas/core/groupby/generic.py
+diff --git a/pandas/core/groupby/groupby.py b/pandas/core/groupby/groupby.py

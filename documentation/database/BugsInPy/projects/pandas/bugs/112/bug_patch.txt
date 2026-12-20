@@ -1,0 +1,2 @@
+diff --git a/pandas/core/indexes/interval.py b/pandas/core/indexes/interval.py
+diff --git a/pandas/tests/indexes/interval/test_indexing.py b/pandas/tests/indexes/interval/test_indexing.py

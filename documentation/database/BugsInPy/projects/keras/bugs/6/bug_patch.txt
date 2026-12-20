@@ -1,0 +1,1 @@
+diff --git a/keras/engine/training_utils.py b/keras/engine/training_utils.py

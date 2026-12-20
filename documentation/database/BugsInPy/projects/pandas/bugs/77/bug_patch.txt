@@ -1,0 +1,1 @@
+diff --git a/pandas/core/ops/array_ops.py b/pandas/core/ops/array_ops.py

@@ -1,0 +1,1 @@
+diff --git a/thefuck/types.py b/thefuck/types.py

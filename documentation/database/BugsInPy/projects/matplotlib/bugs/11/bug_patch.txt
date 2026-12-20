@@ -1,0 +1,1 @@
+diff --git a/lib/matplotlib/text.py b/lib/matplotlib/text.py

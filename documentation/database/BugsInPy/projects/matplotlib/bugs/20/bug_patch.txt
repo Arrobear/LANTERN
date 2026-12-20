@@ -1,0 +1,2 @@
+diff --git a/lib/matplotlib/_constrained_layout.py b/lib/matplotlib/_constrained_layout.py
+diff --git a/lib/matplotlib/backend_bases.py b/lib/matplotlib/backend_bases.py

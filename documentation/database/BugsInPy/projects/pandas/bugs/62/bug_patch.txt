@@ -1,0 +1,2 @@
+diff --git a/pandas/core/internals/blocks.py b/pandas/core/internals/blocks.py
+diff --git a/pandas/io/stata.py b/pandas/io/stata.py

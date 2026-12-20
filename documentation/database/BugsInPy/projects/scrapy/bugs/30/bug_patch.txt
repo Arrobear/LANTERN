@@ -1,0 +1,3 @@
+diff --git a/scrapy/cmdline.py b/scrapy/cmdline.py
+diff --git a/scrapy/utils/testproc.py b/scrapy/utils/testproc.py
+diff --git a/tests/test_cmdline/__init__.py b/tests/test_cmdline/__init__.py
